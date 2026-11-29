@@ -3960,5 +3960,12 @@
   "credit_name": "Engadget, Samsung humanoid CES report",
   "hero_from": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
   "evidence_from": ""
+ },
+ "claude-dwarf-planet-candidate-rubin-data": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Scientific American, dwarf planet candidate report",
+  "hero_from": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+  "evidence_from": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data"
  }
 }
