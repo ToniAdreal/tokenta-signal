@@ -3890,5 +3890,12 @@
   "credit_name": "The Decoder, reporting the committee letter",
   "hero_from": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
   "evidence_from": ""
+ },
+ "gpt-6-astra-theophyseval-physics-benchmark": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Understanding AI",
+  "hero_from": "https://www.understandingai.org/p/i-spoke-to-seven-physics-experts",
+  "evidence_from": ""
  }
 }
