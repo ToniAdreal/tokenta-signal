@@ -27,7 +27,6 @@
       '<div id="ts-am-social">' +
       '<button data-ts-provider="google" style="width:100%;background:#111;border:1px solid #383838;color:#F4F4F4;padding:12px;font-family:\'IBM Plex Mono\',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;cursor:pointer;margin-bottom:10px">CONTINUE WITH GOOGLE</button>' +
       '<button data-ts-provider="github" style="width:100%;background:#111;border:1px solid #383838;color:#F4F4F4;padding:12px;font-family:\'IBM Plex Mono\',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;cursor:pointer;margin-bottom:10px">CONTINUE WITH GITHUB</button>' +
-      '<button data-ts-provider="twitter" style="width:100%;background:#111;border:1px solid #383838;color:#F4F4F4;padding:12px;font-family:\'IBM Plex Mono\',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;cursor:pointer;margin-bottom:4px">CONTINUE WITH X</button>' +
       '<div style="display:flex;align-items:center;gap:12px;margin:14px 0 16px"><span style="flex:1;height:1px;background:#2A2A2A"></span><span style="font-family:\'IBM Plex Mono\',monospace;font-size:10px;letter-spacing:.14em;color:#6E6E6E">OR WITH EMAIL</span><span style="flex:1;height:1px;background:#2A2A2A"></span></div>' +
       "</div>" +
       '<div id="ts-am-step1">' +
@@ -88,10 +87,9 @@
     }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); });
   }
 
-  var SB = "https://axelczmkhxwrbhkrvmgv.supabase.co";
   function social(provider) {
     var back = location.origin + location.pathname;
-    window.location = SB + "/auth/v1/authorize?provider=" + provider + "&redirect_to=" + encodeURIComponent(back);
+    window.location = "https://auth.tokenta.space/api/auth/oauth/" + provider + "?return=" + encodeURIComponent(back);
   }
 
   function sendCode() {
@@ -255,20 +253,28 @@
   }
 
   /* ---------- boot ---------- */
-  function adoptHashSession() {
-    if (!location.hash || location.hash.indexOf("access_token=") === -1) return Promise.resolve();
-    var p = new URLSearchParams(location.hash.slice(1));
-    var at = p.get("access_token"), rt = p.get("refresh_token");
-    history.replaceState(null, "", location.pathname + location.search);
-    if (!at || !rt) return Promise.resolve();
-    return post("/api/auth/session", { access_token: at, refresh_token: rt }).catch(function () {});
+  function linkSignIn() {
+    var p = new URLSearchParams(location.search);
+    var email = p.get("ts_email"), code = p.get("ts_code");
+    if (!email || !code) return Promise.resolve();
+    history.replaceState(null, "", location.pathname + location.hash);
+    openModal();
+    var em = $("#ts-am-email"); if (em) em.value = email;
+    modal.dataset.email = email;
+    $("#ts-am-step1").style.display = "none";
+    $("#ts-am-step2").style.display = "block";
+    $("#ts-am-title").textContent = "Check your email";
+    $("#ts-am-sub").textContent = "Signing you in with the link from your email.";
+    var c = $("#ts-am-code"); if (c) c.value = code;
+    verifyCode();
+    return Promise.resolve();
   }
   document.addEventListener("DOMContentLoaded", function () {
     var b = $("#auth-btn");
     if (b) b.addEventListener("click", function (e) {
       if (!state.authed) { e.preventDefault(); openModal(); }
     });
-    adoptHashSession().then(function () { return refresh(); }).then(applyMeter);
+    linkSignIn().then(function () { return refresh(); }).then(applyMeter);
     paintAccount();
     setTimeout(function () { if (!state.checked) refresh(); }, 6000);
   });
