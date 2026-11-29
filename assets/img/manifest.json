@@ -3953,5 +3953,12 @@
   "credit_name": "Unite.AI, UBTECH Walker S3 launch report",
   "hero_from": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/",
   "evidence_from": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
+ },
+ "samsung-first-humanoid-ces-2027-debut": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Engadget, Samsung humanoid CES report",
+  "hero_from": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+  "evidence_from": ""
  }
 }
