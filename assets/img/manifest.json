@@ -3946,5 +3946,12 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
   "evidence_from": ""
+ },
+ "ubtech-walker-s3-industrial-humanoid": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Unite.AI, UBTECH Walker S3 launch report",
+  "hero_from": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/",
+  "evidence_from": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
  }
 }
