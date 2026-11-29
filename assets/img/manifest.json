@@ -3897,5 +3897,54 @@
   "credit_name": "Understanding AI",
   "hero_from": "https://www.understandingai.org/p/i-spoke-to-seven-physics-experts",
   "evidence_from": ""
+ },
+ "memory-surge-server-repricing-45-percent": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TrendForce",
+  "hero_from": "https://www.trendforce.com/news/2026/11/23/news-ai-server-prices-reportedly-rise-up-to-45-as-dell-hpe-and-others-raise-prices-after-deals/",
+  "evidence_from": ""
+ },
+ "claude-duet-expands-india-brazil-japan": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "walmart-meta-muse-black-friday-agent-shopping": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Walmart",
+  "hero_from": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+  "evidence_from": ""
+ },
+ "epochal-100m-time-portal-forecasting": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "SiliconANGLE",
+  "hero_from": "https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/",
+  "evidence_from": ""
+ },
+ "marlowe-277m-seed-beyond-nvidia": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "GeekWire",
+  "hero_from": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
+  "evidence_from": ""
+ },
+ "embo-110m-seed-robot-world-models": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Andreessen Horowitz",
+  "hero_from": "https://a16z.com/announcement/investing-in-embo/",
+  "evidence_from": ""
+ },
+ "amazon-decart-7-5b-trainium": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+  "evidence_from": ""
  }
 }
