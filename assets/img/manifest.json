@@ -3988,5 +3988,12 @@
   "credit_name": "About Amazon",
   "hero_from": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
   "evidence_from": ""
+ },
+ "openai-india-court-overseas-ai-training-copyright": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AI Lawsuit Tracker",
+  "hero_from": "https://ailawsuittracker.com/international-ai-lawsuits/india/",
+  "evidence_from": ""
  }
 }
