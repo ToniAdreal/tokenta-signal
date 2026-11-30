@@ -4058,5 +4058,19 @@
   "credit_name": "Dario Amodei",
   "hero_from": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
   "evidence_from": ""
+ },
+ "apple-siri-ai-news-publisher-partnerships": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Apple",
+  "hero_from": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+  "evidence_from": ""
+ },
+ "nvidia-export-control-compliance-fleet-intelligence": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "NVIDIA",
+  "hero_from": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+  "evidence_from": ""
  }
 }
