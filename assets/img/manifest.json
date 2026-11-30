@@ -4135,5 +4135,19 @@
   "credit_name": "Associated Press",
   "hero_from": "https://dailyfoxnews.com/news/77894/china-s-robot-industry-leads-the-world-now-beijing-is-restricting-exports",
   "evidence_from": "https://www.securities.io/china-sets-export-controls-on-legged-robots-and-related-software/"
+ },
+ "ai2-olmicro-open-small-models": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Hugging Face Blog (Allen Institute for AI)",
+  "hero_from": "https://huggingface.co/blog/allenai/olmicro",
+  "evidence_from": ""
+ },
+ "mistral-multimodal-embed-clipstral": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Mistral AI",
+  "hero_from": "https://mistral.ai/news/mistral-multimodal-embed/",
+  "evidence_from": ""
  }
 }
