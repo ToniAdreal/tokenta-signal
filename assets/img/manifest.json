@@ -4149,5 +4149,12 @@
   "credit_name": "Mistral AI",
   "hero_from": "https://mistral.ai/news/mistral-multimodal-embed/",
   "evidence_from": ""
+ },
+ "openai-superintelligence-limits-people-in-control": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Clash Report",
+  "hero_from": "https://clashreport.com/world/articles/openai-limits-superintelligence-control-928g8fjwjlu",
+  "evidence_from": ""
  }
 }
