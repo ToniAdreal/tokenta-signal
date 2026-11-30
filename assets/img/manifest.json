@@ -3981,5 +3981,12 @@
   "credit_name": "9to5Google",
   "hero_from": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
   "evidence_from": ""
+ },
+ "aws-quick-docs-sheets-slides-ai-native-productivity": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "About Amazon",
+  "hero_from": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+  "evidence_from": ""
  }
 }
