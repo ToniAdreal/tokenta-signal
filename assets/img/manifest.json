@@ -4156,5 +4156,12 @@
   "credit_name": "Clash Report",
   "hero_from": "https://clashreport.com/world/articles/openai-limits-superintelligence-control-928g8fjwjlu",
   "evidence_from": ""
+ },
+ "anthropic-post-quantum-ml-kem-rsa-scare-ebbs": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Security Affairs",
+  "hero_from": "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html",
+  "evidence_from": ""
  }
 }
