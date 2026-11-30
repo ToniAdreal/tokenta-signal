@@ -4128,5 +4128,12 @@
   "credit_name": "Unite.AI",
   "hero_from": "https://www.unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data/",
   "evidence_from": "https://www.unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data/"
+ },
+ "china-legged-robot-export-controls-dec-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Associated Press",
+  "hero_from": "https://dailyfoxnews.com/news/77894/china-s-robot-industry-leads-the-world-now-beijing-is-restricting-exports",
+  "evidence_from": "https://www.securities.io/china-sets-export-controls-on-legged-robots-and-related-software/"
  }
 }
