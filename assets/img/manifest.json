@@ -4051,5 +4051,12 @@
   "credit_name": "EastFrontier",
   "hero_from": "https://eastfrontier.com/2026/11/30/china-telecom-releases-open-weights-for-a-285b-ai-model-trained-on-huawei-chips/",
   "evidence_from": ""
+ },
+ "anthropic-amodei-pace-frontier-part-2-pretraining-delay": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Dario Amodei",
+  "hero_from": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "evidence_from": ""
  }
 }
