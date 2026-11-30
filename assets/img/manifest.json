@@ -4072,5 +4072,33 @@
   "credit_name": "NVIDIA",
   "hero_from": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
   "evidence_from": ""
+ },
+ "character-ai-chat-auction-dec-1": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechTimes",
+  "hero_from": "https://www.techtimes.com/articles/331804/20261130/characterai-chat-auction-opens-tuesday-10m-contract-puts-no-privacy-duty-buyer.htm",
+  "evidence_from": ""
+ },
+ "anthropic-pacing-frontier-delay-six-weeks": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "evidence_from": ""
+ },
+ "apple-siri-news-publisher-partnerships": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Apple Newsroom",
+  "hero_from": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+  "evidence_from": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+ },
+ "openai-gpt-62-billing-fix-limits-40pct": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Computerworld",
+  "hero_from": "https://www.computerworld.com/article/4253890/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee-2.html",
+  "evidence_from": ""
  }
 }
