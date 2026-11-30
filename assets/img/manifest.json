@@ -4163,5 +4163,12 @@
   "credit_name": "Security Affairs",
   "hero_from": "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html",
   "evidence_from": ""
+ },
+ "anthropic-confirms-quantum-lattice-attack-cirg-assessment": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Scientific American",
+  "hero_from": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+  "evidence_from": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
  }
 }
