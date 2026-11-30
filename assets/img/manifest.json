@@ -4100,5 +4100,33 @@
   "credit_name": "Computerworld",
   "hero_from": "https://www.computerworld.com/article/4253890/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee-2.html",
   "evidence_from": ""
+ },
+ "stripe-black-friday-agentic-commerce-record": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "ChipDispatch",
+  "hero_from": "https://chipdispatch.com/articles/ai-shopping-agents-hit-record-volume-on-black-friday-stripe-data-shows",
+  "evidence_from": ""
+ },
+ "deepmind-recursive-self-improvement-gemini-4": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Temperature2",
+  "hero_from": "https://temperature2.com/p/2026-11-29-deepmind-kavukcuoglu-rsi-gemini-leap/",
+  "evidence_from": ""
+ },
+ "ubtech-walker-s3-2070-tops-8-hour-shift": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/ai-robotics/ubtechs-walker-s3-humanoid",
+  "evidence_from": ""
+ },
+ "belfort-bel-0-encrypted-llm-2-tokens": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Unite.AI",
+  "hero_from": "https://www.unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data/",
+  "evidence_from": "https://www.unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data/"
  }
 }
