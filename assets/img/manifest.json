@@ -4138,10 +4138,10 @@
  },
  "ai2-olmicro-open-small-models": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Hugging Face Blog (Allen Institute for AI)",
   "hero_from": "https://huggingface.co/blog/allenai/olmicro",
-  "evidence_from": ""
+  "evidence_from": "https://huggingface.co/blog/allenai/olmicro"
  },
  "mistral-multimodal-embed-clipstral": {
   "hero": true,
