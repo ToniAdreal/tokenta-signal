@@ -3974,5 +3974,12 @@
   "credit_name": "Investor's Business Daily",
   "hero_from": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/",
   "evidence_from": ""
+ },
+ "google-account-ban-false-positive-sms-recovery": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "9to5Google",
+  "hero_from": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
+  "evidence_from": ""
  }
 }
