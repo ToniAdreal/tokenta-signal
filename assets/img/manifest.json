@@ -4177,5 +4177,12 @@
   "credit_name": "Anthropic",
   "hero_from": "https://www.anthropic.com/research/server-firmware-vulnerability",
   "evidence_from": "https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html"
+ },
+ "aws-project-c2-code-confidence": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Amazon",
+  "hero_from": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+  "evidence_from": ""
  }
 }
