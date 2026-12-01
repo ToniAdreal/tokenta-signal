@@ -4219,5 +4219,12 @@
   "credit_name": "GeekWire",
   "hero_from": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
   "evidence_from": ""
+ },
+ "aws-p7-rubin-ec2-generally-available": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AWS News Feed",
+  "hero_from": "https://aws-news.com/article/2026-12-01-amazon-ec2-p7-verarubin-ultraservers-and-p7-rubin-instances-are-now-generally-available",
+  "evidence_from": ""
  }
 }
