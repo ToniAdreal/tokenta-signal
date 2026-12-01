@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Found an 18-Year-Old Firmware Flaw Hiding Before Secure Boot — Tokenta Signal</title><meta name="description" content="On November 30, 2026, Anthropic revealed that an unreleased internal research model found CVE-2026-97631, a remote code execution flaw in the EDK II network-boot driver that had gone unnoticed since April 2008. An unauthenticated attacker who can send a crafted ICMP error message while a server boots over the network can run code before the operating system loads and before Secure Boot can block it; TianoCore rates the flaw 9.5 out of 10 under CVSS 4.0. The model also wrote the patch, which TianoCore merged into the reference code on October 15 and published as advisory GHSA-99cj-7hg9-mp4m on October 22. A team at Google found the same flaw independently with one of its own models, and disclosure was coordinated through Akrites. Anthropic expects the fix to take months to reach deployed servers through the silicon, BIOS and OEM layers.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="On November 30, 2026, Anthropic revealed that an unreleased internal research model found CVE-2026-97631, a remote code execution flaw in the EDK II network-boot driver that had gone unnoticed since April 2008. An unauthenticated attacker who can send a crafted ICMP error message while a server boots over the network can run code before the operating system loads and before Secure Boot can block it; TianoCore rates the flaw 9.5 out of 10 under CVSS 4.0. The model also wrote the patch, which TianoCore merged into the reference code on October 15 and published as advisory GHSA-99cj-7hg9-mp4m on October 22. A team at Google found the same flaw independently with one of its own models, and disclosure was coordinated through Akrites. Anthropic expects the fix to take months to reach deployed servers through the silicon, BIOS and OEM layers.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.01 01:53 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 593 · AI × CYBERSECURITY · Anthropic</span><span><span class="live">●</span> ISSUE 592 · AI × CRYPTOGRAPHY · CoinDesk</span><span><span class="live">●</span> ISSUE 591 · AI × CRYPTOGRAPHY · Reuters</span><span><span class="live">●</span> ISSUE 590 · AI × SUPERINTELLIGENCE · OpenAI</span><span><span class="live">●</span> ISSUE 589 · AI × MULTIMODAL SEARCH · Mistral AI</span><span><span class="live">●</span> ISSUE 588 · AI × OPEN MODELS · Hugging Face Blog (Allen Institute for AI)</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 593 · AI × CYBERSECURITY · Anthropic</span><span><span class="live">●</span> ISSUE 592 · AI × CRYPTOGRAPHY · CoinDesk</span><span><span class="live">●</span> ISSUE 591 · AI × CRYPTOGRAPHY · Reuters</span><span><span class="live">●</span> ISSUE 590 · AI × SUPERINTELLIGENCE · OpenAI</span><span><span class="live">●</span> ISSUE 589 · AI × MULTIMODAL SEARCH · Mistral AI</span><span><span class="live">●</span> ISSUE 588 · AI × OPEN MODELS · Hugging Face Blog (Allen Institute for AI)</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">AI FRONTIER · SIGNAL REPORT</span>
+<h1>Claude Found an 18-Year-Old Firmware Flaw Hiding Before Secure Boot</h1>
+<p class="deck">On November 30, 2026, Anthropic revealed that an unreleased internal research model found CVE-2026-97631, a remote code execution flaw in the EDK II network-boot driver that had gone unnoticed since April 2008. An unauthenticated attacker who can send a crafted ICMP error message while a server boots over the network can run code before the operating system loads and before Secure Boot can block it; TianoCore rates the flaw 9.5 out of 10 under CVSS 4.0. The model also wrote the patch, which TianoCore merged into the reference code on October 15 and published as advisory GHSA-99cj-7hg9-mp4m on October 22. A Google team found the same flaw independently with one of its own models, and disclosure was coordinated through Akrites. Anthropic expects the fix to take months to reach deployed servers through the silicon, BIOS and OEM layers.</p>
+<div class="meta">ISSUE 593 · 2026-11-30 · SOURCE / <b>Anthropic</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">AI × CYBERSECURITY</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/anthropic-claude-finds-18-year-old-edk-ii-firmware-flaw/hero.jpg" alt=""><figcaption class="figcap">IMAGE: Anthropic — <a href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+<div class="metrics"><div class="metric"><div class="num">CVE-2026-97631</div><div class="lab">THE FLAW</div><div class="desc">A remote code execution flaw in the TianoCore EDK II network-boot (PXE) driver. An unauthenticated attacker who can deliver a crafted ICMP error message while a machine boots over the network can run code before the operating system loads and before Secure Boot can block it.</div></div><div class="metric"><div class="num">18 YEARS</div><div class="lab">THE AGE</div><div class="desc">The vulnerable code dates to April 2008 and was present in every EDK II release until the patch was merged on October 15, 2026. TianoCore rates it 9.5 out of 10 under CVSS 4.0. NetworkPkg, the package holding the driver, has had no designated owner since mid-2023.</div></div><div class="metric"><div class="num">MONTHS AWAY</div><div class="lab">THE FIX</div><div class="desc">The fix is merged in the EDK II reference code and published as advisory GHSA-99cj-7hg9-mp4m, but it must pass through silicon vendors, BIOS vendors and device makers before reaching deployed servers. Anthropic expects the process to take months.</div></div></div>
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>THE FIND — Early September 2026: an unreleased Anthropic internal research model analyzes the networking code in EDK II and flags a flaw in the PXE driver. Anthropic&#x27;s team reproduces code execution on reference firmware in a lab, and the model writes the patch, unit tests, backported fixes and detection rules.</li><li><b>02</b>THE FIX — October 15, 2026: TianoCore merges a refined version of the fix into the EDK II reference code. October 22: TianoCore publishes advisory GHSA-99cj-7hg9-mp4m, rating the flaw 9.5 out of 10 under CVSS 4.0. No stable EDK II release carries the fix as of the advisory.</li><li><b>03</b>THE PARALLEL — A team at Google finds the same flaw independently with one of its own models at around the same time. The two groups consolidate their research and fixes, and disclosure is coordinated through Akrites, the Linux Foundation and OpenSSF initiative set up in 2026 to handle AI-assisted security reports.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>On Monday, November 30, 2026, Anthropic revealed that one of its unreleased internal research models found an 18-year-old critical flaw in the firmware that runs most of the world&#x27;s servers. In early September, the model analyzed the networking code in EDK II, the open-source project that underpins most server firmware, and flagged a remote code execution flaw in the network-boot driver. Anthropic&#x27;s team reproduced the flaw on reference firmware in a controlled lab and confirmed code execution with a test harness. The model also wrote the patch, along with unit tests, backported fixes and detection rules; Anthropic&#x27;s team verified the patch and shared it with EDK II&#x27;s maintainers, who merged a refined version into the reference code on October 15.</p><p>The flaw, tracked as CVE-2026-97631, sits in the driver that lets a machine boot over the network using PXE, the Preboot Execution Environment. While a server is network-booting, an unauthenticated attacker who can deliver a crafted ICMP error message can corrupt firmware memory and run code before the operating system loads and before Secure Boot can block untrusted software. TianoCore, the project behind EDK II, rates the flaw 9.5 out of 10 under CVSS 4.0. The vulnerable code dates back to April 2008 and was present in every EDK II release until the patch was merged. The copy loop that reports ICMP errors into a fixed 504-byte field contains two arithmetic errors, and either one alone can write past the end of the field. Systems that boot only from a local disk are not affected.</p><p>The disclosure carries a second finding that matters as much as the first. A team at Google found the same flaw independently, using one of its own models, at around the same time, and the two groups consolidated their research and fixes. The disclosure was coordinated through Akrites, an initiative set up in 2026 by the Linux Foundation, OpenSSF and partners including Anthropic and Google to handle the growing volume of AI-assisted security reports. Anthropic says it is coordinating with TianoCore and vendors including AMI, Insyde, AMD, Intel, Dell and Supermicro, and expects the fix to take months to reach deployed machines, because firmware must pass through silicon vendors, BIOS vendors and device makers before it ships.</p>
+<h2><span class="en">WHY IT MATTERS</span>The audit that never ended.</h2><p>The code had been revised four times by maintainers, reviewed by security auditors and targeted by fuzzing projects over 18 years, and none of it caught a two-line arithmetic error in a loop that runs before Secure Boot. The model needed no hints, no signatures, no crash dumps and no test harness. It questioned the logic of the copy loop&#x27;s else branch and asked what happens with an abnormally large ICMP error, a case human reviewers tend to assume never happens. That is the shift: AI review systematically inspects the cold paths that manual audits only sample and fuzzers only reach when told where to look.</p><p>The same capability cuts the other way, and Anthropic says so plainly. Discovery now takes hours or days; deployment still takes months. Attackers benefit from the same speedup: they can rediscover a flaw on their own or work it out from a public patch, and an exploit may be ready long before the update reaches deployed machines. The gap between finding and fixing is the real story here, and it is widening as AI-assisted discovery spreads.</p><h2><span class="en">WHAT IS STILL OPEN</span>When the patch reaches real servers.</h2><p>The fix is merged in the EDK II reference code, but it has to pass through silicon vendors, BIOS vendors and device manufacturers, each producing a separate image for every model and BIOS version, before it reaches a deployed machine. No stable EDK II release carried the fix as of the October advisory, and Anthropic expects the rollout to take months. Until a vendor confirms a fixed firmware image, operators can only limit exposure by isolating provisioning networks or turning off network boot where it is not needed.</p><p>What to watch is the vendor rollout from AMI, Insyde, AMD, Intel, Dell and Supermicro; whether the next stable EDK II release carries the fix; whether Akrites becomes the standard route for triaging AI-found flaws and duplicate reports; and whether parallel discovery by rival labs becomes routine. Anthropic says its disclosure initiatives submitted thousands of findings to major open-source projects over the past year, so this is unlikely to be the last 18-year-old flaw an AI model digs up.</p><h2><span class="en">THE SHIFT</span>What Changed</h2><div class="metrics"><div class="metric"><div class="lab">FROM SILENT TO FOUND</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From an 18-year unnoticed flaw to an AI-found one</div><div class="desc">Code revised four times, audited and fuzzed for 18 years without detection; an unreleased Claude model questioned the copy loop&#x27;s logic, asked what happens with an abnormally large ICMP error, and found the flaw in early September 2026.</div></div><div class="metric"><div class="lab">FROM ONE FINDER TO TWO</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From a single discovery to parallel discovery</div><div class="desc">Google found the same flaw independently with one of its own models at around the same time, and the two teams consolidated their research and fixes. Anthropic reads the overlap as a warning that attackers with similar tools could find such flaws too.</div></div></div>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>Found in days, fixed in months.</h2><p>Tokenta Signal&#x27;s judgment: the find is the story, and the gap is the warning. An AI model did in days what 18 years of audits, revisions and fuzzing could not, and it delivered a patch, tests and detection rules rather than a bare bug report. That is a genuine advance in defensive capability. But the same tools are available to attackers, and the fix still has to crawl through silicon vendors, BIOS vendors and device makers before it reaches a single deployed server. Discovery has accelerated; deployment has not. Until firmware distribution catches up, every AI-found flaw is a race between a public patch and a fleet that cannot install it yet.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">The facts are as disclosed by Anthropic on November 30, 2026, and as recorded in TianoCore&#x27;s advisory GHSA-99cj-7hg9-mp4m, published October 22, 2026. The flaw was found by an unreleased Anthropic research model in early September 2026, and the fix was merged into the EDK II reference code on October 15, 2026; vendor firmware updates are still rolling out. This article is a summary with links only and does not reproduce any source text. This does not constitute investment advice.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><a class="ev-fig" href="https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html" target="_blank" rel="noopener" style="display:block"><img src="../../assets/img/anthropic-claude-finds-18-year-old-edk-ii-firmware-flaw/evidence.jpg" alt="Screenshot of the primary source page" loading="lazy"></a><div class="figcap">SCREENSHOT: SOURCE PAGE — thehackernews.com · CLICK TO OPEN THE ORIGINAL ↗</div><p>Anthropic said on November 30, 2026 that an unreleased internal research model found CVE-2026-97631, a remote code execution flaw in the EDK II network-boot driver that had gone unnoticed since April 2008; the fix was merged into the reference code on October 15, but Anthropic expects it to take months to reach deployed servers.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">Claude found an 18-year-old firmware flaw hiding before Secure Boot ↗</a><br>anthropic.com · 2026-11-30 · Anthropic</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>Anthropic: Finding and fixing an 18-year-old vulnerability in server firmware<br><a href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">https://www.anthropic.com/research/server-firmware-vulnerability</a></li><li>TianoCore: Pre-boot RCE in EDK II PXE driver (GHSA-99cj-7hg9-mp4m)<br><a href="https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m" target="_blank" rel="noopener">https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m</a></li><li>The Hacker News: Critical 16-year-old UEFI flaw can run code before Secure Boot on network-booting servers<br><a href="https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html" target="_blank" rel="noopener">https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html</a></li><li>Daily AI Brief: Anthropic model finds 18-year-old pre-boot flaw in server firmware code EDK II<br><a href="https://dailyaibrief.com/news/anthropic-model-finds-18-year-old-flaw-server-firmware-edk-ii-BhEIV2XS" target="_blank" rel="noopener">https://dailyaibrief.com/news/anthropic-model-finds-18-year-old-flaw-server-firmware-edk-ii-BhEIV2XS</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../openai-superintelligence-limits-people-in-control/">OpenAI Proposes Shared Superintelligence Limits, Pledging Control Over Capability</a> <span class="meta">ISSUE 590</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../mistral-multimodal-embed-clipstral/">Mistral Releases Clipstral: One Open-Weight Model for Image, Video and Text Search</a> <span class="meta">ISSUE 589</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../ai2-olmicro-open-small-models/">Ai2 Releases Olmicro: Five Fully Open Small Models with 1,707 Checkpoints</a> <span class="meta">ISSUE 588</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../nvidia-export-control-compliance-fleet-intelligence/">NVIDIA Tightens Export Controls with Mandatory GPU Tracking Ahead of Huang&#x27;s Capitol Hill Testimony</a> <span class="meta">ISSUE 586</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>
