@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AWS Context Goes Free: Agents Get a Map of the Business — Tokenta Signal</title><meta name="description" content="On Tuesday, December 1, 2026, Amazon Web Services announced at re:Invent in Las Vegas that AWS Context is now generally available, with free creation and storage of context graphs across supported AWS data services. The service builds a living map of a company&#x27;s data, terms and rules for AI agents. BBVA raised agent accuracy from 54% to 89% in early testing, reaching 97% after corrections, and 3M doubled accuracy on its top questions.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="On Tuesday, December 1, 2026, Amazon Web Services announced at re:Invent in Las Vegas that AWS Context is now generally available, with free creation and storage of context graphs across supported AWS data services. The service builds a living map of a company&#x27;s data, terms and rules for AI agents. BBVA raised agent accuracy from 54% to 89% in early testing, reaching 97% after corrections, and 3M doubled accuracy on its top questions.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.01 18:05 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 600 · AWS × AI AGENTS · About Amazon (AWS official)</span><span><span class="live">●</span> ISSUE 599 · AWS × NVIDIA · AWS News Feed</span><span><span class="live">●</span> ISSUE 598 · AWS × AI AGENTS · GeekWire</span><span><span class="live">●</span> ISSUE 597 · AWS × ANTHROPIC · TechCrunch</span><span><span class="live">●</span> ISSUE 596 · AI × INFRASTRUCTURE · NVIDIA Newsroom</span><span><span class="live">●</span> ISSUE 595 · AI × POLICY · PEOPLE</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 600 · AWS × AI AGENTS · About Amazon (AWS official)</span><span><span class="live">●</span> ISSUE 599 · AWS × NVIDIA · AWS News Feed</span><span><span class="live">●</span> ISSUE 598 · AWS × AI AGENTS · GeekWire</span><span><span class="live">●</span> ISSUE 597 · AWS × ANTHROPIC · TechCrunch</span><span><span class="live">●</span> ISSUE 596 · AI × INFRASTRUCTURE · NVIDIA Newsroom</span><span><span class="live">●</span> ISSUE 595 · AI × POLICY · PEOPLE</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">AI FRONTIER · SIGNAL REPORT</span>
+<h1>AWS Context Goes Free: Agents Get a Map of the Business</h1>
+<p class="deck">On Tuesday, December 1, 2026, Amazon Web Services announced at re:Invent in Las Vegas that AWS Context is now generally available, with free creation and storage of context graphs across supported AWS data services. The service builds a living map of a company&#x27;s data, terms and rules for AI agents. BBVA raised agent accuracy from 54% to 89% in early testing, reaching 97% after corrections, and 3M doubled accuracy on its top questions. New capabilities in preview include Ontologies and Snowflake and Databricks catalog support, with Context for code coming early next year.</p>
+<div class="meta">ISSUE 600 · 2026-12-01 · SOURCE / <b>About Amazon (AWS official)</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">AWS × AI AGENTS</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/aws-context-generally-available-free-graphs/hero.jpg" alt=""><figcaption class="figcap">IMAGE: About Amazon (AWS official) — <a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+<div class="metrics"><div class="metric"><div class="num">FREE</div><div class="lab">GRAPH CREATION</div><div class="desc">Free creation and storage of context graphs across supported AWS data services, including Amazon Aurora, RDS, DynamoDB, Athena, Redshift and S3 Tables.</div></div><div class="metric"><div class="num">54% TO 89%</div><div class="lab">BBVA ACCURACY</div><div class="desc">BBVA&#x27;s agent accuracy on assessing applicant default risk rose from 54% to 89% in early testing with AWS Context, reaching 97% after corrections.</div></div><div class="metric"><div class="num">9M+ NODES</div><div class="lab">INTERNAL GRAPH</div><div class="desc">Amazon&#x27;s internal context graph spans more than 9 million nodes and over a million dashboards and datasets, powering millions of queries a day for employees.</div></div></div>
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>THE ANNOUNCEMENT — Tuesday, December 1, 2026: Amazon Web Services announces at re:Invent in Las Vegas that AWS Context is generally available, with free context graph creation and storage for supported AWS data services.</li><li><b>02</b>THE MAP — AWS Context connects to data where it lives and builds a living map of how the data connects, what business terms mean and which rules apply, replacing hand-written steering files and prompts that do not scale.</li><li><b>03</b>THE PROOF — BBVA raises agent accuracy from 54% to 89% in early testing, reaching 97% after corrections; 3M doubles accuracy on top questions. Amazon&#x27;s internal graph covers more than 9 million nodes and helped agents find the right dashboard 40% more often.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>On Tuesday, December 1, 2026, Amazon Web Services announced at its re:Invent conference in Las Vegas that AWS Context is now generally available, with free creation and storage of context graphs across supported AWS data services. First announced in July, the service builds a living map of how a company&#x27;s data connects, what its business terms mean and which rules apply, so AI agents can query the graph instead of guessing from raw data.</p><p>The problem AWS is aiming at is familiar to any team running agents in production. Agents that do not understand how a business works fall back on general knowledge, take longer, cost more and get answers wrong. Companies have tried to fix this with hand-written Markdown files, steering files, prompts and agent skills, each written for a single agent and needing constant updates, or by building a custom context graph, which AWS says is costly, slow and rarely kept up to date. AWS Context builds the graph automatically from data where it already lives, and teams can review it before agents use it.</p><p>The early evidence AWS cites comes from two named customers. BBVA tested AWS Context on assessing applicant default risk during loan processing, one of its most sensitive tasks, and agent accuracy rose from 54% to 89% in early testing, reaching 97% after corrections. At 3M, accuracy on top questions doubled in preview, with every answer traced to a certified source. Amazon has run an internal version for more than a year, mapping more than 9 million nodes and over a million dashboards and datasets, and says the graph helped its agents find the right dashboard 40% more often in internal testing.</p>
+<h2><span class="en">WHY IT MATTERS</span>The map, not the model, is the bottleneck.</h2><p>The enterprise agent conversation has spent a year on model capability, but the failure mode AWS is describing is different: an agent that cannot tell which of two identification numbers refer to the same part, or what a company means by revenue, will be confidently wrong no matter how strong the model is. A shared context graph attacks that failure directly, and the design detail that matters is that the graph learns: when one agent resolves an ambiguity or an expert corrects a mistake, the fix goes back into the graph, so other agents get it right the first time instead of repeating the error.</p><p>The governance design is the other half of the pitch. Agents inherit existing AWS Identity and Access Management permissions, so they only see the data the person they work for is allowed to access, and every result is traceable to its source. That is the same argument AWS made a day earlier for Greenlight, its automated-reasoning guardrail service: the enterprise sale is won on auditability, not on benchmark scores. Context and Greenlight together read as one strategy, a governed layer underneath the agent rather than a smarter model on top.</p><h2><span class="en">WHAT IS STILL OPEN</span>Free is the tell.</h2><p>Making graph creation and storage free is the clearest signal of AWS&#x27;s intent: it wants Context to become the default layer every agent on its cloud reads from, the same way a database became a default layer. The new capabilities announced alongside the launch point the same way: Ontologies in preview let companies bring their own expert definitions into the graph, support for Snowflake and Databricks catalogs extends the map beyond AWS data, and Context for code, coming early next year, would let software development agents reason over repositories.</p><p>What to watch is whether the accuracy claims hold outside AWS&#x27;s chosen early tests, whether the preview capabilities mature into production use, and whether rivals answer with their own context layers. The BBVA and 3M figures are vendor-reported early testing, not independent benchmarks, and the free tier covers supported AWS data services, with third-party catalog support still in preview. The honest read is a well-aimed bet on the layer beneath the agent, with adoption at named customers still to prove.</p><h2><span class="en">THE SHIFT</span>What Changed</h2><div class="metrics"><div class="metric"><div class="lab">FROM PROMPTS TO GRAPHS</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From hand-written steering files to a living graph</div><div class="desc">Companies have guided agents with Markdown files, prompts and skills written by hand for a single agent. AWS Context replaces that with a graph built automatically from data where it lives, which learns from every correction.</div></div><div class="metric"><div class="lab">FROM GUESSING TO KNOWING</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From agents guessing to agents asking the map</div><div class="desc">Without a map of the business, agents fall back on general knowledge and get answers wrong. With the graph, agents query only what is relevant to the user and the task, and every answer is traceable to its source.</div></div></div>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>The context layer is the product.</h2><p>Tokenta Signal&#x27;s judgment: AWS is betting that the agent race will be won underneath the model, not on top of it. Free graph creation is the giveaway: AWS wants Context to be the default map every agent reads before it acts, and the BBVA numbers, if they hold beyond early testing, are the kind of result that moves a procurement decision. But the figures are vendor-reported, the third-party catalog support is still in preview, and code support is a promise for next year. The honest read is a serious, well-aimed bet on governed context as infrastructure, with independent proof still to come.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">The facts are as announced by Amazon Web Services on December 1, 2026, at AWS re:Invent in Las Vegas, and as reported by tbreak and The Letter Two on December 1, 2026. The accuracy figures are from AWS&#x27;s early testing with named customers and have not been independently verified. This article is a summary with links only and does not reproduce any source text. This does not constitute investment advice.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><p>About Amazon reported on December 1, 2026 that AWS Context is now generally available with free context graph creation and storage, and that BBVA raised agent accuracy from 54% to 89% in early testing, reaching 97% after corrections, while 3M doubled accuracy on its top questions.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation" target="_blank" rel="noopener">AWS Context makes AI agents more accurate with free graph creation ↗</a><br>aboutamazon.com · 2026-12-01 · About Amazon (AWS official)</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>About Amazon: AWS Context makes AI agents more accurate with free graph creation<br><a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation" target="_blank" rel="noopener">https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation</a></li><li>tbreak: AWS re:Invent 2026 keynote: key announcements<br><a href="https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/" target="_blank" rel="noopener">https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/</a></li><li>The Letter Two: AWS re:Invent 2026 Keynotes Live: Every Announcement<br><a href="https://thelettertwo.com/2026/11/30/aws-reinvent-2026-keynote/" target="_blank" rel="noopener">https://thelettertwo.com/2026/11/30/aws-reinvent-2026-keynote/</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../aws-p7-rubin-ec2-generally-available/">AWS Puts NVIDIA Rubin GPUs on EC2 as P7 Instances Go Live</a> <span class="meta">ISSUE 599</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../aws-greenlight-automated-reasoning-agent-guardrails/">AWS Greenlight Uses Math to Keep AI Agents Inside the Rules</a> <span class="meta">ISSUE 598</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../nvidia-gtc-dc-nemotron-4-vera-openshell/">NVIDIA Unveils Nemotron 4 Open Models, Vera Server for Agents, and Wider OpenShell Guardrails at GTC D.C.</a> <span class="meta">ISSUE 596</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../aws-project-c2-code-confidence/">AWS Opens Project C2, Pairing AI With Math Proofs to Catch Bugs Models Miss</a> <span class="meta">ISSUE 594</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>
