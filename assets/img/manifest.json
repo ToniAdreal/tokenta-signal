@@ -4254,5 +4254,12 @@
   "credit_name": "AWS News Blog",
   "hero_from": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
   "evidence_from": "https://www.aboutamazon.com/amazon-ergo"
+ },
+ "amazon-bedrock-gateway-smart-routing": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Amazon",
+  "hero_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+  "evidence_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
  }
 }
