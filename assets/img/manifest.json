@@ -4261,5 +4261,12 @@
   "credit_name": "Amazon",
   "hero_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
   "evidence_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+ },
+ "nvidia-huang-house-testimony-outcome": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "NPR",
+  "hero_from": "https://www.nprillinois.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
+  "evidence_from": ""
  }
 }
