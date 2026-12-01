@@ -4247,5 +4247,12 @@
   "credit_name": "SI Rumors",
   "hero_from": "https://sirumors.com/n/s-574d73863e27/",
   "evidence_from": ""
+ },
+ "amazon-ergo-open-weights-model": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AWS News Blog",
+  "hero_from": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+  "evidence_from": "https://www.aboutamazon.com/amazon-ergo"
  }
 }
