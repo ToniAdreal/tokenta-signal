@@ -4268,5 +4268,12 @@
   "credit_name": "NPR",
   "hero_from": "https://www.nprillinois.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
   "evidence_from": ""
+ },
+ "openai-astra-aisi-zero-energy-cyber-range": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "UK AI Security Institute",
+  "hero_from": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+  "evidence_from": ""
  }
 }
