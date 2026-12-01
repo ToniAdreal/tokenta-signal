@@ -4240,5 +4240,12 @@
   "credit_name": "GeekWire",
   "hero_from": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
   "evidence_from": ""
+ },
+ "openai-daybreak-aws-bedrock-25m-credits": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "SI Rumors",
+  "hero_from": "https://sirumors.com/n/s-574d73863e27/",
+  "evidence_from": ""
  }
 }
