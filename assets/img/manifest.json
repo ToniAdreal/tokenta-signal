@@ -4184,5 +4184,12 @@
   "credit_name": "Amazon",
   "hero_from": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
   "evidence_from": ""
+ },
+ "nothing-ear-note-dec-8-ai-recorder": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "The Tech Outlook",
+  "hero_from": "https://www.thetechoutlook.com/new-release/software-apps/nothing-announces-essential-app-developed-for-its-upcoming-ear-note-launching-on-8th-december/",
+  "evidence_from": ""
  }
 }
