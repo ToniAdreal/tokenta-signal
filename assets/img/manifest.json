@@ -4233,5 +4233,12 @@
   "credit_name": "About Amazon (AWS official)",
   "hero_from": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
   "evidence_from": ""
+ },
+ "aws-athena-duckdb-scales-distributed": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "GeekWire",
+  "hero_from": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
+  "evidence_from": ""
  }
 }
