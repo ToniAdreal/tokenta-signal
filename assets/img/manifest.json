@@ -4380,5 +4380,12 @@
   "credit_name": "Salesforce",
   "hero_from": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
   "evidence_from": "https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/"
+ },
+ "nvidia-kyber-galaxy-spacex-orbital-datacenter": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
+  "evidence_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers"
  }
 }
