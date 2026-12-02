@@ -4296,5 +4296,40 @@
   "credit_name": "Techmeme via The Tech Street Now",
   "hero_from": "https://thetechstreetnow.com/filing-openai-foundation-held-rights-to-26-8b-in-openai-shares-and-140-2b-in-for-profit-equity-at-end-of-2025-making-it-the-largest-us-charity-at-167b/",
   "evidence_from": ""
+ },
+ "nvidia-huang-admits-chip-diversion-doj-subpoenas": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Engadget",
+  "hero_from": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+  "evidence_from": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
+ },
+ "meta-muse-charm-299-agent-buys-itself": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+  "evidence_from": ""
+ },
+ "etched-40b-valuation-khosla-sohu": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Daily AI Brief",
+  "hero_from": "https://dailyaibrief.com/news/etched-khosla-ventures-round-40-billion-valuation-AOImOVp6",
+  "evidence_from": ""
+ },
+ "deepmind-cellgemma-cancer-car-t-gpnmb": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google DeepMind",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+ },
+ "shopify-bfcm-181b-ai-orders-66x": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Shopify",
+  "hero_from": "https://www.shopify.com/news/bfcm-data-2026",
+  "evidence_from": ""
  }
 }
