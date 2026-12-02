@@ -4275,5 +4275,12 @@
   "credit_name": "UK AI Security Institute",
   "hero_from": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
   "evidence_from": ""
+ },
+ "house-passes-baaja-permitting-bill-data-centers": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Associated Press",
+  "hero_from": "https://www.reflector.com/news/national/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/article_29f0ca34-d33c-5378-8bdd-7187aacbcf15.html",
+  "evidence_from": ""
  }
 }
