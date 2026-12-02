@@ -4331,5 +4331,19 @@
   "credit_name": "Shopify",
   "hero_from": "https://www.shopify.com/news/bfcm-data-2026",
   "evidence_from": ""
+ },
+ "aws-aurora-agent-ready-database-branching": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "SiliconANGLE",
+  "hero_from": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
+  "evidence_from": ""
+ },
+ "eu-ai-act-nudifier-ban-marking-deadline": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Datafloq",
+  "hero_from": "https://datafloq.com/eu-ai-act-why-the-delay-headlines-mislead-companies-running-ai-tools/",
+  "evidence_from": ""
  }
 }
