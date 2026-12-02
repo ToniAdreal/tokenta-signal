@@ -4282,5 +4282,12 @@
   "credit_name": "Associated Press",
   "hero_from": "https://www.reflector.com/news/national/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/article_29f0ca34-d33c-5378-8bdd-7187aacbcf15.html",
   "evidence_from": ""
+ },
+ "microsoft-outlook-outage-500m-cost": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CNBC via NewsFilter",
+  "hero_from": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276",
+  "evidence_from": "https://genexusalpha.com/news/2026-12-01-microsoft-outlook-outage-500-million-cost/"
  }
 }
