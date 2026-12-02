@@ -4289,5 +4289,12 @@
   "credit_name": "CNBC via NewsFilter",
   "hero_from": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276",
   "evidence_from": "https://genexusalpha.com/news/2026-12-01-microsoft-outlook-outage-500-million-cost/"
+ },
+ "openai-foundation-167b-largest-us-charity": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Techmeme via The Tech Street Now",
+  "hero_from": "https://thetechstreetnow.com/filing-openai-foundation-held-rights-to-26-8b-in-openai-shares-and-140-2b-in-for-profit-equity-at-end-of-2025-making-it-the-largest-us-charity-at-167b/",
+  "evidence_from": ""
  }
 }
