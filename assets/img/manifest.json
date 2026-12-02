@@ -4345,5 +4345,12 @@
   "credit_name": "Datafloq",
   "hero_from": "https://datafloq.com/eu-ai-act-why-the-delay-headlines-mislead-companies-running-ai-tools/",
   "evidence_from": ""
+ },
+ "meta-instagram-unlabeled-ai-content-recommendations": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "evidence_from": ""
  }
 }
