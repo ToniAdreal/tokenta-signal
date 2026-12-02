@@ -4352,5 +4352,19 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
   "evidence_from": ""
+ },
+ "google-gemini-4-live-live-translate": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+ },
+ "discovery-loop-1-2b-seed-jeff-dean": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Discovery Loop",
+  "hero_from": "https://www.discoveryloop.com/blog/our-seed-round/",
+  "evidence_from": "https://news.bloomberglaw.com/private-equity/ex-google-ai-scientist-jeff-dean-raises-1-2-billion-for-startup"
  }
 }
