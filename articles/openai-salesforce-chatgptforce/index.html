@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salesforce and OpenAI Launch ChatGPTforce, Putting the CRM Inside ChatGPT — Tokenta Signal</title><meta name="description" content="Salesforce and OpenAI announced ChatGPTforce on December 2, 2026, bringing Salesforce directly into ChatGPT, which more than 1.2 billion people use weekly. The enhanced Salesforce in ChatGPT plugin is available now in beta, with hands-free voice and skills for Sales, Revenue and Marketing Cloud. OpenAI&#x27;s proactive agents, dots, work 24/7 with live Salesforce context in ChatGPT and Slack, and GPT-Live will power Slack Voice. Salesforce will make ChatGPT Enterprise and Codex available to all its developers and knowledge workers and join OpenAI&#x27;s Daybreak cybersecurity program.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="Salesforce and OpenAI announced ChatGPTforce on December 2, 2026, bringing Salesforce directly into ChatGPT, which more than 1.2 billion people use weekly. The enhanced Salesforce in ChatGPT plugin is available now in beta, with hands-free voice and skills for Sales, Revenue and Marketing Cloud. OpenAI&#x27;s proactive agents, dots, work 24/7 with live Salesforce context in ChatGPT and Slack, and GPT-Live will power Slack Voice. Salesforce will make ChatGPT Enterprise and Codex available to all its developers and knowledge workers and join OpenAI&#x27;s Daybreak cybersecurity program.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.02 23:37 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 617 · AI × ENTERPRISE · Salesforce</span><span><span class="live">●</span> ISSUE 616 · AI × BANKRUPTCY · Character.ai</span><span><span class="live">●</span> ISSUE 615 · AI × FUNDING · Discovery Loop</span><span><span class="live">●</span> ISSUE 614 · AI × VOICE · Google</span><span><span class="live">●</span> ISSUE 613 · AI × POLICY · TechCrunch</span><span><span class="live">●</span> ISSUE 612 · AI × POLICY · Datafloq</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 617 · AI × ENTERPRISE · Salesforce</span><span><span class="live">●</span> ISSUE 616 · AI × BANKRUPTCY · Character.ai</span><span><span class="live">●</span> ISSUE 615 · AI × FUNDING · Discovery Loop</span><span><span class="live">●</span> ISSUE 614 · AI × VOICE · Google</span><span><span class="live">●</span> ISSUE 613 · AI × POLICY · TechCrunch</span><span><span class="live">●</span> ISSUE 612 · AI × POLICY · Datafloq</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">AI FRONTIER · SIGNAL REPORT</span>
+<h1>Salesforce and OpenAI Launch ChatGPTforce, Putting the CRM Inside ChatGPT</h1>
+<p class="deck">Salesforce and OpenAI announced ChatGPTforce on December 2, 2026, bringing Salesforce directly into ChatGPT, which more than 1.2 billion people use weekly. The enhanced Salesforce in ChatGPT plugin is available now in beta, with hands-free voice and skills for Sales, Revenue and Marketing Cloud. OpenAI&#x27;s proactive agents, dots, work 24/7 with live Salesforce context in ChatGPT and Slack, and GPT-Live will power Slack Voice. Salesforce will make ChatGPT Enterprise and Codex available to all its developers and knowledge workers and join OpenAI&#x27;s Daybreak cybersecurity program.</p>
+<div class="meta">ISSUE 617 · 2026-12-02 · SOURCE / <b>Salesforce</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">AI × ENTERPRISE</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/openai-salesforce-chatgptforce/hero.jpg" alt=""><figcaption class="figcap">IMAGE: Salesforce — <a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+<div class="metrics"><div class="metric"><div class="num">1.2B+</div><div class="lab">CHATGPT WEEKLY USERS</div><div class="desc">People who use ChatGPT weekly, the audience Salesforce is now reaching inside the chat window.</div></div><div class="metric"><div class="num">13K+</div><div class="lab">REPORTING HOURS SAVED</div><div class="desc">Hours a year West Monroe says automated weekly reporting through ChatGPTforce saves.</div></div><div class="metric"><div class="num">$24M</div><div class="lab">PIPELINE SURFACED</div><div class="desc">Live pipeline West Monroe says one prompt surfaced for executive attention.</div></div></div>
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>BEFORE DEC 2 — Salesforce and OpenAI work together on a ChatGPT plugin; dots, OpenAI&#x27;s proactive agents, debut on September 29.</li><li><b>02</b>DEC 2 — Salesforce and OpenAI announce ChatGPTforce on December 2: the enhanced Salesforce in ChatGPT plugin in beta, dots working with live Salesforce context, and GPT-Live coming to Slack Voice.</li><li><b>03</b>DEC 2 — The enhanced plugin, Tableau in ChatGPT plugin and MuleSoft MCP Bridge are available now; Salesforce will roll out ChatGPT Enterprise and Codex to all developers and knowledge workers and join OpenAI&#x27;s Daybreak program.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>On December 2, 2026, Salesforce and OpenAI announced ChatGPTforce, an expanded partnership that puts Salesforce, the number one AI CRM, directly inside ChatGPT, which more than 1.2 billion people use weekly. The enhanced Salesforce in ChatGPT plugin is available now in beta: it uses Salesforce&#x27;s new MCP server to connect to ChatGPT and adds skills for Sales Cloud, Revenue Cloud and Marketing Cloud, so teams can review pipeline, prepare for meetings, build campaigns or take action in Salesforce in a single conversation, by voice.</p><p>The work does not stop when the conversation ends. OpenAI&#x27;s proactive agents, called dots, carry tasks past the conversation, working 24/7 with live Salesforce context to monitor accounts, refresh meeting briefs and flag escalating support issues. In Slack, employees can message dots directly, add them to channels and assign work, and dots check in when a decision or approval is needed. Salesforce is also bringing OpenAI&#x27;s GPT-Live voice technology to more products: GPT-Live will power Slack Voice, with voice in Slackbot rolling out to eligible workspaces in early 2027.</p><p>The partnership runs both ways. Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers, and it is joining OpenAI&#x27;s Daybreak cybersecurity program as both a partner and customer. The Tableau in ChatGPT plugin and the MuleSoft MCP Bridge, which turns existing APIs into governed tools agents can use, are available now, and Salesforce&#x27;s Data 360 can share conversion signals with OpenAI to improve ad targeting. OpenAI&#x27;s own sales team already uses Salesforce in ChatGPT to prepare for meetings and manage opportunities.</p>
+<h2><span class="en">WHY IT MATTERS</span>The CRM is becoming a voice-first agent workspace</h2><p>ChatGPTforce moves the CRM out of the tab and into the conversation. A sales rep can now ask ChatGPT where to focus, talk through a deal by voice, and hand the follow-up to a dot that keeps working with live Salesforce data behind it. The plugin works inside existing Salesforce permissions and approvals, so the agent inherits the same access rules as the person delegating to it.</p><p>The scale is what makes this more than another integration. ChatGPT&#x27;s 1.2 billion weekly users meet Salesforce&#x27;s position as the system of record for sales, marketing and service. If the voice-and-dots workflow sticks, the CRM interface for a large share of enterprise users becomes a chat window rather than a dashboard.</p><h2><span class="en">WHAT TO WATCH</span>OpenAI is selling distribution through the enterprise stack</h2><p>For OpenAI, the deal is distribution and entrenchment: ChatGPT Enterprise and Codex reach every Salesforce developer and knowledge worker, GPT-Live powers Slack Voice, and Salesforce joins Daybreak. For Salesforce, it is a way to keep its data and workflows at the center of the agent era without building the frontier models itself.</p><p>Watch whether the beta plugin&#x27;s voice delegation survives contact with real sales teams, and whether Slack Voice lands on schedule in early 2027. The early customer evidence is a single case: West Monroe reports automated weekly reporting saves over 13,000 hours a year and says one prompt surfaced $24 million in live pipeline. Broader adoption numbers will tell whether ChatGPTforce is a product shift or a press-release partnership.</p><h2><span class="en">THE SHIFT</span>What Changed</h2><div class="metrics"><div class="metric"><div class="lab">FROM DASHBOARD TO CONVERSATION</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From CRM as a dashboard to CRM as a conversation</div><div class="desc">Salesforce moves from a system reps open in a browser tab to a system they talk to inside ChatGPT. Pipeline reviews, meeting prep and quote building happen by voice, and dots keep the work moving between conversations with live customer data behind every action.</div></div><div class="metric"><div class="lab">FROM PLUGIN TO EMBEDDED AGENTS</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From a plugin integration to agents embedded in the enterprise stack</div><div class="desc">The partnership goes beyond a ChatGPT plugin: GPT-Live powers Slack Voice, Codex reaches all Salesforce developers and knowledge workers, and Salesforce joins Daybreak. The agent layer is being wired into the CRM, the chat tool and the security program at once.</div></div></div>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>The enterprise agent race is now fought inside ChatGPT.</h2><p>Tokenta Signal&#x27;s judgment: ChatGPTforce is the clearest sign yet that the enterprise AI battle is being fought over distribution, not just model quality. OpenAI gets its agents into the daily workflow of the world&#x27;s largest CRM customer base; Salesforce gets frontier voice and agent capability without owning the model. The honest caveat is that the most impressive numbers so far come from a single customer, and voice in Slackbot does not arrive until early 2027. But the structure of the deal — live CRM data, governed permissions, agents that keep working between conversations — is the template every enterprise software vendor will now have to match.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">The enhanced Salesforce in ChatGPT plugin is available now in beta, and the Tableau plugin and MuleSoft MCP Bridge are available now. Voice in Slackbot rolls out to eligible Slack workspaces in early 2027, and additional Tableau and advertising features are still to come. The West Monroe figures are one customer&#x27;s reported results, not a general guarantee. This does not constitute investment advice.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><a class="ev-fig" href="https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/" target="_blank" rel="noopener" style="display:block"><img src="../../assets/img/openai-salesforce-chatgptforce/evidence.jpg" alt="Screenshot of the primary source page" loading="lazy"></a><div class="figcap">SCREENSHOT: SOURCE PAGE — www.unite.ai · CLICK TO OPEN THE ORIGINAL ↗</div><p>Salesforce and OpenAI announced on December 2 that they are introducing ChatGPTforce, an expanded partnership bringing Salesforce directly into ChatGPT, which more than 1.2 billion people use weekly. The enhanced Salesforce in ChatGPT plugin is available now in beta, OpenAI&#x27;s proactive agents called dots work with live Salesforce context in ChatGPT and Slack, and Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" target="_blank" rel="noopener">Salesforce and OpenAI Introduce ChatGPTforce ↗</a><br>salesforce.com · 2026-12-02 · Salesforce</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>Salesforce: Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT<br><a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" target="_blank" rel="noopener">https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/</a></li><li>CIO: Exclusive: OpenAI, Salesforce partner to deliver ChatGPTforce<br><a href="https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html" target="_blank" rel="noopener">https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html</a></li><li>Unite.AI: Salesforce Puts CRM Actions and Proactive Agents in ChatGPT<br><a href="https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/" target="_blank" rel="noopener">https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/</a></li><li>Blockchain.News: OpenAI and Salesforce Expand Partnership to Integrate Workflows into ChatGPT<br><a href="https://blockchain.news/news/openai-salesforce-expand-workflows-chatgpt" target="_blank" rel="noopener">https://blockchain.news/news/openai-salesforce-expand-workflows-chatgpt</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../character-ai-auction-smirks-pangs-32m/">Smirks and Pangs Wins Character.AI Platform in $32 Million Bankruptcy Auction</a> <span class="meta">ISSUE 616</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../google-gemini-4-live-live-translate/">Google Ships Gemini 4 Live, Cutting Voice Latency to 0.39 Seconds</a> <span class="meta">ISSUE 614</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../aws-aurora-agent-ready-database-branching/">AWS Makes Aurora Agent-Ready With Database Branching and Live-Data Replication</a> <span class="meta">ISSUE 611</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../openai-foundation-167b-largest-us-charity/">OpenAI&#x27;s Nonprofit Is Now the Largest U.S. Charity, With $167 Billion, a Tax Filing Shows</a> <span class="meta">ISSUE 609</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>

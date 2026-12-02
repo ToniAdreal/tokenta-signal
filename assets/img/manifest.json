@@ -4366,5 +4366,19 @@
   "credit_name": "Discovery Loop",
   "hero_from": "https://www.discoveryloop.com/blog/our-seed-round/",
   "evidence_from": "https://news.bloomberglaw.com/private-equity/ex-google-ai-scientist-jeff-dean-raises-1-2-billion-for-startup"
+ },
+ "character-ai-auction-smirks-pangs-32m": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Character.ai",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "openai-salesforce-chatgptforce": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Salesforce",
+  "hero_from": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+  "evidence_from": "https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/"
  }
 }
