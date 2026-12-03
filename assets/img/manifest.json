@@ -4443,5 +4443,12 @@
   "credit_name": "TechRepublic",
   "hero_from": "https://www.techrepublic.com/article/news-aws-openai-cybersecurity-ai-credits/",
   "evidence_from": "https://tsnmedia.org/daybreak-bedrock/"
+ },
+ "nvidia-lawyer-contradicts-huang-teter-testimony": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "House Foreign Affairs Committee",
+  "hero_from": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/",
+  "evidence_from": ""
  }
 }
