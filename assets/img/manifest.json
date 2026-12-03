@@ -4425,23 +4425,23 @@
  },
  "gpt-6-protein-design-35-of-322": {
   "hero": true,
-  "evidence": false,
-  "credit_name": "TechRepublic",
-  "hero_from": "https://www.techrepublic.com/article/news-gpt-6-2-protein-design-lab-binding-results/",
-  "evidence_from": ""
+  "evidence": true,
+  "credit_name": "CASRAI",
+  "hero_from": "https://casrai.org/news/openai-gpt-6-protein-design-preprint-wet-lab-binders-2026",
+  "evidence_from": "https://explainx.ai/blog/openai-gpt-6-intrinsic-protein-design-onava-lab-binding-november-2026"
  },
  "amazon-ergo-11t-open-weights-trainium3sr": {
   "hero": true,
-  "evidence": true,
+  "evidence": false,
   "credit_name": "About Amazon",
   "hero_from": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-  "evidence_from": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+  "evidence_from": ""
  },
  "openai-gpt-62-cyber-daybreak-bedrock-25m-credits": {
   "hero": true,
   "evidence": true,
-  "credit_name": "TechRepublic",
-  "hero_from": "https://www.techrepublic.com/article/news-aws-openai-cybersecurity-ai-credits/",
+  "credit_name": "TSN",
+  "hero_from": "https://tsnmedia.org/daybreak-bedrock/",
   "evidence_from": "https://tsnmedia.org/daybreak-bedrock/"
  },
  "nvidia-lawyer-contradicts-huang-teter-testimony": {
