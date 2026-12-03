@@ -4513,5 +4513,26 @@
   "credit_name": "Dealroom",
   "hero_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/",
   "evidence_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/"
+ },
+ "mistral-crashtral-crash-physics-model": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "The Decoder",
+  "hero_from": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+  "evidence_from": ""
+ },
+ "nvidia-huang-senate-hearing-public-testimony": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "WMOT / NPR",
+  "hero_from": "https://www.wmot.org/2026-12-03/watch-live-nvidia-ceo-jensen-huang-testifies-to-senate-committee",
+  "evidence_from": ""
+ },
+ "baseten-3b-raise-30b-valuation": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Crypto Briefing",
+  "hero_from": "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/",
+  "evidence_from": ""
  }
 }
