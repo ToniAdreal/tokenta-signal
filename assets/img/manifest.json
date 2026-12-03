@@ -4401,5 +4401,12 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
   "evidence_from": ""
+ },
+ "openai-dots-chatgpt-plus-worldwide": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "evidence_from": ""
  }
 }
