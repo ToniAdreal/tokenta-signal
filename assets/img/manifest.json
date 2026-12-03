@@ -4457,5 +4457,12 @@
   "credit_name": "TECHi",
   "hero_from": "https://www.techi.com/nvidia-general-counsel-teter-house-interview-h200-conditions-chinese-firms-mellanox/",
   "evidence_from": ""
+ },
+ "nvidia-a800-chinese-satellite-iran-us-bases": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Crypto Briefing",
+  "hero_from": "https://cryptobriefing.com/nvidia-chips-iranian-satellite-us-bases/",
+  "evidence_from": "https://augerton.com/news/2026/12/03/iran-revolutionary-guard-chinese-satellite-nvidia/"
  }
 }
