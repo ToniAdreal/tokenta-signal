@@ -4408,5 +4408,12 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
   "evidence_from": ""
+ },
+ "eight-tech-giants-back-post-quantum-push": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "evidence_from": ""
  }
 }
