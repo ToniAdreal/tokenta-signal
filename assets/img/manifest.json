@@ -4387,5 +4387,12 @@
   "credit_name": "Interesting Engineering",
   "hero_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
   "evidence_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers"
+ },
+ "aws-greenlight-iam-agents-math-rules": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechRepublic",
+  "hero_from": "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/",
+  "evidence_from": ""
  }
 }
