@@ -4464,5 +4464,26 @@
   "credit_name": "Crypto Briefing",
   "hero_from": "https://cryptobriefing.com/nvidia-chips-iranian-satellite-us-bases/",
   "evidence_from": "https://augerton.com/news/2026/12/03/iran-revolutionary-guard-chinese-satellite-nvidia/"
+ },
+ "eu-meta-dsa-scam-ads-preliminary-findings": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Unite.AI",
+  "hero_from": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/",
+  "evidence_from": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/"
+ },
+ "gptzero-linkedin-ai-written-posts": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GPTZero",
+  "hero_from": "https://gptzero.me/news/scrolling-through-ghosts",
+  "evidence_from": "https://www.unite.ai/gptzero-flags-41-6-of-linkedin-posts-scanned-as-ai-written/"
+ },
+ "icecat-sues-openai-155m-training-data": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Icecat",
+  "hero_from": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/",
+  "evidence_from": ""
  }
 }
