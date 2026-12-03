@@ -4555,5 +4555,12 @@
   "credit_name": "Reuters",
   "hero_from": "https://dukecountry.fm/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/",
   "evidence_from": "https://aiweekly.co/alerts/deepseek-sets-three-tier-gate-on-frontier-open-weight-releases"
+ },
+ "tesla-spacex-no-merger-deal-yet": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+  "evidence_from": ""
  }
 }
