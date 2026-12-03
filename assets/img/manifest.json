@@ -4541,5 +4541,12 @@
   "credit_name": "CIO",
   "hero_from": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html",
   "evidence_from": ""
+ },
+ "nvidia-huang-senate-hearing-concludes": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Clash Report",
+  "hero_from": "https://clashreport.com/world/articles/huang-senate-nvidia-chip-smuggling-0c7svxaymiw",
+  "evidence_from": "https://www.telegram.com/story/news/politics/2026/12/03/elizabeth-warren-accuses-nvidia-ceo-jensen-huang-of-lying/93069702007/"
  }
 }
