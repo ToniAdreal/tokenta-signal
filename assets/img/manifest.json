@@ -4562,5 +4562,12 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
   "evidence_from": ""
+ },
+ "tesla-shareholder-meeting-vote-results": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "BigGo Finance",
+  "hero_from": "https://finance.biggo.com/news/1c9d2aee-450a-46a9-99f8-15eaaff0b4d8",
+  "evidence_from": ""
  }
 }
