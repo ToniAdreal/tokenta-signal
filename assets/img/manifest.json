@@ -4548,5 +4548,12 @@
   "credit_name": "Clash Report",
   "hero_from": "https://clashreport.com/world/articles/huang-senate-nvidia-chip-smuggling-0c7svxaymiw",
   "evidence_from": "https://www.telegram.com/story/news/politics/2026/12/03/elizabeth-warren-accuses-nvidia-ceo-jensen-huang-of-lying/93069702007/"
+ },
+ "deepseek-open-weight-release-gate": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Reuters",
+  "hero_from": "https://dukecountry.fm/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/",
+  "evidence_from": "https://aiweekly.co/alerts/deepseek-sets-three-tier-gate-on-frontier-open-weight-releases"
  }
 }
