@@ -4485,5 +4485,33 @@
   "credit_name": "Icecat",
   "hero_from": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/",
   "evidence_from": ""
+ },
+ "soket-ai-eka-1-27m-seed-india-open-weights": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CXO Today",
+  "hero_from": "https://cxotoday.com/media-coverage/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai/",
+  "evidence_from": "https://www.thehindubusinessline.com/info-tech/indiaai-mission-backed-soket-ai-raises-27-million-seed-round/article71764637.ece"
+ },
+ "zeta-tealium-525m-acquisition-customer-data": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "6ix",
+  "hero_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era",
+  "evidence_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era"
+ },
+ "cognex-realsense-500m-acquisition-robot-vision": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Unite.AI",
+  "hero_from": "https://www.unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots/",
+  "evidence_from": "https://www.unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots/"
+ },
+ "agibot-9b-valuation-multi-billion-yuan-round": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/",
+  "evidence_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/"
  }
 }
