@@ -4534,5 +4534,12 @@
   "credit_name": "Crypto Briefing",
   "hero_from": "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/",
   "evidence_from": ""
+ },
+ "salesforce-chatgptforce-crm-inside-chatgpt": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "CIO",
+  "hero_from": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html",
+  "evidence_from": ""
  }
 }
