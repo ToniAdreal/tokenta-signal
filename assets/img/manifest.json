@@ -4394,5 +4394,12 @@
   "credit_name": "TechRepublic",
   "hero_from": "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/",
   "evidence_from": ""
+ },
+ "openai-spacex-grok-build-deal": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "evidence_from": ""
  }
 }
