@@ -3591,11 +3591,11 @@
   "hero_from": "https://press.siemens.com/global/en/event/fourth-quarter-and-preliminary-figures-fiscal-2026"
  },
  "sierra-175b-series-f-30b-valuation": {
-  "credit_name": "Unite.AI",
-  "evidence": true,
-  "evidence_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/",
   "hero": true,
-  "hero_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/"
+  "evidence": true,
+  "credit_name": "Unite.AI",
+  "hero_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/",
+  "evidence_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/"
  },
  "sierra-series-f-30b": {
   "credit_name": "TechCrunch",
@@ -4415,5 +4415,33 @@
   "credit_name": "Anthropic",
   "hero_from": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
   "evidence_from": ""
+ },
+ "claude-install-as-app-desktop-apps": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://claude.com/resources/articles/install-as-app",
+  "evidence_from": "https://claude.com/resources/articles/install-as-app"
+ },
+ "gpt-6-protein-design-35-of-322": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechRepublic",
+  "hero_from": "https://www.techrepublic.com/article/news-gpt-6-2-protein-design-lab-binding-results/",
+  "evidence_from": ""
+ },
+ "amazon-ergo-11t-open-weights-trainium3sr": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "About Amazon",
+  "hero_from": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+  "evidence_from": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+ },
+ "openai-gpt-62-cyber-daybreak-bedrock-25m-credits": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechRepublic",
+  "hero_from": "https://www.techrepublic.com/article/news-aws-openai-cybersecurity-ai-credits/",
+  "evidence_from": "https://tsnmedia.org/daybreak-bedrock/"
  }
 }
