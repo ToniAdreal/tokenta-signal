@@ -4583,5 +4583,12 @@
   "credit_name": "OOSSA",
   "hero_from": "https://oossa.com/en/trump-ai-task-force-sets-deadlines-but-the-pledge-has-no-clear-penalties",
   "evidence_from": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
+ },
+ "openai-q4-revenue-target-miss": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Investor's Business Daily",
+  "hero_from": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
+  "evidence_from": ""
  }
 }
