@@ -4597,5 +4597,68 @@
   "credit_name": "BigGo Finance",
   "hero_from": "https://finance.biggo.com/news/081b1d7f-97f8-4725-b42f-a8469d982ca2",
   "evidence_from": ""
+ },
+ "nvidia-10q-delay-reported-shares-slide": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "ZeroHedge",
+  "hero_from": "https://www.zerohedge.com:443/markets/nvidia-tumbles-reported-delay-10-q-filing",
+  "evidence_from": ""
+ },
+ "openai-cursor-cutoff-reversed-spacex": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "evidence_from": ""
+ },
+ "nsa-post-quantum-immediate-transition": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Cloudflare",
+  "hero_from": "https://www.cloudflare.com/blog/project-quantum-leap/",
+  "evidence_from": ""
+ },
+ "perplexity-autonomous-ai-attacker-defense": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Perplexity",
+  "hero_from": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+  "evidence_from": ""
+ },
+ "aws-ai-factories-claude-openai-on-premises": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AWS",
+  "hero_from": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+  "evidence_from": ""
+ },
+ "claude-invariant-subspace-counterexample": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic formal-math",
+  "hero_from": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+  "evidence_from": ""
+ },
+ "google-medgemma-2-healthcare-open-model": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Google",
+  "hero_from": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+  "evidence_from": ""
+ },
+ "snowflake-q3-fy2027-earnings-43pct-growth": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Snowflake",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "apple-sues-openai-481-trade-secrets": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Engadget",
+  "hero_from": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+  "evidence_from": ""
  }
 }
