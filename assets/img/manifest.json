@@ -4576,5 +4576,12 @@
   "credit_name": "Aileron Daily",
   "hero_from": "https://ailerondaily.com/every-line-of-questioning-at-jensen-huangs-senate-hearing-senator-by-senator/",
   "evidence_from": ""
+ },
+ "white-house-ai-accord-first-safety-deadlines": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OOSSA",
+  "hero_from": "https://oossa.com/en/trump-ai-task-force-sets-deadlines-but-the-pledge-has-no-clear-penalties",
+  "evidence_from": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
  }
 }
