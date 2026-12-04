@@ -4590,5 +4590,12 @@
   "credit_name": "Investor's Business Daily",
   "hero_from": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
   "evidence_from": ""
+ },
+ "tesla-8k-certified-vote-tallies": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "BigGo Finance",
+  "hero_from": "https://finance.biggo.com/news/081b1d7f-97f8-4725-b42f-a8469d982ca2",
+  "evidence_from": ""
  }
 }
