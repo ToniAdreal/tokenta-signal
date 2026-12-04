@@ -4569,5 +4569,12 @@
   "credit_name": "BigGo Finance",
   "hero_from": "https://finance.biggo.com/news/1c9d2aee-450a-46a9-99f8-15eaaff0b4d8",
   "evidence_from": ""
+ },
+ "nvidia-huang-confirms-mellanox-nonpublic-agreement": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Aileron Daily",
+  "hero_from": "https://ailerondaily.com/every-line-of-questioning-at-jensen-huangs-senate-hearing-senator-by-senator/",
+  "evidence_from": ""
  }
 }
