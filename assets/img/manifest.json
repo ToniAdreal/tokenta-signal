@@ -4660,5 +4660,12 @@
   "credit_name": "Engadget",
   "hero_from": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
   "evidence_from": ""
+ },
+ "nvidia-nt10q-material-weakness-icfr": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "ZeroHedge",
+  "hero_from": "https://www.zerohedge.com/markets/nvidia-tumbles-reported-delay-10-q-filing",
+  "evidence_from": ""
  }
 }
