@@ -4688,5 +4688,12 @@
   "credit_name": "OpenAI",
   "hero_from": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
   "evidence_from": ""
+ },
+ "openai-anthropic-post-quantum-joint-statement": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "evidence_from": ""
  }
 }
