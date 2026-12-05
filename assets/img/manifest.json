@@ -4674,5 +4674,12 @@
   "credit_name": "Reuters",
   "hero_from": "https://dukecountry.fm/2026/12/04/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang/",
   "evidence_from": ""
+ },
+ "tsmc-arizona-100b-dispute": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "evidence_from": ""
  }
 }
