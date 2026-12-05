@@ -4667,5 +4667,12 @@
   "credit_name": "ZeroHedge",
   "hero_from": "https://www.zerohedge.com/markets/nvidia-tumbles-reported-delay-10-q-filing",
   "evidence_from": ""
+ },
+ "nvidia-trump-defends-huang-clearance-ended-november": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "https://dukecountry.fm/2026/12/04/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang/",
+  "evidence_from": ""
  }
 }
