@@ -4681,5 +4681,12 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
   "evidence_from": ""
+ },
+ "openai-poincare-conjecture-disproof": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "OpenAI",
+  "hero_from": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+  "evidence_from": ""
  }
 }
