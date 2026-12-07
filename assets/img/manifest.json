@@ -27,6 +27,13 @@
   "hero": true,
   "hero_from": "https://www.investors.com/news/technology/affirm-stock-q3-2026-earnings-afrm/"
  },
+ "agibot-9b-valuation-multi-billion-yuan-round": {
+  "credit_name": "Dealroom",
+  "evidence": true,
+  "evidence_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/",
+  "hero": true,
+  "hero_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/"
+ },
  "agile-robots-500m-series-f-85b": {
   "credit_name": "Agile Robots",
   "evidence": false,
@@ -153,6 +160,13 @@
   "hero": true,
   "hero_from": "https://www.unite.ai/altimeter-capital-plans-5b-investment-in-anthropics-ipo/"
  },
+ "amazon-bedrock-gateway-smart-routing": {
+  "credit_name": "Amazon",
+  "evidence": true,
+  "evidence_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+  "hero": true,
+  "hero_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+ },
  "amazon-buys-decart-optimization-stack-75b": {
   "credit_name": "Calcalist",
   "evidence": false,
@@ -173,6 +187,20 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
+ },
+ "amazon-ergo-11t-open-weights-trainium3sr": {
+  "credit_name": "About Amazon",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+ },
+ "amazon-ergo-open-weights-model": {
+  "credit_name": "AWS News Blog",
+  "evidence": true,
+  "evidence_from": "https://www.aboutamazon.com/amazon-ergo",
+  "hero": true,
+  "hero_from": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
  },
  "amazon-fauna-home-robotics": {
   "credit_name": "AI Agent Update",
@@ -217,7 +245,7 @@
   "hero_from": "https://www.amd.com/en/blogs/2026/amd-epyc-9006-sp7-based-platforms-are-now-shipping.html"
  },
  "amd-q3-data-center-record": {
-  "credit_name": "AMD 官方新闻稿",
+  "credit_name": "AMD \u5b98\u65b9\u65b0\u95fb\u7a3f",
   "evidence": false,
   "evidence_from": "",
   "hero": false,
@@ -308,7 +336,7 @@
   "hero_from": "https://www.anthropic.com/research/server-firmware-vulnerability"
  },
  "anthropic-claude-for-manufacturing-17-skills": {
-  "credit_name": "Anthropic · Claude",
+  "credit_name": "Anthropic \u00b7 Claude",
   "evidence": true,
   "evidence_from": "https://preprod.tipranks.com/news/the-fly/anthropic-announces-launch-of-claude-for-manufacturing-thefly-news",
   "hero": true,
@@ -546,7 +574,7 @@
   "hero_from": "https://pivotnews.ai/public-sector/candidates-backing-stricter-ai-oversight-win-key"
  },
  "anthropic-s1a-895b-compute": {
-  "credit_name": "gHacks 报道",
+  "credit_name": "gHacks \u62a5\u9053",
   "evidence": true,
   "evidence_from": "https://rrtechpulse.com/stories/anthropic-s1-amendment-895b-compute-commitments/",
   "hero": true,
@@ -685,6 +713,13 @@
   "hero": true,
   "hero_from": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
  },
+ "apple-sues-openai-481-trade-secrets": {
+  "credit_name": "Engadget",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/"
+ },
  "applied-digital-54b-150mw-hyperscaler-lease": {
   "credit_name": "Applied Digital",
   "evidence": false,
@@ -693,7 +728,7 @@
   "hero_from": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with"
  },
  "applied-materials-q4-fy2026-record-revenue-1041b-guides-111b": {
-  "credit_name": "StockStory · Applied Materials surprises with Q3 sales, inventory levels improve",
+  "credit_name": "StockStory \u00b7 Applied Materials surprises with Q3 sales, inventory levels improve",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
@@ -755,6 +790,13 @@
   "hero": true,
   "hero_from": "https://aapnews.aap.com.au/news/ai-safety-watchdog-to-be-set-up-after-medicare-breach"
  },
+ "aws-ai-factories-claude-openai-on-premises": {
+  "credit_name": "AWS",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+ },
  "aws-anthropic-claude-on-premises-ai-factories": {
   "credit_name": "Daily AI Brief",
   "evidence": false,
@@ -762,12 +804,54 @@
   "hero": true,
   "hero_from": "https://dailyaibrief.com/news/aws-will-let-enterprises-run-anthropic-claude-in-their-own-data-centers-JHnqXwQ3"
  },
+ "aws-athena-duckdb-scales-distributed": {
+  "credit_name": "GeekWire",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/"
+ },
+ "aws-aurora-agent-ready-database-branching": {
+  "credit_name": "SiliconANGLE",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/"
+ },
+ "aws-context-generally-available-free-graphs": {
+  "credit_name": "About Amazon (AWS official)",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation"
+ },
  "aws-emulator-agents-wrote-every-line": {
   "credit_name": "About Amazon",
   "evidence": true,
   "evidence_from": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
   "hero": true,
   "hero_from": "https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator"
+ },
+ "aws-greenlight-automated-reasoning-agent-guardrails": {
+  "credit_name": "GeekWire",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/"
+ },
+ "aws-greenlight-iam-agents-math-rules": {
+  "credit_name": "TechRepublic",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/"
+ },
+ "aws-p7-rubin-ec2-generally-available": {
+  "credit_name": "AWS News Feed",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://aws-news.com/article/2026-12-01-amazon-ec2-p7-verarubin-ultraservers-and-p7-rubin-instances-are-now-generally-available"
  },
  "aws-project-c2-code-confidence": {
   "credit_name": "Amazon",
@@ -824,6 +908,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/"
+ },
+ "baseten-3b-raise-30b-valuation": {
+  "credit_name": "Crypto Briefing",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/"
  },
  "belfort-bel-0-encrypted-llm-2-tokens": {
   "credit_name": "Unite.AI",
@@ -973,7 +1064,7 @@
   "hero_from": "https://runtimewire.com/article/cat-wu-joins-openai-core-products-product-management"
  },
  "cerebras-q3-2026-adjusted-revenue-2309m-raises-2026-forecast": {
-  "credit_name": "InvestingLive · Cerebras raises 2026 outlook, sees revenue tripling in 2027 as $26bn backlog builds",
+  "credit_name": "InvestingLive \u00b7 Cerebras raises 2026 outlook, sees revenue tripling in 2027 as $26bn backlog builds",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
@@ -992,6 +1083,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats"
+ },
+ "character-ai-auction-smirks-pangs-32m": {
+  "credit_name": "Character.ai",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": false,
+  "hero_from": ""
  },
  "character-ai-chat-auction-dec-1": {
   "credit_name": "TechTimes",
@@ -1064,7 +1162,7 @@
   "hero_from": "https://blogs.cisco.com/news/expanding-the-defenders-window-with-self-defending-infrastructure"
  },
  "cisco-q1-fy2027-record-revenue-185b-ai-infrastructure-9b": {
-  "credit_name": "Cisco · Newsroom",
+  "credit_name": "Cisco \u00b7 Newsroom",
   "evidence": true,
   "evidence_from": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html",
   "hero": true,
@@ -1097,6 +1195,20 @@
   "evidence_from": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data",
   "hero": true,
   "hero_from": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
+ },
+ "claude-install-as-app-desktop-apps": {
+  "credit_name": "Anthropic",
+  "evidence": true,
+  "evidence_from": "https://claude.com/resources/articles/install-as-app",
+  "hero": true,
+  "hero_from": "https://claude.com/resources/articles/install-as-app"
+ },
+ "claude-invariant-subspace-counterexample": {
+  "credit_name": "Anthropic formal-math",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
  },
  "claude-sabotage-claims-295-session-test": {
   "credit_name": "Wccftech",
@@ -1153,6 +1265,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://blog.cloudflare.com/search-for-agents/"
+ },
+ "cognex-realsense-500m-acquisition-robot-vision": {
+  "credit_name": "Unite.AI",
+  "evidence": true,
+  "evidence_from": "https://www.unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots/",
+  "hero": true,
+  "hero_from": "https://www.unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots/"
  },
  "cognition-devin-bots-persistent-ai-managers": {
   "credit_name": "Cognition",
@@ -1329,6 +1448,13 @@
   "hero": true,
   "hero_from": "https://dnainsider.news/en/signal/google-deepmind-adds-cheminformatics-skills-to-google-antigravity-for-compound-search-and-macrocycle-design-902c0dba"
  },
+ "deepmind-cellgemma-cancer-car-t-gpnmb": {
+  "credit_name": "Google DeepMind",
+  "evidence": true,
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "hero": true,
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+ },
  "deepmind-gemini-agents-lean-quantum-algorithms": {
   "credit_name": "GitHub",
   "evidence": false,
@@ -1385,6 +1511,13 @@
   "hero": true,
   "hero_from": "https://www.caixinglobal.com/2026-11-20/deepseek-closes-100-billion-yuan-funding-round-102506825.html"
  },
+ "deepseek-open-weight-release-gate": {
+  "credit_name": "Reuters",
+  "evidence": true,
+  "evidence_from": "https://aiweekly.co/alerts/deepseek-sets-three-tier-gate-on-frontier-open-weight-releases",
+  "hero": true,
+  "hero_from": "https://dukecountry.fm/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/"
+ },
  "deepseek-v4-pro-shutdown-resistance-concordia-audit": {
   "credit_name": "explainx.ai, reporting Concordia AI's assessment",
   "evidence": false,
@@ -1405,6 +1538,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://www.investors.com/news/technology/dell-stock-fiscal-q3-2027-earnings/"
+ },
+ "discovery-loop-1-2b-seed-jeff-dean": {
+  "credit_name": "Discovery Loop",
+  "evidence": true,
+  "evidence_from": "https://news.bloomberglaw.com/private-equity/ex-google-ai-scientist-jeff-dean-raises-1-2-billion-for-startup",
+  "hero": true,
+  "hero_from": "https://www.discoveryloop.com/blog/our-seed-round/"
  },
  "doj-no-formal-probe-huang-reinstatement": {
   "credit_name": "New York Post",
@@ -1434,6 +1574,13 @@
   "hero": true,
   "hero_from": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46Q1J2:0-edgevana-signs-700-mln-in-ai-infrastructure-agreements-as-committed-demand-reaches-7-bln/"
  },
+ "eight-tech-giants-back-post-quantum-push": {
+  "credit_name": "Anthropic",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+ },
  "embo-110m-seed-a16z-robot-world-models": {
   "credit_name": "Unite.ai",
   "evidence": true,
@@ -1455,12 +1602,33 @@
   "hero": true,
   "hero_from": "https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/"
  },
+ "etched-40b-valuation-khosla-sohu": {
+  "credit_name": "Daily AI Brief",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://dailyaibrief.com/news/etched-khosla-ventures-round-40-billion-valuation-AOImOVp6"
+ },
+ "eu-ai-act-nudifier-ban-marking-deadline": {
+  "credit_name": "Datafloq",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://datafloq.com/eu-ai-act-why-the-delay-headlines-mislead-companies-running-ai-tools/"
+ },
  "eu-gemini-press-copyright": {
-  "credit_name": "Morningstar 转发道琼斯报道",
+  "credit_name": "Morningstar \u8f6c\u53d1\u9053\u743c\u65af\u62a5\u9053",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://www.morningstar.com/news/dow-jones/202611035398/eu-court-adviser-warns-ai-chatbots-could-risk-infringing-copyright-law"
+ },
+ "eu-meta-dsa-scam-ads-preliminary-findings": {
+  "credit_name": "Unite.AI",
+  "evidence": true,
+  "evidence_from": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/",
+  "hero": true,
+  "hero_from": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/"
  },
  "european-commission-confirms-ai-assisted-cyberattack": {
   "credit_name": "The Register",
@@ -1666,11 +1834,18 @@
   "hero_from": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
  },
  "google-gemini-4-hydrogen-fast-agentic-model": {
-  "credit_name": "Google · The Keyword",
+  "credit_name": "Google \u00b7 The Keyword",
   "evidence": true,
   "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
   "hero": true,
   "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+ },
+ "google-gemini-4-live-live-translate": {
+  "credit_name": "Google",
+  "evidence": true,
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "hero": true,
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
  },
  "google-gemini-4-neon-coding-agent-index": {
   "credit_name": "Google",
@@ -1749,6 +1924,13 @@
   "hero": true,
   "hero_from": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models"
  },
+ "google-medgemma-2-healthcare-open-model": {
+  "credit_name": "Google",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+ },
  "google-mirror-dimension-simulated-internet": {
   "credit_name": "Google Blog",
   "evidence": true,
@@ -1819,6 +2001,20 @@
   "hero": true,
   "hero_from": "https://www.understandingai.org/p/i-spoke-to-seven-physics-experts"
  },
+ "gpt-6-protein-design-35-of-322": {
+  "credit_name": "CASRAI",
+  "evidence": true,
+  "evidence_from": "https://explainx.ai/blog/openai-gpt-6-intrinsic-protein-design-onava-lab-binding-november-2026",
+  "hero": true,
+  "hero_from": "https://casrai.org/news/openai-gpt-6-protein-design-preprint-wet-lab-binders-2026"
+ },
+ "gptzero-linkedin-ai-written-posts": {
+  "credit_name": "GPTZero",
+  "evidence": true,
+  "evidence_from": "https://www.unite.ai/gptzero-flags-41-6-of-linkedin-posts-scanned-as-ai-written/",
+  "hero": true,
+  "hero_from": "https://gptzero.me/news/scrolling-through-ghosts"
+ },
  "grok-bot-31-unapproved-requests-newcore": {
   "credit_name": "NewCore",
   "evidence": false,
@@ -1839,6 +2035,13 @@
   "evidence_from": "https://www.quiverquant.com/news/HIVE%20Digital%20Technologies%20(HIVE)%20Releases%20Q2%202027%20Earnings:%20Revenue%20Down,%20Net%20Loss%20Widens",
   "hero": true,
   "hero_from": "https://www.quiverquant.com/news/HIVE%20Digital%20Technologies%20(HIVE)%20Releases%20Q2%202027%20Earnings:%20Revenue%20Down,%20Net%20Loss%20Widens"
+ },
+ "house-passes-baaja-permitting-bill-data-centers": {
+  "credit_name": "Associated Press",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.reflector.com/news/national/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/article_29f0ca34-d33c-5378-8bdd-7187aacbcf15.html"
  },
  "house-rsi-safety-act-self-improving-ai-oversight": {
   "credit_name": "Politico, via McKinney Times",
@@ -1916,6 +2119,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://news.uchicago.edu/story/ibms-most-advanced-quantum-computer-unveiled-uchicagos-hyde-park-labs"
+ },
+ "icecat-sues-openai-155m-training-data": {
+  "credit_name": "Icecat",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/"
  },
  "infineon-fy2026-results-20b-fy2027-guide-datacentre-4b": {
   "credit_name": "Global Banking and Finance (Reuters)",
@@ -2002,7 +2212,7 @@
   "hero_from": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code"
  },
  "kakao-mobility-nvidia-level4-mou": {
-  "credit_name": "Korea JoongAng Daily, reporting the Kakao Mobility–Nvidia MOU signing",
+  "credit_name": "Korea JoongAng Daily, reporting the Kakao Mobility\u2013Nvidia MOU signing",
   "evidence": true,
   "evidence_from": "https://www.unite.ai/kakao-mobility-signs-nvidia-mou-for-level-4-autonomous-driving/",
   "hero": true,
@@ -2175,6 +2385,20 @@
   "evidence_from": "https://techcrunch.com/2026/11/09/meta-expands-instagrams-ai-age-guessing-tech-globally/",
   "hero": true,
   "hero_from": "https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/"
+ },
+ "meta-instagram-unlabeled-ai-content-recommendations": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+ },
+ "meta-muse-charm-299-agent-buys-itself": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
  },
  "meta-muse-ember-smallest-model-haiku-cost": {
   "credit_name": "Meta AI Research",
@@ -2463,6 +2687,13 @@
   "hero": true,
   "hero_from": "https://aiparabellum.com/microsoft-mai-code-2-cheaper-coding-models-github-copilot/"
  },
+ "microsoft-outlook-outage-500m-cost": {
+  "credit_name": "CNBC via NewsFilter",
+  "evidence": true,
+  "evidence_from": "https://genexusalpha.com/news/2026-12-01-microsoft-outlook-outage-500-million-cost/",
+  "hero": true,
+  "hero_from": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276"
+ },
  "microsoft-substack-acquisition-talks-newsletter-slowdown": {
   "credit_name": "TechCrunch",
   "evidence": true,
@@ -2490,6 +2721,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://kurums.com/venture-funding-rounds-this-week-2026-11-09/"
+ },
+ "mistral-crashtral-crash-physics-model": {
+  "credit_name": "The Decoder",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
  },
  "mistral-multimodal-embed-clipstral": {
   "credit_name": "Mistral AI",
@@ -2687,6 +2925,13 @@
   "hero": false,
   "hero_from": ""
  },
+ "nsa-post-quantum-immediate-transition": {
+  "credit_name": "Cloudflare",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.cloudflare.com/blog/project-quantum-leap/"
+ },
  "nuvacore-200m-series-a-22b-cpu": {
   "credit_name": "Crypto Briefing",
   "evidence": false,
@@ -2694,12 +2939,26 @@
   "hero": true,
   "hero_from": "https://cryptobriefing.com/nuvacore-200m-funding-arm-valuation/"
  },
+ "nvidia-10q-delay-reported-shares-slide": {
+  "credit_name": "ZeroHedge",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.zerohedge.com:443/markets/nvidia-tumbles-reported-delay-10-q-filing"
+ },
  "nvidia-290m-crypto-mining-settlement": {
   "credit_name": "The Block",
   "evidence": false,
   "evidence_from": "",
   "hero": false,
   "hero_from": ""
+ },
+ "nvidia-a800-chinese-satellite-iran-us-bases": {
+  "credit_name": "Crypto Briefing",
+  "evidence": true,
+  "evidence_from": "https://augerton.com/news/2026/12/03/iran-revolutionary-guard-chinese-satellite-nvidia/",
+  "hero": true,
+  "hero_from": "https://cryptobriefing.com/nvidia-chips-iranian-satellite-us-bases/"
  },
  "nvidia-ai-day-seoul-physical-ai-nemotron": {
   "credit_name": "Aju Press, reporting from Nvidia AI Day Seoul 2026",
@@ -2786,7 +3045,7 @@
   "hero_from": "https://longbridge.com/en/news/306481119"
  },
  "nvidia-city-ai-physical-agentic": {
-  "credit_name": "NVIDIA 官方博客",
+  "credit_name": "NVIDIA \u5b98\u65b9\u535a\u5ba2",
   "evidence": true,
   "evidence_from": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/",
   "hero": true,
@@ -2848,6 +3107,27 @@
   "hero": true,
   "hero_from": "https://www.lapost.com/content/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports"
  },
+ "nvidia-huang-admits-chip-diversion-doj-subpoenas": {
+  "credit_name": "Engadget",
+  "evidence": true,
+  "evidence_from": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+  "hero": true,
+  "hero_from": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
+ },
+ "nvidia-huang-confirms-mellanox-nonpublic-agreement": {
+  "credit_name": "Aileron Daily",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://ailerondaily.com/every-line-of-questioning-at-jensen-huangs-senate-hearing-senator-by-senator/"
+ },
+ "nvidia-huang-house-testimony-outcome": {
+  "credit_name": "NPR",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.nprillinois.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security"
+ },
  "nvidia-huang-house-testimony-statement": {
   "credit_name": "CNN",
   "evidence": false,
@@ -2868,6 +3148,20 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/"
+ },
+ "nvidia-huang-senate-hearing-concludes": {
+  "credit_name": "Clash Report",
+  "evidence": true,
+  "evidence_from": "https://www.telegram.com/story/news/politics/2026/12/03/elizabeth-warren-accuses-nvidia-ceo-jensen-huang-of-lying/93069702007/",
+  "hero": true,
+  "hero_from": "https://clashreport.com/world/articles/huang-senate-nvidia-chip-smuggling-0c7svxaymiw"
+ },
+ "nvidia-huang-senate-hearing-public-testimony": {
+  "credit_name": "WMOT / NPR",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.wmot.org/2026-12-03/watch-live-nvidia-ceo-jensen-huang-testifies-to-senate-committee"
  },
  "nvidia-huang-weighs-comeback-ft-reports": {
   "credit_name": "Reuters",
@@ -2897,12 +3191,33 @@
   "hero": true,
   "hero_from": "https://nypost.com/2026/11/17/business/nvidia-reports-strong-earnings-as-embattled-ai-giant-reels-from-jensen-huang-scandal/"
  },
+ "nvidia-kyber-galaxy-spacex-orbital-datacenter": {
+  "credit_name": "Interesting Engineering",
+  "evidence": true,
+  "evidence_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
+  "hero": true,
+  "hero_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers"
+ },
+ "nvidia-lawyer-contradicts-huang-teter-testimony": {
+  "credit_name": "House Foreign Affairs Committee",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/"
+ },
  "nvidia-nemotron-image-30b-open-weights": {
   "credit_name": "Hugging Face",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+ },
+ "nvidia-nt10q-material-weakness-icfr": {
+  "credit_name": "ZeroHedge",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.zerohedge.com/markets/nvidia-tumbles-reported-delay-10-q-filing"
  },
  "nvidia-point2-korea-rf": {
   "credit_name": "NVIDIA",
@@ -2959,6 +3274,20 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/"
+ },
+ "nvidia-teter-chinese-firms-shaped-h200-guardrails": {
+  "credit_name": "TECHi",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.techi.com/nvidia-general-counsel-teter-house-interview-h200-conditions-chinese-firms-mellanox/"
+ },
+ "nvidia-trump-defends-huang-clearance-ended-november": {
+  "credit_name": "Reuters",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://dukecountry.fm/2026/12/04/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang/"
  },
  "nvidia-vera-rubin-azure-running-ignite": {
   "credit_name": "NVIDIA Blog",
@@ -3030,6 +3359,20 @@
   "hero": true,
   "hero_from": "https://gizmodo.com/openai-and-anthropic-employees-are-reportedly-clashing-with-company-leaders-over-ai-safety-2000844953"
  },
+ "openai-anthropic-post-quantum-joint-statement": {
+  "credit_name": "Anthropic",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ "openai-astra-aisi-zero-energy-cyber-range": {
+  "credit_name": "UK AI Security Institute",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+ },
  "openai-backs-chip-export-control-bills": {
   "credit_name": "Bloomberg Law",
   "evidence": false,
@@ -3100,12 +3443,26 @@
   "hero": true,
   "hero_from": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit"
  },
+ "openai-cursor-cutoff-reversed-spacex": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+ },
  "openai-dan-driscoll-national-security": {
   "credit_name": "Unite.AI independent report",
   "evidence": true,
   "evidence_from": "https://www.unite.ai/former-army-secretary-dan-driscoll-joins-openai-as-senior-counselor/",
   "hero": true,
   "hero_from": "https://www.unite.ai/former-army-secretary-dan-driscoll-joins-openai-as-senior-counselor/"
+ },
+ "openai-daybreak-aws-bedrock-25m-credits": {
+  "credit_name": "SI Rumors",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://sirumors.com/n/s-574d73863e27/"
  },
  "openai-daybreak-red-team-defense-factory": {
   "credit_name": "The Register",
@@ -3121,6 +3478,13 @@
   "hero": true,
   "hero_from": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/"
  },
+ "openai-dots-chatgpt-plus-worldwide": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+ },
  "openai-embedded-assessors-apollo-metr-transluce-goodfire": {
   "credit_name": "TechCrunch",
   "evidence": true,
@@ -3134,6 +3498,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html"
+ },
+ "openai-foundation-167b-largest-us-charity": {
+  "credit_name": "Techmeme via The Tech Street Now",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://thetechstreetnow.com/filing-openai-foundation-held-rights-to-26-8b-in-openai-shares-and-140-2b-in-for-profit-equity-at-end-of-2025-making-it-the-largest-us-charity-at-167b/"
  },
  "openai-gpt-6-2-astra-sol-release": {
   "credit_name": "WinBuzzer",
@@ -3169,6 +3540,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://www.computerworld.com/article/4253890/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee-2.html"
+ },
+ "openai-gpt-62-cyber-daybreak-bedrock-25m-credits": {
+  "credit_name": "TSN",
+  "evidence": true,
+  "evidence_from": "https://tsnmedia.org/daybreak-bedrock/",
+  "hero": true,
+  "hero_from": "https://tsnmedia.org/daybreak-bedrock/"
  },
  "openai-gpt-62-sol-chat-tab": {
   "credit_name": "9to5Mac",
@@ -3310,12 +3688,26 @@
   "hero": true,
   "hero_from": "https://www.unite.ai/openai-to-acquire-pierre-computer-and-bring-code-storage-to-codex/"
  },
+ "openai-poincare-conjecture-disproof": {
+  "credit_name": "OpenAI",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+ },
  "openai-q3-2026-revenue-10b-anthropic-17b": {
   "credit_name": "Seeking Alpha",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://seekingalpha.com/news/4670166-openai-revenue-tops-10b-in-q3-report"
+ },
+ "openai-q4-revenue-target-miss": {
+  "credit_name": "Investor's Business Daily",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/"
  },
  "openai-research-acceleration-jagged-frontier": {
   "credit_name": "Superpower Daily",
@@ -3330,6 +3722,20 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+ },
+ "openai-salesforce-chatgptforce": {
+  "credit_name": "Salesforce",
+  "evidence": true,
+  "evidence_from": "https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/",
+  "hero": true,
+  "hero_from": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+ },
+ "openai-spacex-grok-build-deal": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
  },
  "openai-superintelligence-limits-people-in-control": {
   "credit_name": "Clash Report",
@@ -3436,6 +3842,13 @@
   "hero": true,
   "hero_from": "https://www.thingsofbusiness.in/news/59cdccc996/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results"
  },
+ "perplexity-autonomous-ai-attacker-defense": {
+  "credit_name": "Perplexity",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+ },
  "perplexity-time-machine-past-web-search": {
   "credit_name": "Perplexity",
   "evidence": true,
@@ -3486,7 +3899,7 @@
   "hero_from": "https://cryptobriefing.com/quanta-computer-record-revenue-ai-servers-margin/"
  },
  "rebellions-nvidia-nvlink-fusion-sovereign-ai": {
-  "credit_name": "Aju Press, reporting the Rebellions–Nvidia–SK Telecom announcement at Nvidia AI Day Seoul",
+  "credit_name": "Aju Press, reporting the Rebellions\u2013Nvidia\u2013SK Telecom announcement at Nvidia AI Day Seoul",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
@@ -3519,6 +3932,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox/"
+ },
+ "salesforce-chatgptforce-crm-inside-chatgpt": {
+  "credit_name": "CIO",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html"
  },
  "samsung-first-humanoid-ces-2027-debut": {
   "credit_name": "Engadget, Samsung humanoid CES report",
@@ -3576,6 +3996,13 @@
   "hero": true,
   "hero_from": "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/"
  },
+ "shopify-bfcm-181b-ai-orders-66x": {
+  "credit_name": "Shopify",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.shopify.com/news/bfcm-data-2026"
+ },
  "shorter-riemann-proof-paranoid-comparator-pass": {
   "credit_name": "GitHub",
   "evidence": true,
@@ -3591,11 +4018,11 @@
   "hero_from": "https://press.siemens.com/global/en/event/fourth-quarter-and-preliminary-figures-fiscal-2026"
  },
  "sierra-175b-series-f-30b-valuation": {
-  "hero": true,
-  "evidence": true,
   "credit_name": "Unite.AI",
-  "hero_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/",
-  "evidence_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/"
+  "evidence": true,
+  "evidence_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/",
+  "hero": true,
+  "hero_from": "https://www.unite.ai/sierra-raises-1-75b-in-series-f-funding-at-30b-valuation/"
  },
  "sierra-series-f-30b": {
   "credit_name": "TechCrunch",
@@ -3653,6 +4080,13 @@
   "hero": true,
   "hero_from": "https://www.snowflake.com/en/blog/ai-agents-governed-data-business-context/"
  },
+ "snowflake-q3-fy2027-earnings-43pct-growth": {
+  "credit_name": "Snowflake",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": false,
+  "hero_from": ""
+ },
  "softbank-abb-blocked": {
   "credit_name": "ABB",
   "evidence": false,
@@ -3680,6 +4114,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://www.tradingview.com/news/DJN_DN20261119011325:0-asian-equities-fall-as-anthropic-s-blockbuster-ipo-fails-to-staunch-ai-stock-selloff/"
+ },
+ "soket-ai-eka-1-27m-seed-india-open-weights": {
+  "credit_name": "CXO Today",
+  "evidence": true,
+  "evidence_from": "https://www.thehindubusinessline.com/info-tech/indiaai-mission-backed-soket-ai-raises-27-million-seed-round/article71764637.ece",
+  "hero": true,
+  "hero_from": "https://cxotoday.com/media-coverage/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai/"
  },
  "soundhound-q3-record-revenue-624": {
   "credit_name": "GlobeNewswire via Quantisnow",
@@ -3828,6 +4269,13 @@
   "hero": true,
   "hero_from": "https://www.fool.com/earnings/call-transcripts/2026/11/06/terawulf-wulf-q3-2026-earnings-call-transcript/"
  },
+ "tesla-8k-certified-vote-tallies": {
+  "credit_name": "BigGo Finance",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://finance.biggo.com/news/081b1d7f-97f8-4725-b42f-a8469d982ca2"
+ },
  "tesla-ai5-optimus-cars-stay-ai4": {
   "credit_name": "Paul Tan",
   "evidence": false,
@@ -3857,11 +4305,32 @@
   "hero_from": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/"
  },
  "tesla-robotaxi-fort-worth": {
-  "credit_name": "Not a Tesla App 报道",
+  "credit_name": "Not a Tesla App \u62a5\u9053",
   "evidence": true,
   "evidence_from": "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth",
   "hero": true,
   "hero_from": "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth"
+ },
+ "tesla-shareholder-meeting-vote-results": {
+  "credit_name": "BigGo Finance",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://finance.biggo.com/news/1c9d2aee-450a-46a9-99f8-15eaaff0b4d8"
+ },
+ "tesla-spacex-merger-talks-called-off": {
+  "credit_name": "Morningstar",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://www.morningstar.com/news/marketwatch/2026120729/teslas-stock-slides-as-spacex-merger-talks-are-called-off"
+ },
+ "tesla-spacex-no-merger-deal-yet": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
  },
  "thinking-machines-inkling-2-mini-open-weights": {
   "credit_name": "Thinking Machines Lab",
@@ -3946,6 +4415,13 @@
   "evidence_from": "",
   "hero": true,
   "hero_from": "https://edgeconsultancykw.com/tsmc-board-anthropic-openai-stakes-500-million-dividend-nt-9-capital-appropriations-40-93-billion/"
+ },
+ "tsmc-arizona-100b-dispute": {
+  "credit_name": "TechCrunch",
+  "evidence": false,
+  "evidence_from": "",
+  "hero": true,
+  "hero_from": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
  },
  "tsmc-october-2026-revenue-5869b-597pct-yoy": {
   "credit_name": "TradingKey",
@@ -4143,6 +4619,13 @@
   "hero": true,
   "hero_from": "https://www.cnbc.com/2026/11/07/dave-wehner-meta-fireworks-cfo.html"
  },
+ "white-house-ai-accord-first-safety-deadlines": {
+  "credit_name": "OOSSA",
+  "evidence": true,
+  "evidence_from": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs",
+  "hero": true,
+  "hero_from": "https://oossa.com/en/trump-ai-task-force-sets-deadlines-but-the-pledge-has-no-clear-penalties"
+ },
  "windows-fastunlock-narrator-lock-screen-bypass-bitlocker": {
   "credit_name": "The Hacker News",
   "evidence": false,
@@ -4213,487 +4696,11 @@
   "hero": true,
   "hero_from": "https://lifestyle.q923radio.com/story/562220/zeta-global-reports-21st-consecutive-beat-and-raise-quarter-generates-positive-gaap-net-income-in-3q26-ytd-and-achieves-the-rule-of-71/"
  },
- "aws-greenlight-automated-reasoning-agent-guardrails": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "GeekWire",
-  "hero_from": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
-  "evidence_from": ""
- },
- "aws-p7-rubin-ec2-generally-available": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "AWS News Feed",
-  "hero_from": "https://aws-news.com/article/2026-12-01-amazon-ec2-p7-verarubin-ultraservers-and-p7-rubin-instances-are-now-generally-available",
-  "evidence_from": ""
- },
- "aws-context-generally-available-free-graphs": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "About Amazon (AWS official)",
-  "hero_from": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
-  "evidence_from": ""
- },
- "aws-athena-duckdb-scales-distributed": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "GeekWire",
-  "hero_from": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
-  "evidence_from": ""
- },
- "openai-daybreak-aws-bedrock-25m-credits": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "SI Rumors",
-  "hero_from": "https://sirumors.com/n/s-574d73863e27/",
-  "evidence_from": ""
- },
- "amazon-ergo-open-weights-model": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "AWS News Blog",
-  "hero_from": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-  "evidence_from": "https://www.aboutamazon.com/amazon-ergo"
- },
- "amazon-bedrock-gateway-smart-routing": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Amazon",
-  "hero_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
-  "evidence_from": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
- },
- "nvidia-huang-house-testimony-outcome": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "NPR",
-  "hero_from": "https://www.nprillinois.org/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
-  "evidence_from": ""
- },
- "openai-astra-aisi-zero-energy-cyber-range": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "UK AI Security Institute",
-  "hero_from": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-  "evidence_from": ""
- },
- "house-passes-baaja-permitting-bill-data-centers": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Associated Press",
-  "hero_from": "https://www.reflector.com/news/national/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/article_29f0ca34-d33c-5378-8bdd-7187aacbcf15.html",
-  "evidence_from": ""
- },
- "microsoft-outlook-outage-500m-cost": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "CNBC via NewsFilter",
-  "hero_from": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276",
-  "evidence_from": "https://genexusalpha.com/news/2026-12-01-microsoft-outlook-outage-500-million-cost/"
- },
- "openai-foundation-167b-largest-us-charity": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Techmeme via The Tech Street Now",
-  "hero_from": "https://thetechstreetnow.com/filing-openai-foundation-held-rights-to-26-8b-in-openai-shares-and-140-2b-in-for-profit-equity-at-end-of-2025-making-it-the-largest-us-charity-at-167b/",
-  "evidence_from": ""
- },
- "nvidia-huang-admits-chip-diversion-doj-subpoenas": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Engadget",
-  "hero_from": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-  "evidence_from": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
- },
- "meta-muse-charm-299-agent-buys-itself": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-  "evidence_from": ""
- },
- "etched-40b-valuation-khosla-sohu": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Daily AI Brief",
-  "hero_from": "https://dailyaibrief.com/news/etched-khosla-ventures-round-40-billion-valuation-AOImOVp6",
-  "evidence_from": ""
- },
- "deepmind-cellgemma-cancer-car-t-gpnmb": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Google DeepMind",
-  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
- },
- "shopify-bfcm-181b-ai-orders-66x": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Shopify",
-  "hero_from": "https://www.shopify.com/news/bfcm-data-2026",
-  "evidence_from": ""
- },
- "aws-aurora-agent-ready-database-branching": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "SiliconANGLE",
-  "hero_from": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
-  "evidence_from": ""
- },
- "eu-ai-act-nudifier-ban-marking-deadline": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Datafloq",
-  "hero_from": "https://datafloq.com/eu-ai-act-why-the-delay-headlines-mislead-companies-running-ai-tools/",
-  "evidence_from": ""
- },
- "meta-instagram-unlabeled-ai-content-recommendations": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-  "evidence_from": ""
- },
- "google-gemini-4-live-live-translate": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Google",
-  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
- },
- "discovery-loop-1-2b-seed-jeff-dean": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Discovery Loop",
-  "hero_from": "https://www.discoveryloop.com/blog/our-seed-round/",
-  "evidence_from": "https://news.bloomberglaw.com/private-equity/ex-google-ai-scientist-jeff-dean-raises-1-2-billion-for-startup"
- },
- "character-ai-auction-smirks-pangs-32m": {
-  "hero": false,
-  "evidence": false,
-  "credit_name": "Character.ai",
-  "hero_from": "",
-  "evidence_from": ""
- },
- "openai-salesforce-chatgptforce": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Salesforce",
-  "hero_from": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
-  "evidence_from": "https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/"
- },
- "nvidia-kyber-galaxy-spacex-orbital-datacenter": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Interesting Engineering",
-  "hero_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
-  "evidence_from": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers"
- },
- "aws-greenlight-iam-agents-math-rules": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechRepublic",
-  "hero_from": "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/",
-  "evidence_from": ""
- },
- "openai-spacex-grok-build-deal": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-  "evidence_from": ""
- },
- "openai-dots-chatgpt-plus-worldwide": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-  "evidence_from": ""
- },
- "eight-tech-giants-back-post-quantum-push": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Anthropic",
-  "hero_from": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-  "evidence_from": ""
- },
- "claude-install-as-app-desktop-apps": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Anthropic",
-  "hero_from": "https://claude.com/resources/articles/install-as-app",
-  "evidence_from": "https://claude.com/resources/articles/install-as-app"
- },
- "gpt-6-protein-design-35-of-322": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "CASRAI",
-  "hero_from": "https://casrai.org/news/openai-gpt-6-protein-design-preprint-wet-lab-binders-2026",
-  "evidence_from": "https://explainx.ai/blog/openai-gpt-6-intrinsic-protein-design-onava-lab-binding-november-2026"
- },
- "amazon-ergo-11t-open-weights-trainium3sr": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "About Amazon",
-  "hero_from": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-  "evidence_from": ""
- },
- "openai-gpt-62-cyber-daybreak-bedrock-25m-credits": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "TSN",
-  "hero_from": "https://tsnmedia.org/daybreak-bedrock/",
-  "evidence_from": "https://tsnmedia.org/daybreak-bedrock/"
- },
- "nvidia-lawyer-contradicts-huang-teter-testimony": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "House Foreign Affairs Committee",
-  "hero_from": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/",
-  "evidence_from": ""
- },
- "nvidia-teter-chinese-firms-shaped-h200-guardrails": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TECHi",
-  "hero_from": "https://www.techi.com/nvidia-general-counsel-teter-house-interview-h200-conditions-chinese-firms-mellanox/",
-  "evidence_from": ""
- },
- "nvidia-a800-chinese-satellite-iran-us-bases": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Crypto Briefing",
-  "hero_from": "https://cryptobriefing.com/nvidia-chips-iranian-satellite-us-bases/",
-  "evidence_from": "https://augerton.com/news/2026/12/03/iran-revolutionary-guard-chinese-satellite-nvidia/"
- },
- "eu-meta-dsa-scam-ads-preliminary-findings": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Unite.AI",
-  "hero_from": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/",
-  "evidence_from": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/"
- },
- "gptzero-linkedin-ai-written-posts": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "GPTZero",
-  "hero_from": "https://gptzero.me/news/scrolling-through-ghosts",
-  "evidence_from": "https://www.unite.ai/gptzero-flags-41-6-of-linkedin-posts-scanned-as-ai-written/"
- },
- "icecat-sues-openai-155m-training-data": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Icecat",
-  "hero_from": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/",
-  "evidence_from": ""
- },
- "soket-ai-eka-1-27m-seed-india-open-weights": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "CXO Today",
-  "hero_from": "https://cxotoday.com/media-coverage/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai/",
-  "evidence_from": "https://www.thehindubusinessline.com/info-tech/indiaai-mission-backed-soket-ai-raises-27-million-seed-round/article71764637.ece"
- },
  "zeta-tealium-525m-acquisition-customer-data": {
-  "hero": true,
-  "evidence": true,
   "credit_name": "6ix",
-  "hero_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era",
-  "evidence_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era"
- },
- "cognex-realsense-500m-acquisition-robot-vision": {
-  "hero": true,
   "evidence": true,
-  "credit_name": "Unite.AI",
-  "hero_from": "https://www.unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots/",
-  "evidence_from": "https://www.unite.ai/cognex-closes-realsense-deal-adding-depth-sensing-for-robots/"
- },
- "agibot-9b-valuation-multi-billion-yuan-round": {
+  "evidence_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era",
   "hero": true,
-  "evidence": true,
-  "credit_name": "Dealroom",
-  "hero_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/",
-  "evidence_from": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/"
- },
- "mistral-crashtral-crash-physics-model": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "The Decoder",
-  "hero_from": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-  "evidence_from": ""
- },
- "nvidia-huang-senate-hearing-public-testimony": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "WMOT / NPR",
-  "hero_from": "https://www.wmot.org/2026-12-03/watch-live-nvidia-ceo-jensen-huang-testifies-to-senate-committee",
-  "evidence_from": ""
- },
- "baseten-3b-raise-30b-valuation": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Crypto Briefing",
-  "hero_from": "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/",
-  "evidence_from": ""
- },
- "salesforce-chatgptforce-crm-inside-chatgpt": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "CIO",
-  "hero_from": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html",
-  "evidence_from": ""
- },
- "nvidia-huang-senate-hearing-concludes": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Clash Report",
-  "hero_from": "https://clashreport.com/world/articles/huang-senate-nvidia-chip-smuggling-0c7svxaymiw",
-  "evidence_from": "https://www.telegram.com/story/news/politics/2026/12/03/elizabeth-warren-accuses-nvidia-ceo-jensen-huang-of-lying/93069702007/"
- },
- "deepseek-open-weight-release-gate": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Reuters",
-  "hero_from": "https://dukecountry.fm/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/",
-  "evidence_from": "https://aiweekly.co/alerts/deepseek-sets-three-tier-gate-on-frontier-open-weight-releases"
- },
- "tesla-spacex-no-merger-deal-yet": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-  "evidence_from": ""
- },
- "tesla-shareholder-meeting-vote-results": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "BigGo Finance",
-  "hero_from": "https://finance.biggo.com/news/1c9d2aee-450a-46a9-99f8-15eaaff0b4d8",
-  "evidence_from": ""
- },
- "nvidia-huang-confirms-mellanox-nonpublic-agreement": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Aileron Daily",
-  "hero_from": "https://ailerondaily.com/every-line-of-questioning-at-jensen-huangs-senate-hearing-senator-by-senator/",
-  "evidence_from": ""
- },
- "white-house-ai-accord-first-safety-deadlines": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "OOSSA",
-  "hero_from": "https://oossa.com/en/trump-ai-task-force-sets-deadlines-but-the-pledge-has-no-clear-penalties",
-  "evidence_from": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
- },
- "openai-q4-revenue-target-miss": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Investor's Business Daily",
-  "hero_from": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
-  "evidence_from": ""
- },
- "tesla-8k-certified-vote-tallies": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "BigGo Finance",
-  "hero_from": "https://finance.biggo.com/news/081b1d7f-97f8-4725-b42f-a8469d982ca2",
-  "evidence_from": ""
- },
- "nvidia-10q-delay-reported-shares-slide": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "ZeroHedge",
-  "hero_from": "https://www.zerohedge.com:443/markets/nvidia-tumbles-reported-delay-10-q-filing",
-  "evidence_from": ""
- },
- "openai-cursor-cutoff-reversed-spacex": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-  "evidence_from": ""
- },
- "nsa-post-quantum-immediate-transition": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Cloudflare",
-  "hero_from": "https://www.cloudflare.com/blog/project-quantum-leap/",
-  "evidence_from": ""
- },
- "perplexity-autonomous-ai-attacker-defense": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Perplexity",
-  "hero_from": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-  "evidence_from": ""
- },
- "aws-ai-factories-claude-openai-on-premises": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "AWS",
-  "hero_from": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-  "evidence_from": ""
- },
- "claude-invariant-subspace-counterexample": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Anthropic formal-math",
-  "hero_from": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
-  "evidence_from": ""
- },
- "google-medgemma-2-healthcare-open-model": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Google",
-  "hero_from": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-  "evidence_from": ""
- },
- "snowflake-q3-fy2027-earnings-43pct-growth": {
-  "hero": false,
-  "evidence": false,
-  "credit_name": "Snowflake",
-  "hero_from": "",
-  "evidence_from": ""
- },
- "apple-sues-openai-481-trade-secrets": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Engadget",
-  "hero_from": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
-  "evidence_from": ""
- },
- "nvidia-nt10q-material-weakness-icfr": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "ZeroHedge",
-  "hero_from": "https://www.zerohedge.com/markets/nvidia-tumbles-reported-delay-10-q-filing",
-  "evidence_from": ""
- },
- "nvidia-trump-defends-huang-clearance-ended-november": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Reuters",
-  "hero_from": "https://dukecountry.fm/2026/12/04/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang/",
-  "evidence_from": ""
- },
- "tsmc-arizona-100b-dispute": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "TechCrunch",
-  "hero_from": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-  "evidence_from": ""
- },
- "openai-poincare-conjecture-disproof": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "OpenAI",
-  "hero_from": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-  "evidence_from": ""
- },
- "openai-anthropic-post-quantum-joint-statement": {
-  "hero": true,
-  "evidence": false,
-  "credit_name": "Anthropic",
-  "hero_from": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "evidence_from": ""
+  "hero_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era"
  }
 }
