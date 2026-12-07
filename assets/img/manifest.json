@@ -4751,5 +4751,12 @@
   "credit_name": "AI Agent Update",
   "hero_from": "https://aiagentupdate.com/post/grok-build-multiplayer-2026-12-07",
   "evidence_from": ""
+ },
+ "nvidia-openai-microsoft-agent-interoperability-consortium": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Wisevoter",
+  "hero_from": "https://wisevoter.com/world/2026/12/07/nvidia-microsoft-openai-notion-ai-agent-consortium",
+  "evidence_from": ""
  }
 }
