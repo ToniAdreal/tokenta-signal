@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepMind Quietly Drops a Math Library: 27,939 Papers Turned Into Lean Code Overnight — Tokenta Signal</title><meta name="description" content="DeepMind has quietly released Formal Papers on GitHub: 27,939 papers converted by Gemini 4 into Lean 4 formal proofs, all checked by the kernel, with 1,109 flagged for disputed key results — and none of the authors were told in advance.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="DeepMind has quietly released Formal Papers on GitHub: 27,939 papers converted by Gemini 4 into Lean 4 formal proofs, all checked by the kernel, with 1,109 flagged for disputed key results — and none of the authors were told in advance.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.07 14:41 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 643 · TESLA × SPACEX · Reuters</span><span><span class="live">●</span> ISSUE 642 · OPENAI × MATHEMATICS · OpenAI</span><span><span class="live">●</span> ISSUE 641 · TSMC × WASHINGTON · Reuters</span><span><span class="live">●</span> ISSUE 640 · NVIDIA × WASHINGTON · USA Today</span><span><span class="live">●</span> ISSUE 639 · NVIDIA × GOVERNANCE · SEC EDGAR</span><span><span class="live">●</span> ISSUE 638 · NVIDIA × GOVERNANCE · Reuters</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 643 · TESLA × SPACEX · Reuters</span><span><span class="live">●</span> ISSUE 642 · OPENAI × MATHEMATICS · OpenAI</span><span><span class="live">●</span> ISSUE 641 · TSMC × WASHINGTON · Reuters</span><span><span class="live">●</span> ISSUE 640 · NVIDIA × WASHINGTON · USA Today</span><span><span class="live">●</span> ISSUE 639 · NVIDIA × GOVERNANCE · SEC EDGAR</span><span><span class="live">●</span> ISSUE 638 · NVIDIA × GOVERNANCE · Reuters</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">RESEARCH & SCIENCE · SIGNAL REPORT</span>
+<h1>DeepMind Quietly Drops a Math Library: 27,939 Papers Turned Into Lean Code Overnight</h1>
+<p class="deck">The value of this release lies beyond its scale. Machine-checkable mathematics has grown by tens of thousands of papers at a stroke, and formalization has moved from workshop to assembly line. The risk sits in the same scale. A mistranslation makes even the strictest proof worthless. The flags are leads, not verdicts. Until the authors check them, nobody should treat them as settled.</p>
+<div class="meta">ISSUE 414 · 2026-12-04 · SOURCE / <b>Google DeepMind</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">DeepMind</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/deepmind-formal-papers-lean-27939/hero.jpg" alt=""><figcaption class="figcap">IMAGE: i10X News — <a href="https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+<div class="metrics"><div class="metric"><div class="num">27,939</div><div class="lab">FORMALIZED PAPERS</div><div class="desc">The total count of formalized papers in i10X&#x27;s December 5 tally.</div></div><div class="metric"><div class="num">94%</div><div class="lab">FROM 2020 OR LATER</div><div class="desc">The share of papers published in 2020 or later.</div></div><div class="metric"><div class="num">0</div><div class="lab">PROOFS WITH SORRY</div><div class="desc">Every proof passed kernel verification, with no unfinished steps.</div></div></div>
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>DEC 2-4 — 42 period sub-collections go live, the main collection created on December 4, with no blog post or paper alongside.</li><li><b>02</b>DEC 5 — i10X completes a full count and publishes the tally while bulk imports are still landing.</li><li><b>03</b>DEC 5 — The news spreads on X, and the flagged entries are described as AI discovering errors in papers.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>The repositories went live between December 2 and 4, with the main collection created on December 4. No blog post, no paper, no launch event. Within days it had gathered 1,160 stars and 136 forks. Papers are sorted into 42 sub-collections by year of publication, all sharing a common library called PaperLib.</p><p>Each paper is a standalone Lean project with its own metadata file, recording the source, license, model and review status. 27,286 entries name Gemini 4. Every entry carries a review status of agent-reviewed and an author-contact status of not-contacted. Not a single one has passed human review.</p><p>The proofs themselves are solid. The Lean kernel checks each one, and the sorry count is zero. The weakness sits in the translation layer. If a definition or a theorem statement is translated wrong, a correct proof says nothing about the original. DeepMind puts this first in the README, under the heading Expect Mistakes.</p>
+<h2><span class="en">WHAT CHANGED</span>1,109 Flags Are Leads, Not Verdicts</h2><p>i10X read the README of every paper and found 1,109 carrying a Refuted Key Results section — 4.0% of the collection. Mathematics accounts for 2.1%, computer science for 5.9%. One example is a 2024 paper on ergodic theory: several results on the boundary of the unit circle were refuted, while related statements on small circles inside it passed their proofs.</p><p>Flagged does not mean refuted. DeepMind itself cautions that discrepancies in the formalization notes can come from omitted conventions, implicit domain assumptions or AI translation errors, and should not be read as errors in the original papers. Of the 920 flagged papers that can be compared, 219 already have a newer arXiv version from their authors. Some of the problems may long since have been fixed.</p><h2><span class="en">WHY IT MATTERS</span>Empty Repositories and New Ones: the Timeline Is Narrower Than the Headline</h2><p>The claim circulating online is coverage of mathematics from 1,500 years ago to the present. In fact only 23 sub-collections hold any content; the 19 covering 1,500 years ago to 2003 contain only a README and a license. The oldest written work dates to 2004. 94% comes from 2020 or later, and 2026 alone accounts for 5,483 papers.</p><p>The total is still moving. Bulk imports were still landing on December 5, with the latest commit to the 2026 sub-collection at 20:00 that evening. i10X&#x27;s count differs from another tally by one paper. The numbers will keep rising; cite them with a snapshot date.</p><h2><span class="en">THE SHIFT</span>What Changed</h2><div class="metrics"><div class="metric"><div class="lab">FROM HAND FORMALIZATION TO PIPELINE OUTPUT</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From hand proof to pipeline formalization</div><div class="desc">One model produced tens of thousands of machine-checkable proofs in days.</div></div><div class="metric"><div class="lab">FROM PEER REVIEW TO POST-HOC AUTHOR CHECK</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From peer review to post-hoc author check</div><div class="desc">The review column reads machine; the author column reads not contacted.</div></div></div>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>The Proofs Pass. The Translation Has Had No Human Check</h2><p>Tokenta Signal&#x27;s judgment: DeepMind has turned formalization into an assembly line, giving the mathematics literature its first large-scale machine-checkable mirror. The proofs are trustworthy; the translations may not be. These flags are leads awaiting verification, not verdicts. Until the authors take them up, the collection can only remain a half-finished product.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">The totals are a December 5 snapshot; i10X&#x27;s count differs from another tally by one paper, and bulk imports were still landing that day. Lean file counts come in two measures — about 238,000 across the period sub-collections and about 86,000 in the PaperLib library alone — covering different scopes, so do not compare them directly. The flagged entries are only a section inside the formalization notes, and DeepMind explicitly cautions against reading them as errors in the original papers. About 24% of the flagged papers already have a newer arXiv version.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><p>The DeepMind formal-papers main collection: the entry point to the shared PaperLib library and 42 period sub-collections, created on December 4.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">Open collection of machine-checked mathematical and computer science formalizations in Lean 4 ↗</a><br>github.com · 2026-12-04 · Google DeepMind</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>Google DeepMind: Open collection of machine-checked mathematical and computer science formalizations in Lean 4<br><a href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">https://github.com/google-deepmind/formal-papers</a></li><li>i10X News: DeepMind Formal Papers: 27,939 Papers in Lean 4<br><a href="https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results" target="_blank" rel="noopener">https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../black-forest-labs-nvidia-a16z-world-models/">Black Forest Labs Secures Nvidia and a16z Backing to Build World Models</a> <span class="meta">ISSUE 488</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../nvidia-rubin-hpc-nemotron-for-science-sc26/">Nvidia Unveils Rubin HPC GPU With 50,000-Plus Cores and Nemotron for Science at SC26</a> <span class="meta">ISSUE 388</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../apple-health-ai-usage-study-openevidence/">Apple Opens 200,000-Person Health AI Study With OpenEvidence</a> <span class="meta">ISSUE 380</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../deepmind-cellgemma-cancer-car-t-gpnmb/">Cancer Drugs Get Screened on a Computer First: DeepMind Moves Anticancer Screening onto the Workstation</a> <span class="meta">ISSUE 376</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>
