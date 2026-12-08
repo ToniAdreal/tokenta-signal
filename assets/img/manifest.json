@@ -4758,5 +4758,54 @@
   "credit_name": "Wisevoter",
   "hero_from": "https://wisevoter.com/world/2026/12/07/nvidia-microsoft-openai-notion-ai-agent-consortium",
   "evidence_from": ""
+ },
+ "samsung-dram-q4-price-hike-20pct": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TrendForce",
+  "hero_from": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/",
+  "evidence_from": ""
+ },
+ "meta-muse-eu-launch": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Meta Newsroom",
+  "hero_from": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+  "evidence_from": ""
+ },
+ "youtube-ai-music-subscription-payouts": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "evidence_from": ""
+ },
+ "cortical-labs-honda-neurons-food-grid": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Inside BCI",
+  "hero_from": "https://insidebci.com/research/2026-12-04-cortical-labs-honda-embodied-neurocomputation-neurips-2026-1296-stimulation-settings-gridworld/",
+  "evidence_from": ""
+ },
+ "github-copilot-fusion-max-coding-index": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "GitHub Blog",
+  "hero_from": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "evidence_from": ""
+ },
+ "anthropic-claude-code-rct-social-science": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "ExplainX",
+  "hero_from": "https://explainx.ai/blog/anthropic-claude-code-social-science-rct-400-researchers-14-percent-more-projects-december-2026",
+  "evidence_from": ""
+ },
+ "cohere-transcribe-2-nano-open-weight": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Cohere (research blog)",
+  "hero_from": "http://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
+  "evidence_from": ""
  }
 }
