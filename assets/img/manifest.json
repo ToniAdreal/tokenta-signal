@@ -4814,5 +4814,12 @@
   "credit_name": "Microsoft",
   "hero_from": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
   "evidence_from": ""
+ },
+ "cia-briefs-ai-labs-china-intelligence": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Clash Report",
+  "hero_from": "https://clashreport.com/world/articles/cia-ai-companies-china-intelligence-sharing-tssuincxat",
+  "evidence_from": ""
  }
 }
