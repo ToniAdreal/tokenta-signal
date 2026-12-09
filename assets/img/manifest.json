@@ -4821,5 +4821,54 @@
   "credit_name": "Clash Report",
   "hero_from": "https://clashreport.com/world/articles/cia-ai-companies-china-intelligence-sharing-tssuincxat",
   "evidence_from": ""
+ },
+ "google-nano-banana-3-layers-editing": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google (official blog)",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ "openai-nemesiis-dotnet-flaw": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "BleepingComputer",
+  "hero_from": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "evidence_from": ""
+ },
+ "alibaba-happywan-45s-video": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Digital Trends",
+  "hero_from": "https://www.digitaltrends.com/computing/alibabas-new-ai-video-model-fixes-choppy-scene-transitions-with-45-second-single-take-clips/",
+  "evidence_from": ""
+ },
+ "claude-dwarf-planet-tess-tno2": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic (research blog)",
+  "hero_from": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "evidence_from": ""
+ },
+ "canva-cora-ai-assistant-rebuild": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "evidence_from": ""
+ },
+ "nyt-sues-spacexai-grok-copyright": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "evidence_from": ""
+ },
+ "mecka-126m-series-c-robot-data": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+  "evidence_from": ""
  }
 }
