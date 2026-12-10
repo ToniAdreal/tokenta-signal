@@ -5003,5 +5003,19 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
   "evidence_from": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+ },
+ "dario-amodei-time-person-of-the-year-2026": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TIME via PR Newswire",
+  "hero_from": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html",
+  "evidence_from": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+ },
+ "uk-aisi-draft-frontier-ai-safety-standards": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "UK Government",
+  "hero_from": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+  "evidence_from": ""
  }
 }
