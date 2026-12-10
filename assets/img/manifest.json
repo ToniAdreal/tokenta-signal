@@ -4905,5 +4905,12 @@
   "credit_name": "Associated Press",
   "hero_from": "https://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/",
   "evidence_from": ""
+ },
+ "cma-investigates-meta-whatsapp-ai-agents": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Competition and Markets Authority",
+  "hero_from": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+  "evidence_from": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
  }
 }
