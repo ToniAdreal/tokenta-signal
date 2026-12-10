@@ -4898,5 +4898,12 @@
   "credit_name": "Reuters",
   "hero_from": "",
   "evidence_from": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+ },
+ "ai-attacks-hit-17-states-unemployment-systems": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Associated Press",
+  "hero_from": "https://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/",
+  "evidence_from": ""
  }
 }
