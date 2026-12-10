@@ -5017,5 +5017,12 @@
   "credit_name": "UK Government",
   "hero_from": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
   "evidence_from": ""
+ },
+ "air-force-platform-one-restricted-chinese-code": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "American Intelligence",
+  "hero_from": "https://www.americanintelligence.com/news/iron-bank-supply-chain-findings",
+  "evidence_from": ""
  }
 }
