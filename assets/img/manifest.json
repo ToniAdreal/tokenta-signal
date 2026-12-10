@@ -5024,5 +5024,12 @@
   "credit_name": "American Intelligence",
   "hero_from": "https://www.americanintelligence.com/news/iron-bank-supply-chain-findings",
   "evidence_from": ""
+ },
+ "hertz-ai-scanners-blumenthal-letter": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "CBS News",
+  "hero_from": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
+  "evidence_from": ""
  }
 }
