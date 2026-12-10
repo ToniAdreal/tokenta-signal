@@ -4870,5 +4870,33 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
   "evidence_from": ""
+ },
+ "nvidia-10q-filed-huang-1-salary": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "evidence_from": ""
+ },
+ "broadcom-q4-ai-semiconductor-surge": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Economy Radar",
+  "hero_from": "https://economyradar.com/en/news/broadcom-q4-2026-earnings-ai-chip-sales-surge",
+  "evidence_from": ""
+ },
+ "nvidia-huang-1-salary-resignation-8k": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "evidence_from": ""
+ },
+ "nvidia-files-delayed-10q-material-weakness": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "evidence_from": ""
  }
 }
