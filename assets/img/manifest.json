@@ -4933,5 +4933,12 @@
   "credit_name": "Reuters via 93.5 The Lloyd",
   "hero_from": "https://935thelloyd.com/2026/12/10/chinese-executive-charged-in-us-nvidia-chip-case-says-company-operating-normally/",
   "evidence_from": ""
+ },
+ "rogo-400m-series-e-375b-valuation-wall-street-ai": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Bloomberg Law",
+  "hero_from": "https://news.bloomberglaw.com/private-equity/ex-junior-bankers-ai-startup-leaps-to-3-75-billion-valuation",
+  "evidence_from": ""
  }
 }
