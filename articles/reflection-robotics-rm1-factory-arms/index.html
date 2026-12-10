@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Show It Once and It Goes to Work — Factory Arms Get a General Model — Tokenta Signal</title><meta name="description" content="Reflection Robotics unveiled its first robot foundation model, RM-1, on December 9, aiming to install it in existing factory robot arms that learn sorting and fastening after a short demonstration. The company closed a $12 million seed round in July and kept a low profile until now.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="Reflection Robotics unveiled its first robot foundation model, RM-1, on December 9, aiming to install it in existing factory robot arms that learn sorting and fastening after a short demonstration. The company closed a $12 million seed round in July and kept a low profile until now.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.10 14:24 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 657 · AI INFRASTRUCTURE × SINGAPORE · Reuters</span><span><span class="live">●</span> ISSUE 656 · FINANCE AI × FUNDING · Reuters</span><span><span class="live">●</span> ISSUE 655 · EXPORT CONTROLS × NVIDIA · Reuters</span><span><span class="live">●</span> ISSUE 654 · FRONTIER AI × CAPITAL MARKETS · Reuters</span><span><span class="live">●</span> ISSUE 653 · ROBOTICS × FRONTIER AI · Black Forest Labs</span><span><span class="live">●</span> ISSUE 652 · ANTITRUST × AI AGENTS · Competition and Markets Authority</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 657 · AI INFRASTRUCTURE × SINGAPORE · Reuters</span><span><span class="live">●</span> ISSUE 656 · FINANCE AI × FUNDING · Reuters</span><span><span class="live">●</span> ISSUE 655 · EXPORT CONTROLS × NVIDIA · Reuters</span><span><span class="live">●</span> ISSUE 654 · FRONTIER AI × CAPITAL MARKETS · Reuters</span><span><span class="live">●</span> ISSUE 653 · ROBOTICS × FRONTIER AI · Black Forest Labs</span><span><span class="live">●</span> ISSUE 652 · ANTITRUST × AI AGENTS · Competition and Markets Authority</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">ROBOTICS & AI · SIGNAL REPORT</span>
+<h1>Show It Once and It Goes to Work — Factory Arms Get a General Model</h1>
+<p class="deck">Millions of robot arms are already installed in factories; what is missing is a brain that learns new work quickly. Reflection builds no hardware and sells only the model, targeting the installed base. The route is pragmatic. Whether it works depends on precision holding up on real production lines, and on how far the cost of switching tasks actually falls.</p>
+<div class="meta">ISSUE 443 · 2026-12-09 · SOURCE / <b>TechCrunch</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">Reflection Robotics</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/reflection-robotics-rm1-factory-arms/hero.jpg" alt=""><figcaption class="figcap">IMAGE: TechCrunch — <a href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+<div class="metrics"><div class="metric"><div class="num">$12M</div><div class="lab">SEED ROUND</div><div class="desc">Closed in July, co-led by Cota and Fusion.</div></div><div class="metric"><div class="num">&lt;1 mm</div><div class="lab">PRECISION CLAIM</div><div class="desc">In-house camera system; the company claims sub-millimeter precision.</div></div><div class="metric"><div class="num">6-12 mo</div><div class="lab">INSTALL TODAY</div><div class="desc">The current automation installation cycle, which the company says costs millions of dollars.</div></div></div>
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>2025 — The company is founded; the three founders come from NVIDIA and Meta.</li><li><b>02</b>JUL 2026 — The $12 million seed round closes, kept quiet.</li><li><b>03</b>DEC 9 — RM-1 is unveiled, aimed at installed robot arms.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>Reflection Robotics unveiled RM-1 on December 9. The company was founded in 2025 by Arsalan Mousavian, Clemens Eppner and Christopher Xie; the first two worked on robot manipulation research at NVIDIA, and Xie worked on computer vision at Meta. A $12 million seed round closed back in July, co-led by Cota Capital and Fusion Fund.</p><p>RM-1 is a Transformer architecture that the company says can reliably learn tasks such as sorting and fastening from a single brief demonstration. In video seen by TechCrunch, several robot arms work together to place an Arduino circuit board into a heatsink enclosure and fix it with screws. The company&#x27;s in-house camera system is said to achieve sub-millimeter precision.</p><p>The training data is not large: tens of thousands of hours of video. Mousavian&#x27;s view is that simulation is too hard to tune. At NVIDIA, he says, getting a simulation of threading a nut onto a screw right took six months. His route is to embrace real data and make the model more data-efficient.</p>
+<h2><span class="en">WHY IT MATTERS</span>Changeover cost is the real pain point</h2><p>Manufacturing lines constantly switch customers and orders, and task sequences change with them. Installing existing automation takes six to twelve months and costs millions of dollars. When switching work is slow, automation can only be used in the most stable steps.</p><p>Investors put it plainly. Cota&#x27;s Yazdani says they avoid projects telling world-model stories; what they want is the narrow path of precision robotics. Narrow means close to revenue.</p><h2><span class="en">WHAT TO WATCH</span>What sits between a demo and a production line</h2><p>The company says it is already working with several large manufacturers to install the model on production lines. The customer list, yield data and failure rates have not been made public. A demo video proves it can be done; a production line has to prove it can be done every day, without errors.</p><p>Then there is compatibility. Factories favor the robot arm brands they know and custom end effectors. RM-1 has to stay stable across all kinds of installed equipment, and the adaptation workload is not small.</p><h2><span class="en">THE SHIFT</span>What Changed</h2><div class="metrics"><div class="metric"><div class="lab">FROM PROGRAMMING TO DEMONSTRATION</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From programming each job to learning by demonstration</div><div class="desc">New tasks are taught by demonstration, not debugged line by line by engineers.</div></div><div class="metric"><div class="lab">FROM HARDWARE TO SOFTWARE</div><div class="desc" style="color:var(--txt);font-size:14px;margin-top:4px">From selling robots to selling the brain</div><div class="desc">The hardware is what the factory already has; the model is sold as software.</div></div></div>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>The installed base of robot arms is the big market</h2><p>Tokenta Signal&#x27;s judgment: the first big market for robot foundation models is not humanoid robots; it is the factory arms already installed. Reflection sells software, not hardware, sidestepping the heavy work of manufacturing and distribution. Whoever drives down the cost of switching tasks first will take manufacturing&#x27;s money first.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">Precision and learning speed are the company&#x27;s own claims, and the demo video was provided by the company. The customer list and production-line yields are not public. The seed round amount was cross-confirmed by TechCrunch and FinSMEs.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><a class="ev-fig" href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" target="_blank" rel="noopener" style="display:block"><img src="../../assets/img/reflection-robotics-rm1-factory-arms/evidence.jpg" alt="Screenshot of the primary source page" loading="lazy"></a><div class="figcap">SCREENSHOT: SOURCE PAGE — techcrunch.com · CLICK TO OPEN THE ORIGINAL ↗</div><p>TechCrunch, December 9: RM-1 unveiled, learning sorting and fastening from a short demonstration, with an in-house camera claiming sub-millimeter precision.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" target="_blank" rel="noopener">Reflection Robotics&#x27; new model aims to one-shot electronics manufacturing ↗</a><br>techcrunch.com · 2026-12-09 · TechCrunch</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>TechCrunch: Reflection Robotics&#x27; new model aims to one-shot electronics manufacturing<br><a href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" target="_blank" rel="noopener">https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</a></li><li>FinSMEs: Reflection Robotics Raises $12M in Seed Funding<br><a href="https://www.finsmes.com/2026/12/reflection-robotics-raises-12m-in-seed-funding.html" target="_blank" rel="noopener">https://www.finsmes.com/2026/12/reflection-robotics-raises-12m-in-seed-funding.html</a></li><li>citybiz: Reflection Robotics Raises $12 Million To Teach Factory Robots New Assembly Tasks In A Day<br><a href="https://www.citybiz.co/article/944332/reflection-robotics-raises-12-million-to-teach-factory-robots-new-assembly-tasks-in-a-day/" target="_blank" rel="noopener">https://www.citybiz.co/article/944332/reflection-robotics-raises-12-million-to-teach-factory-robots-new-assembly-tasks-in-a-day/</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../black-forest-labs-acquires-mimic-robotics/">Black Forest Labs Buys Mimic Robotics in Nine-Figure Deal to Enter Physical AI</a> <span class="meta">ISSUE 653</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../amazon-bedrock-gateway-smart-routing/">AWS Gives Every AI Agent a Budget: Bedrock Gateway Caps Spend and Smart Routing Cuts Costs</a> <span class="meta">ISSUE 604</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../openai-daybreak-aws-bedrock-25m-credits/">OpenAI Puts Daybreak Cyber Models on AWS Bedrock, With $25M in Credits and Joint Engineering Teams</a> <span class="meta">ISSUE 602</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../aws-anthropic-claude-on-premises-ai-factories/">AWS and Anthropic Bring Claude On-Premises for the First Time</a> <span class="meta">ISSUE 597</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>

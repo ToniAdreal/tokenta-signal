@@ -4947,5 +4947,61 @@
   "credit_name": "CNA",
   "hero_from": "https://thesunreport.com/article/sea-to-invest-more-than-s-1-2-billion-in-jurong-island-ai-data-centre-564381/",
   "evidence_from": ""
+ },
+ "google-gemini-agent-minis-global": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google (official blog)",
+  "hero_from": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+  "evidence_from": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+ },
+ "openai-query-water-electricity-footprint": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption",
+  "evidence_from": "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption"
+ },
+ "exa-500m-series-d-7b-agent-search": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+  "evidence_from": "https://dealroom.co/news/180330-exa-raises-500m-series-d-at-7b-for-its-ai-agent-search-engine/"
+ },
+ "samsung-modexus-14-5b-cooling": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Morningstar / Dow Jones",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "world-mechanics-30m-robot-interpretability": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Weekly",
+  "hero_from": "https://aiweekly.co/alerts/world-mechanics-raises-30m-a16z-pre-seed-to-debug-robot-ai",
+  "evidence_from": "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html"
+ },
+ "reflection-robotics-rm1-factory-arms": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "evidence_from": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+ },
+ "conduct-100m-series-b-enterprise-it": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+  "evidence_from": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+ },
+ "anthropic-claude-cryptography-ban": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "evidence_from": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
  }
 }
