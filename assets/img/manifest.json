@@ -4926,5 +4926,12 @@
   "credit_name": "TradingView / Reuters",
   "hero_from": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L07M:0-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/",
   "evidence_from": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L07M:0-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/"
+ },
+ "shao-lettall-operating-normally-nvidia-chip-case": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters via 93.5 The Lloyd",
+  "hero_from": "https://935thelloyd.com/2026/12/10/chinese-executive-charged-in-us-nvidia-chip-case-says-company-operating-normally/",
+  "evidence_from": ""
  }
 }
