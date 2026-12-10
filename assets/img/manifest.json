@@ -4940,5 +4940,12 @@
   "credit_name": "Bloomberg Law",
   "hero_from": "https://news.bloomberglaw.com/private-equity/ex-junior-bankers-ai-startup-leaps-to-3-75-billion-valuation",
   "evidence_from": ""
+ },
+ "sea-group-singapore-ai-data-centre-jurong": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "CNA",
+  "hero_from": "https://thesunreport.com/article/sea-to-invest-more-than-s-1-2-billion-in-jurong-island-ai-data-centre-564381/",
+  "evidence_from": ""
  }
 }
