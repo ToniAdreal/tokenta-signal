@@ -4919,5 +4919,12 @@
   "credit_name": "WIRED",
   "hero_from": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics",
   "evidence_from": ""
+ },
+ "deepseek-250b-ipo-valuation-february-filing": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TradingView / Reuters",
+  "hero_from": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L07M:0-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/",
+  "evidence_from": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L07M:0-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/"
  }
 }
