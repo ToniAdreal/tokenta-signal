@@ -5129,5 +5129,12 @@
   "credit_name": "GlobeNewswire",
   "hero_from": "",
   "evidence_from": "http://finance.minyanville.com/minyanville/article/gnwcq-2026-12-11-karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand"
+ },
+ "openai-gpt-6-3-astra-persistent-mode-native-audio-video": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "OpenAI",
+  "hero_from": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "evidence_from": ""
  }
 }
