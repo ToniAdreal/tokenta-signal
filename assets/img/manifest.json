@@ -5080,5 +5080,12 @@
   "credit_name": "Reuters",
   "hero_from": "",
   "evidence_from": ""
+ },
+ "oecd-ai-adoption-widespread-shallow-productivity": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "OECD",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
