@@ -5136,5 +5136,12 @@
   "credit_name": "OpenAI",
   "hero_from": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "evidence_from": ""
+ },
+ "funding-bill-trump-appoint-copyright-office-director-perlmutter": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
