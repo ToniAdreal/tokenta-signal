@@ -5066,5 +5066,12 @@
   "credit_name": "Tesla Mag",
   "hero_from": "https://www.tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv/imprimer/",
   "evidence_from": "https://www.tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv/imprimer/"
+ },
+ "openai-first-mainland-china-subsidiary-shanghai-supply-chain": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "BigGo Finance",
+  "hero_from": "https://finance.biggo.com/news/dde3f490-6b87-4b3c-b819-e32d35c7a8d1",
+  "evidence_from": ""
  }
 }
