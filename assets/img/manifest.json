@@ -5073,5 +5073,12 @@
   "credit_name": "BigGo Finance",
   "hero_from": "https://finance.biggo.com/news/dde3f490-6b87-4b3c-b819-e32d35c7a8d1",
   "evidence_from": ""
+ },
+ "volkswagen-dresden-own-automotive-chips-silicon-saxony": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
