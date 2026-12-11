@@ -5045,5 +5045,12 @@
   "credit_name": "CBS News",
   "hero_from": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/",
   "evidence_from": ""
+ },
+ "minimax-opens-internal-model-mim-trusted-beta-tiered-release": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "BlockBeats",
+  "hero_from": "https://en.theblockbeats.news/flash/382333",
+  "evidence_from": ""
  }
 }
