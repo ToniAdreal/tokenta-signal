@@ -5122,5 +5122,12 @@
   "credit_name": "Pulse2",
   "hero_from": "https://pulse2.com/zainar-raises-190-million-series-a2-at-3-5-billion-valuation-to-build-spatial-intelligence-infrastructure-for-physical-ai/",
   "evidence_from": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+ },
+ "karman-industries-320m-series-b-water-free-cooling-3gw-demand": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "http://finance.minyanville.com/minyanville/article/gnwcq-2026-12-11-karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand"
  }
 }
