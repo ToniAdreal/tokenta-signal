@@ -5038,5 +5038,12 @@
   "credit_name": "NPR via KACU",
   "hero_from": "https://www.kacu.org/2026-12-10/jensen-huang-tells-lawmakers-nvidia-will-overhaul-chip-sales-outside-the-u-s",
   "evidence_from": ""
+ },
+ "amodei-huang-zuckerberg-dont-understand-ai-complexity": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "CBS News",
+  "hero_from": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/",
+  "evidence_from": ""
  }
 }
