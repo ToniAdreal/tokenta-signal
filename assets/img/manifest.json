@@ -5059,5 +5059,12 @@
   "credit_name": "Reuters via 98.5 The River",
   "hero_from": "https://985theriver.com/2026/12/11/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres/",
   "evidence_from": ""
+ },
+ "tesla-fsd-europe-survey-split-eu-vote-december-15": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Tesla Mag",
+  "hero_from": "https://www.tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv/imprimer/",
+  "evidence_from": "https://www.tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv/imprimer/"
  }
 }
