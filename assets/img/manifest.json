@@ -5087,5 +5087,40 @@
   "credit_name": "OECD",
   "hero_from": "",
   "evidence_from": ""
+ },
+ "anthropic-risk-uncertain-delay-pretraining": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic (official)",
+  "hero_from": "https://www.anthropic.com/news/risk-report-updates",
+  "evidence_from": "https://www.anthropic.com/news/risk-report-updates"
+ },
+ "deepmind-alphafold-kinome-150m-predictions": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BigGo Finance",
+  "hero_from": "https://finance.biggo.com/news/6fd0491d-61a7-4c6c-84e6-0e618cfd4a56",
+  "evidence_from": "https://deepmind.google/blog/"
+ },
+ "openai-cryoanalysisbench-astra-cryoem": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Tao Media",
+  "hero_from": "https://www.tao.media/openais-gpt-6-2-astra-builds-its-own-software-to-reconstruct-protein-maps/",
+  "evidence_from": ""
+ },
+ "google-gemini-transcribe-1-live": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google (official blog)",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+ },
+ "zainar-190m-series-a2-3-5b-valuation": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pulse2",
+  "hero_from": "https://pulse2.com/zainar-raises-190-million-series-a2-at-3-5-billion-valuation-to-build-spatial-intelligence-infrastructure-for-physical-ai/",
+  "evidence_from": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
  }
 }
