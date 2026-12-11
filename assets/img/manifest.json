@@ -5052,5 +5052,12 @@
   "credit_name": "BlockBeats",
   "hero_from": "https://en.theblockbeats.news/flash/382333",
   "evidence_from": ""
+ },
+ "malaysia-msfusion-no-approval-operate-data-centres": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters via 98.5 The River",
+  "hero_from": "https://985theriver.com/2026/12/11/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres/",
+  "evidence_from": ""
  }
 }
