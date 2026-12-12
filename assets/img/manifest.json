@@ -5199,5 +5199,12 @@
   "credit_name": "The White House",
   "hero_from": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
   "evidence_from": ""
+ },
+ "openai-twelve-manuscripts-schanuel-abc-riemann-claims": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OpenAI",
+  "hero_from": "https://github.com/openai/math/blob/main/history.md",
+  "evidence_from": "https://github.com/openai/math"
  }
 }
