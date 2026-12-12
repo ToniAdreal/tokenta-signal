@@ -5178,5 +5178,19 @@
   "credit_name": "CRN",
   "hero_from": "https://www.crn.com/news/networking/2026/cisco-quietly-acquires-ai-security-startup-crimson-ray-in-fourth-deal-of-2026",
   "evidence_from": ""
+ },
+ "microsoft-mai-code-2-1-coding-index": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "i10X News",
+  "hero_from": "https://i10x.ai/news/mai-code-2-1-coding-agent-index-53-gpt-6-2-astra-price-per-task",
+  "evidence_from": "https://i10x.ai/news/mai-code-2-1-coding-agent-index-53-gpt-6-2-astra-price-per-task"
+ },
+ "deepmind-canos-grid-congestion": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Silicon Report",
+  "hero_from": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
+  "evidence_from": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion"
  }
 }
