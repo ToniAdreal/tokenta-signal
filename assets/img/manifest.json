@@ -5192,5 +5192,12 @@
   "credit_name": "Silicon Report",
   "hero_from": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
   "evidence_from": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion"
+ },
+ "trump-signs-stopgap-funding-law-copyright-register-presidential-appointment": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "The White House",
+  "hero_from": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+  "evidence_from": ""
  }
 }
