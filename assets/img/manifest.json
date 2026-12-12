@@ -5206,5 +5206,12 @@
   "credit_name": "OpenAI",
   "hero_from": "https://github.com/openai/math/blob/main/history.md",
   "evidence_from": "https://github.com/openai/math"
+ },
+ "github-copilot-decision-models-public-preview-sdk-cli": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "GitHub Changelog",
+  "hero_from": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+  "evidence_from": ""
  }
 }
