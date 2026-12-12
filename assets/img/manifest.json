@@ -5150,5 +5150,33 @@
   "credit_name": "Reuters via Duke FM syndication",
   "hero_from": "https://dukecountry.fm/2026/12/10/exclusive-megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings/",
   "evidence_from": ""
+ },
+ "meta-psival-personal-agent-benchmark": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AlphaSignal",
+  "hero_from": "https://alphasignal.ai/news/meta-s-psival-catches-top-ai-agents-failing-72-of-real-life-tasks",
+  "evidence_from": ""
+ },
+ "linux-7-5-ai-agent-skills": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "SoftwareDevelopment.hu",
+  "hero_from": "https://softwaredevelopment.hu/articles/linux-7-5-ai-agent-skills/",
+  "evidence_from": ""
+ },
+ "meta-nvidia-torchtitan-vera-rubin-4x": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "PyTorch (Meta + NVIDIA)",
+  "hero_from": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+  "evidence_from": ""
+ },
+ "cisco-crimson-ray-splunk-acquisition": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "CRN",
+  "hero_from": "https://www.crn.com/news/networking/2026/cisco-quietly-acquires-ai-security-startup-crimson-ray-in-fourth-deal-of-2026",
+  "evidence_from": ""
  }
 }
