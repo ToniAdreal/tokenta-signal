@@ -5143,5 +5143,12 @@
   "credit_name": "Reuters",
   "hero_from": "",
   "evidence_from": ""
+ },
+ "alice-huang-longteng-megaspeed-control-ousted-may": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters via Duke FM syndication",
+  "hero_from": "https://dukecountry.fm/2026/12/10/exclusive-megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings/",
+  "evidence_from": ""
  }
 }
