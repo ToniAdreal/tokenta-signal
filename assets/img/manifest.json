@@ -5220,5 +5220,12 @@
   "credit_name": "White House Press Pool",
   "hero_from": "https://zenniereport.com/2026/12/12/white-house-press-pool-reports-2026-12-12/",
   "evidence_from": "https://zenniereport.com/2026/12/12/white-house-press-pool-reports-2026-12-12/"
+ },
+ "openai-extended-riemann-lean-proof-independent-checks-pass": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OpenAI",
+  "hero_from": "https://github.com/openai/math/blob/main/history.md",
+  "evidence_from": "https://math.mit.edu/~drew/erh/"
  }
 }
