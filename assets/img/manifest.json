@@ -5227,5 +5227,12 @@
   "credit_name": "OpenAI",
   "hero_from": "https://github.com/openai/math/blob/main/history.md",
   "evidence_from": "https://math.mit.edu/~drew/erh/"
+ },
+ "samsung-reportedly-weighs-rebellions-stake-5-trillion-won-valuation": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
+  "evidence_from": ""
  }
 }
