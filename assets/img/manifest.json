@@ -5234,5 +5234,47 @@
   "credit_name": "Seoul Economic Daily",
   "hero_from": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
   "evidence_from": ""
+ },
+ "claude-duet-general-availability": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/claude-duet-out-of-preview-150-countries-team-default/",
+  "evidence_from": "https://www.notebookcheck.net/Claude-Duet-leaves-preview-Team-plans-turn-it-on-December-17.1475728.0.html"
+ },
+ "mozilla-gpt-6-cyber-146-firefox-bugs": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Cyberttak",
+  "hero_from": "https://cyberttak.com/news/mozilla-finds-146-firefox-bugs-with-openais-gpt-6-cyber-ad70429b",
+  "evidence_from": ""
+ },
+ "cloudflare-clef-2-decision-model": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Cloudflare",
+  "hero_from": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+  "evidence_from": ""
+ },
+ "openai-revenue-miss-42pct": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "evidence_from": ""
+ },
+ "auterion-150m-series-c": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Auterion",
+  "hero_from": "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/",
+  "evidence_from": ""
+ },
+ "ideogram-4-6-dev-open-weights": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Ideogram",
+  "hero_from": "https://ideogram.ai/models/4.6-dev/",
+  "evidence_from": ""
  }
 }
