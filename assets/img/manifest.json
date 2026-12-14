@@ -2463,6 +2463,13 @@
   "hero": true,
   "hero_from": "https://ideogram.ai/models/4.6-dev/"
  },
+ "india-us-interim-trade-agreement-substantial-conclusion": {
+  "credit_name": "Haryana Today (wire)",
+  "evidence": true,
+  "evidence_from": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349658&reg=48&lang=1",
+  "hero": true,
+  "hero_from": "http://www.HaryanaToday.in/news/500-bn-bilateral-trade-targeted-by-2030-as-india-us-sign-historic-trade-deal20261215031438/"
+ },
  "infineon-fy2026-results-20b-fy2027-guide-datacentre-4b": {
   "credit_name": "Global Banking and Finance (Reuters)",
   "evidence": false,
@@ -4367,6 +4374,13 @@
   "hero": true,
   "hero_from": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/"
  },
+ "oracle-q2-fy27-revenue-22-1b-oci-146pct": {
+  "credit_name": "Oracle Investor Relations",
+  "evidence": true,
+  "evidence_from": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+  "hero": false,
+  "hero_from": ""
+ },
  "oregon-sues-openai-2035b": {
   "credit_name": "TechRepublic",
   "evidence": false,
@@ -5165,6 +5179,13 @@
   "hero": true,
   "hero_from": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
  },
+ "uk-cma-meta-whatsapp-rival-ai-agents-interim-order": {
+  "credit_name": "Competition and Markets Authority",
+  "evidence": true,
+  "evidence_from": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+  "hero": true,
+  "hero_from": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+ },
  "uk-ncsc-ai-cyberattack-2028": {
   "credit_name": "Reuters report",
   "evidence": true,
@@ -5241,6 +5262,13 @@
   "evidence_from": "",
   "hero": false,
   "hero_from": ""
+ },
+ "us-vietnam-trade-deal-substantial-conclusion-g20": {
+  "credit_name": "The White House",
+  "evidence": true,
+  "evidence_from": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+  "hero": true,
+  "hero_from": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
  },
  "vals-models-civilian-targets": {
   "credit_name": "Vals",
@@ -5430,12 +5458,5 @@
   "evidence_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era",
   "hero": true,
   "hero_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era"
- },
- "uk-cma-meta-whatsapp-rival-ai-agents-interim-order": {
-  "hero": true,
-  "evidence": true,
-  "credit_name": "Competition and Markets Authority",
-  "hero_from": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-  "evidence_from": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
  }
 }
