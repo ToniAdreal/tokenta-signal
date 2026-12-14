@@ -5381,5 +5381,12 @@
   "credit_name": "Chipotle",
   "hero_from": "https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI",
   "evidence_from": ""
+ },
+ "canada-ai-for-all-essentials-free-course-launch": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "ISED Canada via Amii",
+  "hero_from": "https://www.amii.ca/updates-insights/canada-launches-AI-for-all-essentials-for-all-canadians",
+  "evidence_from": ""
  }
 }
