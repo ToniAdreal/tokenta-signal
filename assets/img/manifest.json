@@ -5402,5 +5402,12 @@
   "credit_name": "Seeking Alpha report",
   "hero_from": "https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment",
   "evidence_from": "https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment"
+ },
+ "kara-8-2m-seed-diamond-ai-chip-cooling": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch report",
+  "hero_from": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+  "evidence_from": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
  }
 }
