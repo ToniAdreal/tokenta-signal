@@ -5283,5 +5283,12 @@
   "credit_name": "Bleen",
   "hero_from": "https://bleen.au/articles/albanese-presses-ai-chiefs-on-cyber-defence-openai-says-no-e-6965e",
   "evidence_from": ""
+ },
+ "amodei-60-minutes-extinction-risk-much-lower-snowball-speed-limit": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AI Brief (CBS transcript)",
+  "hero_from": "https://dailyaibrief.com/news/amodei-60-minutes-ai-extinction-risk-kHrKyRf8",
+  "evidence_from": ""
  }
 }
