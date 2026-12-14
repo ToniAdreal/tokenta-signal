@@ -5395,5 +5395,12 @@
   "credit_name": "LaPresse wire report",
   "hero_from": "https://lapresse.us/world/2026/12/14/g20-putin-we-must-prevent-the-uncontrolled-use-of-ai-in-the-military/",
   "evidence_from": ""
+ },
+ "perplexity-35b-valuation-nvidia-backing-revenue-4-5x": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seeking Alpha report",
+  "hero_from": "https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment",
+  "evidence_from": "https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment"
  }
 }
