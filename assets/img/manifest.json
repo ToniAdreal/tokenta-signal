@@ -5318,5 +5318,12 @@
   "credit_name": "Punggol Digital District launch report",
   "hero_from": "https://urgent.news/2026/12/11/punggol-digital-district-launches-at-over-70-occupancy-new-ai-health",
   "evidence_from": ""
+ },
+ "dnp-atom-humanoid-mou-physical-ai-components-security": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "ATOM Inc.",
+  "hero_from": "https://prtimes.jp/main/html/rd/p/000000010.000172692.html",
+  "evidence_from": ""
  }
 }
