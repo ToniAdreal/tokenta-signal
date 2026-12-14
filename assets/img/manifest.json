@@ -5328,9 +5328,9 @@
  },
  "deepseek-v41-flash-1214-computer-use-ascend-950dt": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "DeepSeek",
   "hero_from": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update",
-  "evidence_from": ""
+  "evidence_from": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update"
  }
 }
