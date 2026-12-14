@@ -5409,5 +5409,12 @@
   "credit_name": "TechCrunch report",
   "hero_from": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
   "evidence_from": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+ },
+ "trump-xi-ai-guardrails-mutual-joint-none-g20": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "IANS report",
+  "hero_from": "https://thefreedompress.in/trump-says-us-china-discussing-ai-safeguards/",
+  "evidence_from": "https://www.tradingview.com/news/stocktwits:dedd4c4e0094b:0-trump-says-he-will-discuss-whether-ai-guardrails-should-be-mutual-joint-or-not-exist-at-all-with-xi-at-g20/"
  }
 }
