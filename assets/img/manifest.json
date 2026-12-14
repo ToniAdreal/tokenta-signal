@@ -5458,5 +5458,12 @@
   "evidence_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era",
   "hero": true,
   "hero_from": "https://6ix.com/news/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era"
+ },
+ "cloudflare-86b-seven-year-ai-cpu-compute-deal": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Cloudflare",
+  "hero_from": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+  "evidence_from": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
  }
 }
