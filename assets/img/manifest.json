@@ -5384,9 +5384,9 @@
  },
  "canada-ai-for-all-essentials-free-course-launch": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "ISED Canada via Amii",
   "hero_from": "https://www.amii.ca/updates-insights/canada-launches-AI-for-all-essentials-for-all-canadians",
-  "evidence_from": ""
+  "evidence_from": "https://www.amii.ca/updates-insights/canada-launches-AI-for-all-essentials-for-all-canadians"
  }
 }
