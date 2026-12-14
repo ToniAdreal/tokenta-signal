@@ -5332,5 +5332,54 @@
   "credit_name": "DeepSeek",
   "hero_from": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update",
   "evidence_from": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update"
+ },
+ "macron-mistral-frontier-funding": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "iCreat AI News",
+  "hero_from": "https://icreat.ai/ai-news/items/vexex0k4oxfmwtgm0mcilq91y",
+  "evidence_from": ""
+ },
+ "blue-origin-10b-series-a": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+  "evidence_from": ""
+ },
+ "korea-ai-for-all-free-agents": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "YSK",
+  "hero_from": "https://ysk.hk/en/news/2362/south-koreas-ministry-of-science-and-ict-unveils-ai-for-all-ai-age",
+  "evidence_from": ""
+ },
+ "wikimedia-hardware-costs-tripled": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Wikimedia Foundation",
+  "hero_from": "https://aifrontierpost.com/articles/wikimedia-hardware-costs-tripled-ai-bots-13-million/img2.webp",
+  "evidence_from": ""
+ },
+ "black-box-500m-hyperscaler-order": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "The Hindu BusinessLine",
+  "hero_from": "https://www.thehindubusinessline.com/info-tech/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us/article71812793.ece",
+  "evidence_from": ""
+ },
+ "jpmorgan-ai-market-lab-foundation-models": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "StockAnalysis",
+  "hero_from": "https://stockanalysis.com/news/jpmorgan-ai-lab-foundation-models-trading/",
+  "evidence_from": ""
+ },
+ "chipotle-cook-to-needs-ai": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Chipotle",
+  "hero_from": "https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI",
+  "evidence_from": ""
  }
 }
