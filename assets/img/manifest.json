@@ -5311,5 +5311,12 @@
   "credit_name": "Pedaily",
   "hero_from": "https://news.pedaily.cn/202612/573179.shtml",
   "evidence_from": ""
+ },
+ "ntu-insignia-frontier-ai-fund-50m-denselight": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Punggol Digital District launch report",
+  "hero_from": "https://urgent.news/2026/12/11/punggol-digital-district-launches-at-over-70-occupancy-new-ai-health",
+  "evidence_from": ""
  }
 }
