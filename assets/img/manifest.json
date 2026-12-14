@@ -5416,5 +5416,12 @@
   "credit_name": "IANS report",
   "hero_from": "https://thefreedompress.in/trump-says-us-china-discussing-ai-safeguards/",
   "evidence_from": "https://www.tradingview.com/news/stocktwits:dedd4c4e0094b:0-trump-says-he-will-discuss-whether-ai-guardrails-should-be-mutual-joint-or-not-exist-at-all-with-xi-at-g20/"
+ },
+ "stubbs-predicts-ai-catastrophe-six-months-g20": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Associated Press via Apprise News",
+  "hero_from": "https://apprise.news/article/the-latest-world-leaders-tackle-russia-ukraine-war-and-the-global-economy-at-g20-7ddb55c9c097",
+  "evidence_from": ""
  }
 }
