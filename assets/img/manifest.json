@@ -5290,5 +5290,12 @@
   "credit_name": "AI Brief (CBS transcript)",
   "hero_from": "https://dailyaibrief.com/news/amodei-60-minutes-ai-extinction-risk-kHrKyRf8",
   "evidence_from": ""
+ },
+ "wirobotics-allex-02-wheeled-humanoid-ces-2027-52-dof": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Bosa",
+  "hero_from": "https://www.bosa.co.kr/news/articleView.html?idxno=3018778",
+  "evidence_from": ""
  }
 }
