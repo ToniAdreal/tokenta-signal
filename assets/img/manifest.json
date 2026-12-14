@@ -280,7 +280,7 @@
   "hero_from": "https://www.amd.com/en/blogs/2026/amd-epyc-9006-sp7-based-platforms-are-now-shipping.html"
  },
  "amd-q3-data-center-record": {
-  "credit_name": "AMD 官方新闻稿",
+  "credit_name": "AMD \u5b98\u65b9\u65b0\u95fb\u7a3f",
   "evidence": false,
   "evidence_from": "",
   "hero": false,
@@ -399,7 +399,7 @@
   "hero_from": "https://www.anthropic.com/research/server-firmware-vulnerability"
  },
  "anthropic-claude-for-manufacturing-17-skills": {
-  "credit_name": "Anthropic · Claude",
+  "credit_name": "Anthropic \u00b7 Claude",
   "evidence": true,
   "evidence_from": "https://preprod.tipranks.com/news/the-fly/anthropic-announces-launch-of-claude-for-manufacturing-thefly-news",
   "hero": true,
@@ -646,7 +646,7 @@
  "anthropic-s1a-895b-compute": {
   "hero": true,
   "evidence": true,
-  "credit_name": "gHacks 报道",
+  "credit_name": "gHacks \u62a5\u9053",
   "hero_from": "https://www.ghacks.net/2026/11/03/anthropics-revised-ipo-filing-reports-33-2-billion-in-nine-month-revenue-and-895-billion-in-compute-commitments/",
   "evidence_from": "https://rrtechpulse.com/stories/anthropic-s1-amendment-895b-compute-commitments/"
  },
@@ -805,7 +805,7 @@
   "hero_from": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with"
  },
  "applied-materials-q4-fy2026-record-revenue-1041b-guides-111b": {
-  "credit_name": "StockStory · Applied Materials surprises with Q3 sales, inventory levels improve",
+  "credit_name": "StockStory \u00b7 Applied Materials surprises with Q3 sales, inventory levels improve",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
@@ -1197,7 +1197,7 @@
   "hero_from": "https://runtimewire.com/article/cat-wu-joins-openai-core-products-product-management"
  },
  "cerebras-q3-2026-adjusted-revenue-2309m-raises-2026-forecast": {
-  "credit_name": "InvestingLive · Cerebras raises 2026 outlook, sees revenue tripling in 2027 as $26bn backlog builds",
+  "credit_name": "InvestingLive \u00b7 Cerebras raises 2026 outlook, sees revenue tripling in 2027 as $26bn backlog builds",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
@@ -1316,7 +1316,7 @@
   "hero_from": "https://blogs.cisco.com/news/expanding-the-defenders-window-with-self-defending-infrastructure"
  },
  "cisco-q1-fy2027-record-revenue-185b-ai-infrastructure-9b": {
-  "credit_name": "Cisco · Newsroom",
+  "credit_name": "Cisco \u00b7 Newsroom",
   "evidence": true,
   "evidence_from": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html",
   "hero": true,
@@ -1878,7 +1878,7 @@
  "eu-gemini-press-copyright": {
   "hero": true,
   "evidence": false,
-  "credit_name": "Morningstar 转发道琼斯报道",
+  "credit_name": "Morningstar \u8f6c\u53d1\u9053\u743c\u65af\u62a5\u9053",
   "hero_from": "https://www.morningstar.com/news/dow-jones/202611035398/eu-court-adviser-warns-ai-chatbots-could-risk-infringing-copyright-law",
   "evidence_from": ""
  },
@@ -2121,7 +2121,7 @@
   "hero_from": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
  },
  "google-gemini-4-hydrogen-fast-agentic-model": {
-  "credit_name": "Google · The Keyword",
+  "credit_name": "Google \u00b7 The Keyword",
   "evidence": true,
   "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
   "hero": true,
@@ -2562,7 +2562,7 @@
   "hero_from": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code"
  },
  "kakao-mobility-nvidia-level4-mou": {
-  "credit_name": "Korea JoongAng Daily, reporting the Kakao Mobility–Nvidia MOU signing",
+  "credit_name": "Korea JoongAng Daily, reporting the Kakao Mobility\u2013Nvidia MOU signing",
   "evidence": true,
   "evidence_from": "https://www.unite.ai/kakao-mobility-signs-nvidia-mou-for-level-4-autonomous-driving/",
   "hero": true,
@@ -3528,7 +3528,7 @@
   "hero_from": "https://longbridge.com/en/news/306481119"
  },
  "nvidia-city-ai-physical-agentic": {
-  "credit_name": "NVIDIA 官方博客",
+  "credit_name": "NVIDIA \u5b98\u65b9\u535a\u5ba2",
   "evidence": true,
   "evidence_from": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/",
   "hero": true,
@@ -4508,7 +4508,7 @@
   "hero_from": "https://cryptobriefing.com/quanta-computer-record-revenue-ai-servers-margin/"
  },
  "rebellions-nvidia-nvlink-fusion-sovereign-ai": {
-  "credit_name": "Aju Press, reporting the Rebellions–Nvidia–SK Telecom announcement at Nvidia AI Day Seoul",
+  "credit_name": "Aju Press, reporting the Rebellions\u2013Nvidia\u2013SK Telecom announcement at Nvidia AI Day Seoul",
   "evidence": false,
   "evidence_from": "",
   "hero": true,
@@ -4979,7 +4979,7 @@
  "tesla-robotaxi-fort-worth": {
   "hero": true,
   "evidence": true,
-  "credit_name": "Not a Tesla App 报道",
+  "credit_name": "Not a Tesla App \u62a5\u9053",
   "hero_from": "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth",
   "evidence_from": "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth"
  },
@@ -5503,9 +5503,23 @@
  },
  "jensen-huang-absent-mar-a-lago-g20-dinner-invited-santa-clara": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Washington Examiner",
   "hero_from": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
-  "evidence_from": ""
+  "evidence_from": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/"
+ },
+ "kodiak-ikea-daily-driverless-dallas-houston": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Kodiak AI",
+  "hero_from": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+  "evidence_from": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+ },
+ "florida-ag-uthmeier-subpoena-meta-muse": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MediaPost",
+  "hero_from": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html",
+  "evidence_from": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html"
  }
 }
