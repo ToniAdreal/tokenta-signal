@@ -5493,5 +5493,19 @@
   "credit_name": "Reuters",
   "hero_from": "https://979weve.com/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
   "evidence_from": "https://stocknow.ai/en/calls/l0s8d724fvuao8vmorp3e4gt/orcl_q2-2027-earnings-call"
+ },
+ "house-rules-ndaa-rule-ii-8-3-chip-sections-floor-dec15": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NDAA.AI",
+  "hero_from": "https://ndaa.ai/guides/fy2027-ndaa-status",
+  "evidence_from": "https://rules.house.gov/bill/119/NDAA-FY-27"
+ },
+ "jensen-huang-absent-mar-a-lago-g20-dinner-invited-santa-clara": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Washington Examiner",
+  "hero_from": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
+  "evidence_from": ""
  }
 }
