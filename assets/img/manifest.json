@@ -5486,5 +5486,12 @@
   "credit_name": "Trump Media & Technology Group via GlobeNewswire",
   "hero_from": "",
   "evidence_from": "https://crweworld.com/article/news-provided-by-globenewswire/3978347/trump-media-technology-group-shareholders-approve-the-proposed-merger-with-tae-technologies"
+ },
+ "oracle-rpo-commerce-rule-removal-december-replacements": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Reuters",
+  "hero_from": "https://979weve.com/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
+  "evidence_from": "https://stocknow.ai/en/calls/l0s8d724fvuao8vmorp3e4gt/orcl_q2-2027-earnings-call"
  }
 }
