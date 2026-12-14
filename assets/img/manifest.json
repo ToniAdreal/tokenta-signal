@@ -5388,5 +5388,12 @@
   "credit_name": "ISED Canada via Amii",
   "hero_from": "https://www.amii.ca/updates-insights/canada-launches-AI-for-all-essentials-for-all-canadians",
   "evidence_from": "https://www.amii.ca/updates-insights/canada-launches-AI-for-all-essentials-for-all-canadians"
+ },
+ "putin-g20-video-address-human-control-military-ai": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "LaPresse wire report",
+  "hero_from": "https://lapresse.us/world/2026/12/14/g20-putin-we-must-prevent-the-uncontrolled-use-of-ai-in-the-military/",
+  "evidence_from": ""
  }
 }
