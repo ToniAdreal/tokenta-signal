@@ -5717,5 +5717,12 @@
   "credit_name": "Reuters",
   "hero_from": "https://virginiabusiness.com/trump-rejects-global-ai-rules-at-g20-amid-xi-and-european-calls-for-cooperation/",
   "evidence_from": "https://virginiabusiness.com/trump-rejects-global-ai-rules-at-g20-amid-xi-and-european-calls-for-cooperation/"
+ },
+ "house-ndaa-rule-fails-212-216-chip-sections-stranded": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "House Clerk",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
