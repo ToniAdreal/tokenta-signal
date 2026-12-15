@@ -5706,10 +5706,10 @@
  },
  "g20-doral-declaration-super-intelligence-carolina-principles-national-sovereignty": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "The White House",
   "hero_from": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
-  "evidence_from": ""
+  "evidence_from": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
  },
  "xi-g20-joint-research-centre-emerging-technology-governance-waico": {
   "hero": true,
