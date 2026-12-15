@@ -5622,9 +5622,9 @@
  },
  "surge-ai-winds-down-china-sales-house-letter-data-vendors": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Rep. Josh Gottheimer",
   "hero_from": "https://gottheimer.house.gov",
-  "evidence_from": ""
+  "evidence_from": "https://dealroom.co/news/182000-lawmakers-press-ai-data-firms-over-reported-500m-china-sales/"
  }
 }
