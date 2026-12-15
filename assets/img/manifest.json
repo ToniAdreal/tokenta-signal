@@ -5542,5 +5542,12 @@
   "credit_name": "AFP via Sino Daily",
   "hero_from": "https://www.sinodaily.com/reports/261215013030.p1bhucs0.html",
   "evidence_from": ""
+ },
+ "hygon-dcu-4g-haic-unveil-288gb-chair-crunch-warning": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Gelonghui via TradingView",
+  "hero_from": "https://tw.tradingview.com/news/gelonghui:6abc7aa05acdf:0/",
+  "evidence_from": ""
  }
 }
