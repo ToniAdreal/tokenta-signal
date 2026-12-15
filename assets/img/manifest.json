@@ -5678,10 +5678,10 @@
  },
  "trump-g20-ai-guardrails-xi-globalist-regime-cease-desist": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "GSM Global News",
   "hero_from": "https://gsmglobalnews.com/article/d20261215-trumpwatch-siguardrails2.html",
-  "evidence_from": ""
+  "evidence_from": "https://gsmglobalnews.com/article/d20261215-trumpwatch-siguardrails2.html"
  },
  "anthropic-openai-meta-skala-russian-recruitment-disruption": {
   "hero": true,
