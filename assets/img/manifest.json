@@ -5626,5 +5626,12 @@
   "credit_name": "Rep. Josh Gottheimer",
   "hero_from": "https://gottheimer.house.gov",
   "evidence_from": "https://dealroom.co/news/182000-lawmakers-press-ai-data-firms-over-reported-500m-china-sales/"
+ },
+ "aurascape-55m-series-b-zero-bypass-ai-security": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Fortune",
+  "hero_from": "https://fluxia.news/en/news/exclusive-aurascape-raises-55-million-serie-5a4b9e2c",
+  "evidence_from": "https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html"
  }
 }
