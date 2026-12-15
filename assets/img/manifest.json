@@ -5598,5 +5598,19 @@
   "credit_name": "Dealroom",
   "hero_from": "https://www.europes.run/article/326740/mistral-raises-229m-in-state-backed-debt-for-ai-compute-near-paris",
   "evidence_from": "https://www.europes.run/article/326740/mistral-raises-229m-in-state-backed-debt-for-ai-compute-near-paris"
+ },
+ "all-purpose-180m-nea-agent-teams-unicorn-debut": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "EUROPES",
+  "hero_from": "https://europes.run/article/327047/all-purpose-raises-180m-for-ai-agent-teams-at-1bn-valuation-wsj-reports",
+  "evidence_from": "https://europes.run/article/327047/all-purpose-raises-180m-for-ai-agent-teams-at-1bn-valuation-wsj-reports"
+ },
+ "irregular-200m-series-b-15b-valuation-greenoaks": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Newswire",
+  "hero_from": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/irregular-raises-200m-more-than-tripling-its-valuation-to-1.5b-as-front-1552597",
+  "evidence_from": ""
  }
 }
