@@ -5524,10 +5524,10 @@
  },
  "trump-free-market-person-chip-sales-china-g20": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "GSM Global News",
   "hero_from": "https://gsmglobalnews.com/tl/article/d20261214-trumpwatch-chips1.html",
-  "evidence_from": ""
+  "evidence_from": "https://www.wcia.com/hill-politics/putin-beams-into-g20-summit-5-takeaways-from-day-1-of-trumps-global-gathering/"
  },
  "burnham-meets-xi-g20-manchester-compact-li-january-visit": {
   "hero": false,
