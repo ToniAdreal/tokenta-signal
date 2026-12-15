@@ -5535,5 +5535,12 @@
   "credit_name": "The Guardian report, republished by Richard Hartley",
   "hero_from": "",
   "evidence_from": "http://www.richardhartley.com/2026/12/burnham-begins-push-for-g20-deal-on-ai-but-says-getting-us-and-china-onboard-will-be-challenge/"
+ },
+ "xi-macron-g20-jointly-tackle-ai-governance-critical-juncture": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AFP via Sino Daily",
+  "hero_from": "https://www.sinodaily.com/reports/261215013030.p1bhucs0.html",
+  "evidence_from": ""
  }
 }
