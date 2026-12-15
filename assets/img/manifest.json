@@ -5710,5 +5710,12 @@
   "credit_name": "The White House",
   "hero_from": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
   "evidence_from": ""
+ },
+ "xi-g20-joint-research-centre-emerging-technology-governance-waico": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Reuters",
+  "hero_from": "https://virginiabusiness.com/trump-rejects-global-ai-rules-at-g20-amid-xi-and-european-calls-for-cooperation/",
+  "evidence_from": "https://virginiabusiness.com/trump-rejects-global-ai-rules-at-g20-amid-xi-and-european-calls-for-cooperation/"
  }
 }
