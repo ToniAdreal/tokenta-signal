@@ -5587,8 +5587,15 @@
  },
  "tesla-assisted-driving-eu-tcmv-vote-approval-commission-pending": {
   "hero": false,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "mistral-229m-state-guaranteed-debt-les-ulis-compute": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Dealroom",
   "hero_from": "",
   "evidence_from": ""
  }
