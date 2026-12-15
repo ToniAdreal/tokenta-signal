@@ -5566,10 +5566,10 @@
  },
  "anthropic-macquarie-ic3-superwest-sydney-15-year-lease": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Macquarie Technology Group",
   "hero_from": "https://www.macquarietechnologygroup.com/news/macquarie-technology-group-signs-ic3-superwest-customer-contract-and-secures-funding/",
-  "evidence_from": ""
+  "evidence_from": "https://www.macquarietechnologygroup.com/news/macquarie-technology-group-signs-ic3-superwest-customer-contract-and-secures-funding/"
  },
  "anthropic-claude-reseller-program-korea-japan-nine-partners": {
   "hero": true,
@@ -5608,10 +5608,10 @@
  },
  "irregular-200m-series-b-15b-valuation-greenoaks": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Newswire",
   "hero_from": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/irregular-raises-200m-more-than-tripling-its-valuation-to-1.5b-as-front-1552597",
-  "evidence_from": ""
+  "evidence_from": "https://www.tokenpost.com/news/technology/75594"
  },
  "openai-federal-ai-agency-capability-limits-inspection-pitch": {
   "hero": true,
@@ -5636,9 +5636,9 @@
  },
  "tripp-declaration-signed-miami-six-leaders-turkey-joins": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Trend",
   "hero_from": "https://www.azerbaijantimes.org/news/2669196",
-  "evidence_from": ""
+  "evidence_from": "https://allydaily.com/en/news/trump-at-trump-route-signing-aliyev-and-pashinyan-peace-is-a-miracle"
  }
 }
