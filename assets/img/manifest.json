@@ -5563,5 +5563,19 @@
   "credit_name": "KPMG",
   "hero_from": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html",
   "evidence_from": ""
+ },
+ "anthropic-macquarie-ic3-superwest-sydney-15-year-lease": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Macquarie Technology Group",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "anthropic-claude-reseller-program-korea-japan-nine-partners": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic",
+  "hero_from": "https://claude.com/resources/articles/introducing-reseller-program",
+  "evidence_from": ""
  }
 }
