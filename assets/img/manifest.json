@@ -5593,10 +5593,10 @@
   "evidence_from": ""
  },
  "mistral-229m-state-guaranteed-debt-les-ulis-compute": {
-  "hero": false,
-  "evidence": false,
+  "hero": true,
+  "evidence": true,
   "credit_name": "Dealroom",
-  "hero_from": "",
-  "evidence_from": ""
+  "hero_from": "https://www.europes.run/article/326740/mistral-raises-229m-in-state-backed-debt-for-ai-compute-near-paris",
+  "evidence_from": "https://www.europes.run/article/326740/mistral-raises-229m-in-state-backed-debt-for-ai-compute-near-paris"
  }
 }
