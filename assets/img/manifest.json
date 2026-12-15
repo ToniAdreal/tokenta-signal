@@ -5528,5 +5528,12 @@
   "credit_name": "GSM Global News",
   "hero_from": "https://gsmglobalnews.com/tl/article/d20261214-trumpwatch-chips1.html",
   "evidence_from": ""
+ },
+ "burnham-meets-xi-g20-manchester-compact-li-january-visit": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "The Guardian report, republished by Richard Hartley",
+  "hero_from": "",
+  "evidence_from": "http://www.richardhartley.com/2026/12/burnham-begins-push-for-g20-deal-on-ai-but-says-getting-us-and-china-onboard-will-be-challenge/"
  }
 }
