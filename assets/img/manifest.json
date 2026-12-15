@@ -5612,5 +5612,19 @@
   "credit_name": "Newswire",
   "hero_from": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/irregular-raises-200m-more-than-tripling-its-valuation-to-1.5b-as-front-1552597",
   "evidence_from": ""
+ },
+ "openai-federal-ai-agency-capability-limits-inspection-pitch": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "OpenAI Global Affairs",
+  "hero_from": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+  "evidence_from": ""
+ },
+ "surge-ai-winds-down-china-sales-house-letter-data-vendors": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Rep. Josh Gottheimer",
+  "hero_from": "https://gottheimer.house.gov",
+  "evidence_from": ""
  }
 }
