@@ -5565,10 +5565,10 @@
   "evidence_from": ""
  },
  "anthropic-macquarie-ic3-superwest-sydney-15-year-lease": {
-  "hero": false,
+  "hero": true,
   "evidence": false,
   "credit_name": "Macquarie Technology Group",
-  "hero_from": "",
+  "hero_from": "https://www.macquarietechnologygroup.com/news/macquarie-technology-group-signs-ic3-superwest-customer-contract-and-secures-funding/",
   "evidence_from": ""
  },
  "anthropic-claude-reseller-program-korea-japan-nine-partners": {
