@@ -5556,5 +5556,12 @@
   "credit_name": "Commercial Times",
   "hero_from": "",
   "evidence_from": "https://www.ctee.com.tw/news/20261215700977-430804"
+ },
+ "bis-quantum-semiconductor-worldwide-licence-rule-takes-effect": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "KPMG",
+  "hero_from": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html",
+  "evidence_from": ""
  }
 }
