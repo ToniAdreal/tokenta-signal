@@ -5682,5 +5682,19 @@
   "credit_name": "GSM Global News",
   "hero_from": "https://gsmglobalnews.com/article/d20261215-trumpwatch-siguardrails2.html",
   "evidence_from": ""
+ },
+ "anthropic-openai-meta-skala-russian-recruitment-disruption": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "evidence_from": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+ },
+ "google-lyria-4-music-model-song-plan-stem-editing": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
  }
 }
