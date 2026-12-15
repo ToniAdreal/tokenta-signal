@@ -5549,5 +5549,12 @@
   "credit_name": "Gelonghui via TradingView",
   "hero_from": "https://tw.tradingview.com/news/gelonghui:6abc7aa05acdf:0/",
   "evidence_from": ""
+ },
+ "sugon-scalex192-192-gpu-supernode-100k-cluster-haic": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Commercial Times",
+  "hero_from": "",
+  "evidence_from": "https://www.ctee.com.tw/news/20261215700977-430804"
  }
 }
