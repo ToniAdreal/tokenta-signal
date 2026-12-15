@@ -5577,5 +5577,19 @@
   "credit_name": "Anthropic",
   "hero_from": "https://claude.com/resources/articles/introducing-reseller-program",
   "evidence_from": ""
+ },
+ "shao-resigns-lettall-chairman-nvidia-chip-case-update": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Bloomberg via Seeking Alpha",
+  "hero_from": "https://www.tradingview.com/news/seekingalpha:936b6101e094b:0-chinese-executive-accused-in-nvidia-chip-smuggling-case-resigns/",
+  "evidence_from": "https://www.tradingview.com/news/seekingalpha:936b6101e094b:0-chinese-executive-accused-in-nvidia-chip-smuggling-case-resigns/"
+ },
+ "tesla-assisted-driving-eu-tcmv-vote-approval-commission-pending": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
