@@ -5654,5 +5654,26 @@
   "credit_name": "Bloomberg",
   "hero_from": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows",
   "evidence_from": ""
+ },
+ "aciti-first-leaders-summit-miami-ai-semiconductor-action-plan": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Prime Minister of India",
+  "hero_from": "https://www.pmindia.gov.in/en/news_updates/joint-statement-aciti-trilateral-meeting-at-leaders-level/",
+  "evidence_from": ""
+ },
+ "goodfire-200m-series-c-21b-interpretability-qwen": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CryptoBriefing",
+  "hero_from": "https://cryptobriefing.com/goodfire-raises-200m-series-c-ai-interpretability/",
+  "evidence_from": "https://www.tokenpost.com/news/business/75905"
+ },
+ "modi-g20-ai-compute-access-partnership-startup-fund": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "IANS",
+  "hero_from": "https://ianslive.in/pm-modi-proposes-g20-ai-compute-access-partnership-startup-innovation-fund-calls-for-child-safe-ai--20261215233903",
+  "evidence_from": ""
  }
 }
