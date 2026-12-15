@@ -5671,10 +5671,10 @@
  },
  "modi-g20-ai-compute-access-partnership-startup-fund": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "IANS",
   "hero_from": "https://ianslive.in/pm-modi-proposes-g20-ai-compute-access-partnership-startup-innovation-fund-calls-for-child-safe-ai--20261215233903",
-  "evidence_from": ""
+  "evidence_from": "https://ianslive.in/pm-modi-proposes-g20-ai-compute-access-partnership-startup-innovation-fund-calls-for-child-safe-ai--20261215233903"
  },
  "trump-g20-ai-guardrails-xi-globalist-regime-cease-desist": {
   "hero": true,
@@ -5696,5 +5696,12 @@
   "credit_name": "Google",
   "hero_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
   "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+ },
+ "trump-hands-g20-presidency-burnham-uk-ai-agenda-manchester-2027": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "https://wtbx.com/2026/12/12/britains-burnham-heads-to-g20-with-ambitious-ai-aims/",
+  "evidence_from": ""
  }
 }
