@@ -5640,5 +5640,19 @@
   "credit_name": "Trend",
   "hero_from": "https://www.azerbaijantimes.org/news/2669196",
   "evidence_from": "https://allydaily.com/en/news/trump-at-trump-route-signing-aliyev-and-pashinyan-peace-is-a-miracle"
+ },
+ "eu-quality-jobs-act-algorithms-cannot-fire-workers": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "European Commission",
+  "hero_from": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en",
+  "evidence_from": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+ },
+ "halter-255m-series-f-53b-ai-cattle-collars": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Bloomberg",
+  "hero_from": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows",
+  "evidence_from": ""
  }
 }
