@@ -5773,5 +5773,12 @@
   "credit_name": "Tech Insider",
   "hero_from": "https://tech-insider.org/inspur-aivres-nvidia-chip-export-loophole-2026/",
   "evidence_from": ""
+ },
+ "new-york-ag-probes-nvidia-board-huang-megaspeed": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "California Attorney General",
+  "hero_from": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia",
+  "evidence_from": ""
  }
 }
