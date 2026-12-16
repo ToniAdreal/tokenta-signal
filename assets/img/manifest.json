@@ -5815,5 +5815,47 @@
   "credit_name": "NewsStack",
   "hero_from": "https://www.newsstack.io/article/hon-hai-precision-industry-co-ltd-subsidiary-acquisition-of-ai-cluster-equip",
   "evidence_from": "https://www.newsstack.io/article/hon-hai-precision-industry-co-ltd-subsidiary-acquisition-of-ai-cluster-equip"
+ },
+ "four-states-sue-ai-labs-halt-high-risk-training-rhode-island": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Rhode Island Office of the Attorney General",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "openai-beal-conjecture-lean-proof": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "OpenAI mathematics repository",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "anthropic-43000-agents-scaling": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "sysnote",
+  "hero_from": "https://sysnote.net/news/anthropic-s-agent-team-report-43-000-agents-for-5-300-staff-and-team-scaling-fac",
+  "evidence_from": "https://chipdispatch.com/articles/anthropic-runs-43-000-claude-agents-against-a-payroll-of-5-300-people"
+ },
+ "gpt6-cyber-dynamic-weird-machine": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Register",
+  "hero_from": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+  "evidence_from": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+ },
+ "gemini-mac-computer-use-free": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MacRumors",
+  "hero_from": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+  "evidence_from": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"
+ },
+ "anthropic-embedded-evaluators-principles": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic policy document",
+  "hero_from": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "evidence_from": ""
  }
 }
