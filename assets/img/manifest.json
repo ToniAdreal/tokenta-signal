@@ -5801,5 +5801,12 @@
   "credit_name": "Insurance Business",
   "hero_from": "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/guidewire-completes-us1-7bn-hyperexponential-acquisition-601283.aspx",
   "evidence_from": "https://growthengineer.ai/news/guidewire-closes-1-7-billion-hyperexponential-deal-for-ai-underwriting"
+ },
+ "eu-general-court-annuls-nvidia-runai-referral-italy-late": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "PolicyQuant",
+  "hero_from": "https://policyquant.com/news/eu-court-annuls-nvidia-run-ai-review-italy-referral-late-2026/",
+  "evidence_from": ""
  }
 }
