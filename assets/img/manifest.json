@@ -5752,5 +5752,19 @@
   "credit_name": "Reuters",
   "hero_from": "",
   "evidence_from": ""
+ },
+ "brazil-does-not-recognize-doral-declaration-g20": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Itamaraty (gov.br)",
+  "hero_from": "https://www.gov.br/mre/en/contact-us/press-area/press-releases/g20-summit-2013-brazilian-position",
+  "evidence_from": ""
+ },
+ "google-gemini-decision-2-frontier-decision-index-79": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
  }
 }
