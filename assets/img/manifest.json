@@ -5878,5 +5878,12 @@
   "credit_name": "Terray Therapeutics via Business Wire",
   "hero_from": "",
   "evidence_from": "http://finance.minyanville.com/minyanville/article/bizwire-2026-12-16-terray-therapeutics-announces-157-million-oversubscribed-series-c-financing-to-advance-agentic-ai-empowered-small-molecule-drug-discovery"
+ },
+ "google-deepmind-gemini-titanium-cyber-defense-fairwind-beacon-wiz": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google DeepMind",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
  }
 }
