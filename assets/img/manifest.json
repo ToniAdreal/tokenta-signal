@@ -5920,5 +5920,12 @@
   "credit_name": "Bloomberg News via CNBC TV18",
   "hero_from": "https://www.cnbctv18.com/market/stocks/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-bloomberg-news-reports-20055970.htm",
   "evidence_from": ""
+ },
+ "physical-intelligence-15b-206b-pi1-robot-model": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters via SRN News",
+  "hero_from": "https://srnnews.com/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round-source-says/",
+  "evidence_from": ""
  }
 }
