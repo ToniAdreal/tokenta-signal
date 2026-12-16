@@ -5941,5 +5941,12 @@
   "credit_name": "Congressman Hakeem Jeffries",
   "hero_from": "",
   "evidence_from": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+ },
+ "meta-muse-video-2-image-2-30-second-clips-api-rollout": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Meta",
+  "hero_from": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/",
+  "evidence_from": ""
  }
 }
