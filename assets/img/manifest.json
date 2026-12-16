@@ -5734,10 +5734,10 @@
  },
  "pixverse-v7-video-model": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "PixVerse official blog",
   "hero_from": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
-  "evidence_from": ""
+  "evidence_from": "https://alphasignal.ai/news/pixverse-v7-jumps-from-no-26-to-no-1-in-text-to-video"
  },
  "aisi-kimi-k3-1-pro-cyber-ranges": {
   "hero": true,
@@ -5745,5 +5745,12 @@
   "credit_name": "UK AI Security Institute",
   "hero_from": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
   "evidence_from": "https://explainx.ai/blog/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges-open-weight-december-2026"
+ },
+ "trump-xi-jensen-huang-genius-chip-depression-g20": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
