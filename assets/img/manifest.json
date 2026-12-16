@@ -5934,5 +5934,12 @@
   "credit_name": "Google DeepMind",
   "hero_from": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
   "evidence_from": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+ },
+ "house-democrats-ai-bill-of-rights-jeffries-frontier-review": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Congressman Hakeem Jeffries",
+  "hero_from": "",
+  "evidence_from": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
  }
 }
