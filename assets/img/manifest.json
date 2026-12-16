@@ -5808,5 +5808,12 @@
   "credit_name": "PolicyQuant",
   "hero_from": "https://policyquant.com/news/eu-court-annuls-nvidia-run-ai-review-italy-referral-late-2026/",
   "evidence_from": "https://policyquant.com/news/eu-court-annuls-nvidia-run-ai-review-italy-referral-late-2026/"
+ },
+ "hon-hai-visionbay-27-33b-ntd-dell-ai-cluster-board": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NewsStack",
+  "hero_from": "https://www.newsstack.io/article/hon-hai-precision-industry-co-ltd-subsidiary-acquisition-of-ai-cluster-equip",
+  "evidence_from": "https://www.newsstack.io/article/hon-hai-precision-industry-co-ltd-subsidiary-acquisition-of-ai-cluster-equip"
  }
 }
