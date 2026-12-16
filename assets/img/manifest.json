@@ -5818,17 +5818,17 @@
  },
  "four-states-sue-ai-labs-halt-high-risk-training-rhode-island": {
   "hero": false,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Rhode Island Office of the Attorney General",
   "hero_from": "",
-  "evidence_from": ""
+  "evidence_from": "https://crweworld.com/usa/trendingnow/news/3979919/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent-safety-oversight-and-halt-to-unsafe-development"
  },
  "openai-beal-conjecture-lean-proof": {
-  "hero": false,
-  "evidence": false,
+  "hero": true,
+  "evidence": true,
   "credit_name": "OpenAI mathematics repository",
-  "hero_from": "",
-  "evidence_from": ""
+  "hero_from": "https://github.com/openai/math",
+  "evidence_from": "https://github.com/openai/math"
  },
  "anthropic-43000-agents-scaling": {
   "hero": true,
@@ -5859,11 +5859,11 @@
   "evidence_from": ""
  },
  "ramp-3b-78b-valuation-coatue-third-round-2026": {
-  "hero": false,
-  "evidence": false,
+  "hero": true,
+  "evidence": true,
   "credit_name": "Ramp via PR Newswire",
-  "hero_from": "",
-  "evidence_from": ""
+  "hero_from": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+  "evidence_from": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
  },
  "tera-ai-series-a-96m-valuation-camera-navigation-gps-denied": {
   "hero": true,
@@ -5871,5 +5871,12 @@
   "credit_name": "Felicis",
   "hero_from": "https://www.felicis.com/blog/navigation-that-works-where-gps-doesnt-tera-ai",
   "evidence_from": ""
+ },
+ "terray-therapeutics-157m-series-c-nvidia-jane-street": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Terray Therapeutics via Business Wire",
+  "hero_from": "",
+  "evidence_from": "http://finance.minyanville.com/minyanville/article/bizwire-2026-12-16-terray-therapeutics-announces-157-million-oversubscribed-series-c-financing-to-advance-agentic-ai-empowered-small-molecule-drug-discovery"
  }
 }
