@@ -5755,10 +5755,10 @@
  },
  "brazil-does-not-recognize-doral-declaration-g20": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Itamaraty (gov.br)",
   "hero_from": "https://www.gov.br/mre/en/contact-us/press-area/press-releases/g20-summit-2013-brazilian-position",
-  "evidence_from": ""
+  "evidence_from": "https://apprise.news/article/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-99fd36254d18"
  },
  "google-gemini-decision-2-frontier-decision-index-79": {
   "hero": true,
