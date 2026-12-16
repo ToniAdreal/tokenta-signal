@@ -5780,5 +5780,12 @@
   "credit_name": "California Attorney General",
   "hero_from": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia",
   "evidence_from": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia"
+ },
+ "trump-xi-xinhua-readout-more-chips-taiwan-policy-unchanged": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GSM Global News",
+  "hero_from": "",
+  "evidence_from": "https://gsmglobalnews.com/article/d20261215-trumpwatch-xireadout1.html"
  }
 }
