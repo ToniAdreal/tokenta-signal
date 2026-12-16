@@ -5787,5 +5787,12 @@
   "credit_name": "GSM Global News",
   "hero_from": "",
   "evidence_from": "https://gsmglobalnews.com/article/d20261215-trumpwatch-xireadout1.html"
+ },
+ "stmicro-aws-multibillion-laser-deal-almae-lumiere": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Daily AI Brief",
+  "hero_from": "https://dailyaibrief.com/news/stmicroelectronics-amazon-aws-laser-chips-ai-data-centers-OUHeLQT0",
+  "evidence_from": ""
  }
 }
