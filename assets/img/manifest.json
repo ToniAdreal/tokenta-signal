@@ -5892,5 +5892,19 @@
   "credit_name": "Anthropic",
   "hero_from": "https://anthropic.com/news/model-hardware-standard-arm",
   "evidence_from": "https://anthropic.com/news/model-hardware-standard-arm"
+ },
+ "google-1b-ftc-settlement-schools-search-web-mode-gemini-off": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google",
+  "hero_from": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+  "evidence_from": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+ },
+ "replit-acquires-cline-open-source-coding-agent-enterprise": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Information via AI Weekly",
+  "hero_from": "https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation",
+  "evidence_from": "https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation"
  }
 }
