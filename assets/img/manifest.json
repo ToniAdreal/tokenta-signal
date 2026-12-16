@@ -5913,5 +5913,12 @@
   "credit_name": "CNN",
   "hero_from": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies?cid=external-feeds_iluminar_meta",
   "evidence_from": ""
+ },
+ "anthropic-17b-financing-nvidia-chips-goldman-apollo-blackstone": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Bloomberg News via CNBC TV18",
+  "hero_from": "https://www.cnbctv18.com/market/stocks/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-bloomberg-news-reports-20055970.htm",
+  "evidence_from": ""
  }
 }
