@@ -5782,17 +5782,17 @@
   "evidence_from": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia"
  },
  "trump-xi-xinhua-readout-more-chips-taiwan-policy-unchanged": {
-  "hero": false,
+  "hero": true,
   "evidence": true,
   "credit_name": "GSM Global News",
-  "hero_from": "",
-  "evidence_from": "https://gsmglobalnews.com/article/d20261215-trumpwatch-xireadout1.html"
+  "hero_from": "https://en.sedaily.com/world/2026/12/16/trump-says-us-willing-to-export-more-chips-to-china",
+  "evidence_from": "https://en.sedaily.com/world/2026/12/16/trump-says-us-willing-to-export-more-chips-to-china"
  },
  "stmicro-aws-multibillion-laser-deal-almae-lumiere": {
   "hero": true,
-  "evidence": false,
-  "credit_name": "Daily AI Brief",
-  "hero_from": "https://dailyaibrief.com/news/stmicroelectronics-amazon-aws-laser-chips-ai-data-centers-OUHeLQT0",
-  "evidence_from": ""
+  "evidence": true,
+  "credit_name": "TradingView News",
+  "hero_from": "https://www.tradingview.com/news/globenewswire:28e648698094b:0-stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers/",
+  "evidence_from": "https://www.tradingview.com/news/globenewswire:28e648698094b:0-stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers/"
  }
 }
