@@ -5885,5 +5885,12 @@
   "credit_name": "Google DeepMind",
   "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
   "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+ },
+ "anthropic-arm-model-hardware-standard-device-connect-robots-fleets": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://anthropic.com/news/model-hardware-standard-arm",
+  "evidence_from": "https://anthropic.com/news/model-hardware-standard-arm"
  }
 }

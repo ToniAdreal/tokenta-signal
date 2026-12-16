@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthropic and Arm Extend Model Hardware Standard to Robot Fleets and Factory Devices, With AWS, Infineon, NXP, Oracle and Universal Robots — Tokenta Signal</title><meta name="description" content="Anthropic, Arm and HHMI Janelia Research Campus announced on December 16, 2026 that they are extending the Model Hardware Standard (MHS), a specification that lets AI agents safely operate physical devices, from scientific research equipment to robotics, industrial automation and other physical AI applications. Arm, named a leading co-developer, contributed Device Connect, which gives the standard a common way to describe device capabilities, network discovery and coordination across device fleets, and security controls that let equipment owners specify which actions an agent may request while devices enforce their own safety limits. MHS remains in research preview, with the three co-developers preparing to open-source it and Arm saying it will share more in the first half of 2027. Named partners include AWS adding MHS support to Strands Agents, Infineon making its chips compatible, NXP exploring integration into its eIQ AI software, Oracle exploring agent coordination on its cloud, and Universal Robots demonstrating agents authoring robot programs through MHS.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="Anthropic, Arm and HHMI Janelia Research Campus announced on December 16, 2026 that they are extending the Model Hardware Standard (MHS), a specification that lets AI agents safely operate physical devices, from scientific research equipment to robotics, industrial automation and other physical AI applications. Arm, named a leading co-developer, contributed Device Connect, which gives the standard a common way to describe device capabilities, network discovery and coordination across device fleets, and security controls that let equipment owners specify which actions an agent may request while devices enforce their own safety limits. MHS remains in research preview, with the three co-developers preparing to open-source it and Arm saying it will share more in the first half of 2027. Named partners include AWS adding MHS support to Strands Agents, Infineon making its chips compatible, NXP exploring integration into its eIQ AI software, Oracle exploring agent coordination on its cloud, and Universal Robots demonstrating agents authoring robot programs through MHS.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.16 17:41 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 752 · PHYSICAL AI × AGENT STANDARDS · Anthropic</span><span><span class="live">●</span> ISSUE 751 · CYBERSECURITY AI × FRONTIER MODELS · Google DeepMind</span><span><span class="live">●</span> ISSUE 750 · AI DRUG DISCOVERY × AGENTIC AI · Terray Therapeutics via Business Wire</span><span><span class="live">●</span> ISSUE 749 · PHYSICAL AI × AUTONOMY · Tera AI via Business Wire</span><span><span class="live">●</span> ISSUE 748 · FINANCIAL OPERATIONS × AI PRODUCTS · Ramp via PR Newswire</span><span><span class="live">●</span> ISSUE 747 · AI GOVERNANCE × U.S. COURTS · Rhode Island Office of the Attorney General</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 752 · PHYSICAL AI × AGENT STANDARDS · Anthropic</span><span><span class="live">●</span> ISSUE 751 · CYBERSECURITY AI × FRONTIER MODELS · Google DeepMind</span><span><span class="live">●</span> ISSUE 750 · AI DRUG DISCOVERY × AGENTIC AI · Terray Therapeutics via Business Wire</span><span><span class="live">●</span> ISSUE 749 · PHYSICAL AI × AUTONOMY · Tera AI via Business Wire</span><span><span class="live">●</span> ISSUE 748 · FINANCIAL OPERATIONS × AI PRODUCTS · Ramp via PR Newswire</span><span><span class="live">●</span> ISSUE 747 · AI GOVERNANCE × U.S. COURTS · Rhode Island Office of the Attorney General</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">ROBOTICS & AI · SIGNAL REPORT</span>
+<h1>Anthropic and Arm Extend Model Hardware Standard to Robot Fleets and Factory Devices, With AWS, Infineon, NXP, Oracle and Universal Robots</h1>
+<p class="deck">Anthropic, Arm and HHMI Janelia Research Campus announced on December 16, 2026 that they are extending the Model Hardware Standard (MHS), a specification that lets AI agents safely operate physical devices, from scientific research equipment to robotics, industrial automation and other physical AI applications. Arm, named a leading co-developer, contributed Device Connect, which gives the standard a common way to describe device capabilities, network discovery and coordination across device fleets, and security controls that let equipment owners specify which actions an agent may request while devices enforce their own safety limits. MHS remains in research preview, with the three co-developers preparing to open-source it and Arm saying it will share more in the first half of 2027. Named partners include AWS adding MHS support to Strands Agents, Infineon making its chips compatible, NXP exploring integration into its eIQ AI software, Oracle exploring agent coordination on its cloud, and Universal Robots demonstrating agents authoring robot programs through MHS.</p>
+<div class="meta">ISSUE 752 · 2026 · SOURCE / <b>Anthropic</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">PHYSICAL AI × AGENT STANDARDS</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/anthropic-arm-model-hardware-standard-device-connect-robots-fleets/hero.jpg" alt=""><figcaption class="figcap">IMAGE: Anthropic — <a href="https://anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>AUG 27, 2026 — Anthropic and HHMI Janelia release the Model Hardware Standard as a research preview for connecting AI agents to lab equipment.</li><li><b>02</b>DEC 16, 2026 — Anthropic, Arm and HHMI Janelia extend MHS to robotics, industrial automation and device fleets; Arm contributes Device Connect and is named a leading co-developer.</li><li><b>03</b>FIRST HALF OF 2027 — Arm says it will share more on MHS; the three co-developers are preparing to open-source the standard, with no release date stated.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>Reported: Anthropic published &quot;Advancing the Model Hardware Standard with Arm&quot; on December 16, 2026, stating that for the past year Anthropic and HHMI Janelia Research Campus have worked with Arm to bring MHS to a wider range of equipment, from sensors to robots. Anthropic described MHS as a specification that allows AI agents to safely operate physical devices, currently in research preview, letting agents control different devices from a single interface with safety limits set for each device. Anthropic said companies across life sciences, advanced manufacturing, robotics and aerospace use it to let AI agents connect to and operate their equipment, and that Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network, for example coordinating robots and cameras from different manufacturers on a factory floor. Anthropic also said MHS can run on the chip inside a temperature sensor so an agent can take readings without a separate computer relaying them.</p><p>Reported: Arm published a companion newsroom announcement the same day, stating that Arm, Anthropic and HHMI Janelia are extending MHS from its roots in scientific research to robotics, industrial automation and other physical AI applications, ahead of open source. Arm said it contributed Device Connect to MHS, bringing three foundations: a common way to describe device capabilities, a way to discover and coordinate devices across a network, and security controls that let device owners specify which actions an agent may request. Equipment owners decide which agents can connect and what actions they can request, while devices enforce their own safety limits, Arm stated. Arm traced the co-development to a meeting between its technical leads and Anthropic research leads last March, and said it will share more in the first half of 2027. Anthropic said the three co-developers are preparing to make the standard open source so anyone building hardware can connect devices to AI agents, without giving a release date.</p><p>Reported: Both announcements named the same five partners with different levels of commitment. AWS is adding native MHS support to Strands Agents, its open-source toolkit for production AI agents, to be used with Amazon Bedrock AgentCore and AWS IoT Core. Infineon is enabling MHS integration on its chips for smart homes, robotics and mobility. NXP Semiconductors is exploring integration of MHS into its eIQ AI software ecosystem for device makers. Oracle has joined the MHS research preview to explore a unified orchestration layer on Oracle Cloud Infrastructure for agents controlling robotics and hardware in data centers, factory floors and automated life sciences labs. Universal Robots, part of Teradyne Robotics, has demonstrated AI agents authoring robot programs through MHS with each robot&#x27;s safety limits in place, and is committed to bringing agentic control as an option in its PolyScope X software. MHS was first released as a research preview on August 27, 2026 by Anthropic with HHMI Janelia.</p>
+<h2><span class="en">WHY IT MATTERS</span>The agent interface layer is moving from software tools to physical equipment</h2><p>Analysis: MHS does for physical devices what model-context protocols did for software: it replaces per-device custom integrations with a common way for an agent to discover what a device can do, request an action, and stay inside limits the device itself enforces. The December 16 extension matters because Arm&#x27;s contribution, Device Connect, moves the standard from a single lab instrument to networked fleets and down to low-power chips, which is the range where factory, robotics and edge deployments actually live. The partner list shows the standard entering the supply chain at three levels at once: silicon (Infineon, NXP), robot software (Universal Robots PolyScope X), and agent toolkits and cloud orchestration (AWS Strands Agents, Oracle Cloud Infrastructure).</p><p>Analysis: The control design is the other signal. Both Anthropic and Arm frame safety as device-side enforcement rather than agent-side restraint: owners decide which agents may connect and which actions they may request, and each device enforces its own safety limits. That separation is what makes multi-manufacturer coordination on a factory floor plausible, because the agent coordinates requests while the equipment retains veto power over execution. It also defines the competitive question for the standard: whether hardware makers adopt a shared device-description and permission layer, or keep proprietary interfaces and treat agent access as a product feature.</p><h2><span class="en">WHAT IS STILL OPEN</span>Research preview status, the open-source date, and production evidence</h2><p>Analysis: MHS remains a research preview with access by application, and neither announcement gave a date for the open-source release; Arm&#x27;s only timing commitment is to share more in the first half of 2027. Until the specification is published openly, adoption claims rest on partner statements rather than on a public spec that third parties can implement and test against. The partner statuses also differ in kind: Universal Robots has a demonstration and a PolyScope X commitment, AWS is adding toolkit support, Infineon is enabling chip integration, while NXP and Oracle are described as exploring, so the five names are not five equivalent deployments.</p><p>Analysis: Three follow-on facts would convert the announcement into a measured standard: the open-source release itself, including the specification text and licensing; production deployments where MHS agents coordinate equipment from multiple manufacturers outside partner demonstrations; and independent evidence on the safety model, including how device-enforced limits behave when an agent requests actions across a fleet. Anthropic&#x27;s claim that companies in life sciences, advanced manufacturing, robotics and aerospace already use MHS is company-reported and was not independently verified in the sources read.</p>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>Arm&#x27;s entry turns a lab standard into a fleet-scale agent interface, still in preview</h2><p>Tokenta Signal&#x27;s judgment: the December 16 MHS extension is verified against Anthropic&#x27;s own announcement and corroborated by Arm&#x27;s same-day newsroom post. The hard facts are that Arm is now a leading co-developer alongside Anthropic and HHMI Janelia, that Arm contributed Device Connect with device-capability description, network discovery and coordination, and owner-specified action controls, and that five named partners, AWS, Infineon, NXP, Oracle and Universal Robots, are at stated stages from demonstration to exploration. The limits are equally clear: MHS is still in research preview, the open-source release has no date beyond Arm sharing more in the first half of 2027, and current-use claims are company-reported. The durable signal is structural: the interface between AI agents and physical equipment is being standardized at the silicon, robotics and cloud layers simultaneously, with safety enforcement placed in the device rather than the agent.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">This entry is based on Anthropic&#x27;s December 16, 2026 post &quot;Advancing the Model Hardware Standard with Arm&quot; and Arm&#x27;s same-day newsroom announcement &quot;Arm and Anthropic join forces to connect AI agents to the physical world.&quot; Partner statuses, current-use claims and capability descriptions are as stated by Anthropic and Arm; no independent production deployment data was verified in the sources read. MHS remains in research preview and the open-source release date was not stated in either announcement. This does not constitute investment advice.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><a class="ev-fig" href="https://anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener" style="display:block"><img src="../../assets/img/anthropic-arm-model-hardware-standard-device-connect-robots-fleets/evidence.jpg" alt="Screenshot of the primary source page" loading="lazy"></a><div class="figcap">SCREENSHOT: SOURCE PAGE — anthropic.com · CLICK TO OPEN THE ORIGINAL ↗</div><p>Anthropic, Arm and HHMI Janelia extended the Model Hardware Standard on December 16, 2026 from scientific research equipment to robotics, industrial automation and device fleets, with Arm contributing Device Connect and five named partners at stages from demonstration to exploration, Anthropic and Arm state.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">Advancing the Model Hardware Standard with Arm ↗</a><br> · Anthropic</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>Anthropic: Advancing the Model Hardware Standard with Arm, December 16, 2026<br><a href="https://anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">https://anthropic.com/news/model-hardware-standard-arm</a></li><li>Arm Newsroom: Arm and Anthropic join forces to connect AI agents to the physical world, December 16, 2026<br><a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard" target="_blank" rel="noopener">https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard</a></li><li>SiliconANGLE: Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices, December 16, 2026<br><a href="https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/" target="_blank" rel="noopener">https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../all-purpose-180m-nea-agent-teams-unicorn-debut/">All Purpose Debuts With $180 Million to Configure Agent Teams, Valued Just Above $1 Billion Before Any Revenue</a> <span class="meta">ISSUE 719</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../kodiak-ikea-daily-driverless-dallas-houston/">Kodiak Starts Daily Driverless Freight for IKEA in Texas: One Truck on Interstate 45, Five Planned by Year-End</a> <span class="meta">ISSUE 706</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../dnp-atom-humanoid-mou-physical-ai-components-security/">DNP and ATOM Sign a Humanoid MOU Covering Physical AI, Robot Components and Security</a> <span class="meta">ISSUE 686</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../daimon-robotics-strategic-round-1b-yuan-six-months-tactile/">Daimon Robotics Closes a Strategic Round to Reach 1 Billion Yuan in Six Months, as Industrial Capital Buys the Tactile Layer</a> <span class="meta">ISSUE 684</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>
