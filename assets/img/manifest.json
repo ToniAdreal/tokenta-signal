@@ -5804,9 +5804,9 @@
  },
  "eu-general-court-annuls-nvidia-runai-referral-italy-late": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "PolicyQuant",
   "hero_from": "https://policyquant.com/news/eu-court-annuls-nvidia-run-ai-review-italy-referral-late-2026/",
-  "evidence_from": ""
+  "evidence_from": "https://policyquant.com/news/eu-court-annuls-nvidia-run-ai-review-italy-referral-late-2026/"
  }
 }
