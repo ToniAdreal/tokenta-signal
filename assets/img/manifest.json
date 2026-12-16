@@ -5794,5 +5794,12 @@
   "credit_name": "TradingView News",
   "hero_from": "https://www.tradingview.com/news/globenewswire:28e648698094b:0-stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers/",
   "evidence_from": "https://www.tradingview.com/news/globenewswire:28e648698094b:0-stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers/"
+ },
+ "guidewire-completes-1-7b-hyperexponential-ai-underwriting": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Insurance Business",
+  "hero_from": "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/guidewire-completes-us1-7bn-hyperexponential-acquisition-601283.aspx",
+  "evidence_from": "https://growthengineer.ai/news/guidewire-closes-1-7-billion-hyperexponential-deal-for-ai-underwriting"
  }
 }
