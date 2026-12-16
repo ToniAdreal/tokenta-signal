@@ -5766,5 +5766,12 @@
   "credit_name": "Google",
   "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
   "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+ },
+ "inspur-linked-firms-4b-servers-bytedance-blacklist": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Tech Insider",
+  "hero_from": "https://tech-insider.org/inspur-aivres-nvidia-chip-export-loophole-2026/",
+  "evidence_from": ""
  }
 }
