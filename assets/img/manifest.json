@@ -5927,5 +5927,12 @@
   "credit_name": "Reuters via SRN News",
   "hero_from": "https://srnnews.com/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round-source-says/",
   "evidence_from": ""
+ },
+ "google-gemini-live-1-duplex-1-full-duplex-voice-video": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google DeepMind",
+  "hero_from": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "evidence_from": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
  }
 }
