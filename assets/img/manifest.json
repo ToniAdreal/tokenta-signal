@@ -5972,10 +5972,10 @@
  },
  "microsoft-confirms-white-house-accord-signatory-brad-smith-commitment": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Reuters",
   "hero_from": "https://cpanel.mwcradio.com/news/articles/2026/dec/17/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/1563191/?refer-section=technology",
-  "evidence_from": ""
+  "evidence_from": "https://cpanel.mwcradio.com/news/articles/2026/dec/17/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/1563191/?refer-section=technology"
  },
  "former-researchers-sworn-statements-anthropic-openai-safety-four-state-suit": {
   "hero": true,
@@ -6000,9 +6000,9 @@
  },
  "hitachi-construction-machinery-consolidates-deepx-autonomous-construction": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Hitachi Construction Machinery",
   "hero_from": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/",
-  "evidence_from": ""
+  "evidence_from": "https://www.deepx.co.jp/info/news_20261217/"
  }
 }
