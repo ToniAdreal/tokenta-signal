@@ -5923,10 +5923,10 @@
  },
  "physical-intelligence-15b-206b-pi1-robot-model": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Reuters via SRN News",
   "hero_from": "https://srnnews.com/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round-source-says/",
-  "evidence_from": ""
+  "evidence_from": "https://www.pi.website/blog/pi1"
  },
  "google-gemini-live-1-duplex-1-full-duplex-voice-video": {
   "hero": true,
