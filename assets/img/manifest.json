@@ -5969,5 +5969,12 @@
   "credit_name": "Newsquawk",
   "hero_from": "https://testing.newsquawk.com/headlines/us-president-trump-posts-the-historic-white-house-accord-on-super-intelligence-which-was-signed-by-me-and-the-leaders-of-the-worlds-most-important-technology-companies-in-september-has-been-a-resounding-success",
   "evidence_from": "https://testing.newsquawk.com/headlines/us-president-trump-posts-the-historic-white-house-accord-on-super-intelligence-which-was-signed-by-me-and-the-leaders-of-the-worlds-most-important-technology-companies-in-september-has-been-a-resounding-success"
+ },
+ "microsoft-confirms-white-house-accord-signatory-brad-smith-commitment": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "https://cpanel.mwcradio.com/news/articles/2026/dec/17/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/1563191/?refer-section=technology",
+  "evidence_from": ""
  }
 }
