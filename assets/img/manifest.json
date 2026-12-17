@@ -5985,10 +5985,17 @@
   "evidence_from": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
  },
  "deepseek-grid-robotics-registration-finalized-056pct-monolith-led": {
-  "hero": false,
+  "hero": true,
   "evidence": true,
   "credit_name": "Daily AI Brief",
-  "hero_from": "",
+  "hero_from": "https://dailyaibrief.com/news/deepseek-invests-grid-robotics-robot-startup-xcS5ccCo",
   "evidence_from": "https://dailyaibrief.com/news/deepseek-invests-grid-robotics-robot-startup-xcS5ccCo"
+ },
+ "house-passes-fisa-702-333-88-ndaa-fails-205-216-chip-sections-stranded": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "House Republican Cloakroom",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
