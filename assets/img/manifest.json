@@ -1877,10 +1877,10 @@
  },
  "eu-gemini-press-copyright": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Morningstar 转发道琼斯报道",
   "hero_from": "https://www.morningstar.com/news/dow-jones/202611035398/eu-court-adviser-warns-ai-chatbots-could-risk-infringing-copyright-law",
-  "evidence_from": ""
+  "evidence_from": "https://www.morningstar.com/news/dow-jones/202611035398/eu-court-adviser-warns-ai-chatbots-could-risk-infringing-copyright-law"
  },
  "eu-meta-dsa-scam-ads-preliminary-findings": {
   "credit_name": "Unite.AI",
@@ -2513,11 +2513,11 @@
   "hero_from": "https://aistockwire.com/blog/iren-iren-q1-fy27-revenue-beat-4-billion-target-january-microsoft-november-2026"
  },
  "irregular-ceo-human-error-escapes": {
-  "credit_name": "PYMNTS report",
-  "evidence": false,
-  "evidence_from": "",
   "hero": true,
-  "hero_from": "https://www.pymnts.com/news/artificial-intelligence/2026/irregular-says-human-error-allowed-openai-and-anthropic-ai-model-escapes/"
+  "evidence": true,
+  "credit_name": "PYMNTS report",
+  "hero_from": "https://www.pymnts.com/news/artificial-intelligence/2026/irregular-says-human-error-allowed-openai-and-anthropic-ai-model-escapes/",
+  "evidence_from": ""
  },
  "isomorphic-labs-5b-series-c": {
   "credit_name": "TechCrunch",
@@ -4145,10 +4145,10 @@
  },
  "openai-internal-security-warnings": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "KWSN republication of the same Reuters article",
   "hero_from": "https://kwsn.com/2026/11/03/openai-employees-warned-about-operational-security-lapses-for-years-sources-say/",
-  "evidence_from": ""
+  "evidence_from": "https://kwsn.com/2026/11/03/openai-employees-warned-about-operational-security-lapses-for-years-sources-say/"
  },
  "openai-lifeval-everyday-tasks": {
   "hero": true,
@@ -5948,5 +5948,19 @@
   "credit_name": "Meta",
   "hero_from": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/",
   "evidence_from": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/"
+ },
+ "character-ai-sale-approved-octave-smirks-pangs-24-7m-cash": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Reuters wire via 93.9 WTBX",
+  "hero_from": "",
+  "evidence_from": "https://wtbx.com/2026/12/16/character-ai-gets-court-approval-to-sell-its-business-for-25-million/"
+ },
+ "kaspersky-cyberstrikeai-education": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Help Net Security Independent Report",
+  "hero_from": "https://www.helpnetsecurity.com/2026/11/03/ai-powered-cyberattacks-artex-cyberstrikeai/",
+  "evidence_from": ""
  }
 }
