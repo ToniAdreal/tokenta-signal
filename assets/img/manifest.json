@@ -5916,10 +5916,10 @@
  },
  "anthropic-17b-financing-nvidia-chips-goldman-apollo-blackstone": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Bloomberg News via CNBC TV18",
   "hero_from": "https://www.cnbctv18.com/market/stocks/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-bloomberg-news-reports-20055970.htm",
-  "evidence_from": ""
+  "evidence_from": "https://www.cnbctv18.com/market/stocks/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-bloomberg-news-reports-20055970.htm"
  },
  "physical-intelligence-15b-206b-pi1-robot-model": {
   "hero": true,
@@ -5962,5 +5962,12 @@
   "credit_name": "Help Net Security Independent Report",
   "hero_from": "https://www.helpnetsecurity.com/2026/11/03/ai-powered-cyberattacks-artex-cyberstrikeai/",
   "evidence_from": ""
+ },
+ "amazon-microsoft-white-house-accord-super-intelligence-signatories": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Newsquawk",
+  "hero_from": "https://testing.newsquawk.com/headlines/us-president-trump-posts-the-historic-white-house-accord-on-super-intelligence-which-was-signed-by-me-and-the-leaders-of-the-worlds-most-important-technology-companies-in-september-has-been-a-resounding-success",
+  "evidence_from": "https://testing.newsquawk.com/headlines/us-president-trump-posts-the-historic-white-house-accord-on-super-intelligence-which-was-signed-by-me-and-the-leaders-of-the-worlds-most-important-technology-companies-in-september-has-been-a-resounding-success"
  }
 }
