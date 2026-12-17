@@ -5997,5 +5997,12 @@
   "credit_name": "House Republican Cloakroom",
   "hero_from": "",
   "evidence_from": ""
+ },
+ "hitachi-construction-machinery-consolidates-deepx-autonomous-construction": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Hitachi Construction Machinery",
+  "hero_from": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/",
+  "evidence_from": ""
  }
 }
