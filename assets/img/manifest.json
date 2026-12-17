@@ -6004,5 +6004,12 @@
   "credit_name": "Hitachi Construction Machinery",
   "hero_from": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/",
   "evidence_from": "https://www.deepx.co.jp/info/news_20261217/"
+ },
+ "senate-thune-files-cloture-fisa-702-s1353-friday-ripening": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Senate Democratic Caucus",
+  "hero_from": "https://www.democrats.senate.gov/2026/12/17/schedule-for-thursday-december-17-2026",
+  "evidence_from": "https://wire.report/article/thune-files-cloture-on-protect-college-sports-act-starting-s-2026-12-17"
  }
 }
