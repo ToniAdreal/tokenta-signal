@@ -5936,10 +5936,10 @@
   "evidence_from": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
  },
  "house-democrats-ai-bill-of-rights-jeffries-frontier-review": {
-  "hero": false,
+  "hero": true,
   "evidence": true,
   "credit_name": "Congressman Hakeem Jeffries",
-  "hero_from": "",
+  "hero_from": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
   "evidence_from": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
  },
  "meta-muse-video-2-image-2-30-second-clips-api-rollout": {
@@ -5976,5 +5976,12 @@
   "credit_name": "Reuters",
   "hero_from": "https://cpanel.mwcradio.com/news/articles/2026/dec/17/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/1563191/?refer-section=technology",
   "evidence_from": ""
+ },
+ "former-researchers-sworn-statements-anthropic-openai-safety-four-state-suit": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "evidence_from": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
  }
 }
