@@ -6042,17 +6042,17 @@
  },
  "anthropic-claude-conjectures-100m-biology-grants-catalog": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Anthropic",
   "hero_from": "https://www.anthropic.com/conjectures",
-  "evidence_from": ""
+  "evidence_from": "https://www.anthropic.com/conjectures"
  },
  "cyera-1b-series-h-20b": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Cyera",
   "hero_from": "https://www.cyera.com/blog/building-agentic-enterprise-security-brain",
-  "evidence_from": ""
+  "evidence_from": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
  },
  "anthropic-economic-index-undercurrents": {
   "hero": true,
@@ -6067,5 +6067,19 @@
   "credit_name": "Mistral AI",
   "hero_from": "",
   "evidence_from": "https://mistral.ai/news/mistral-5/"
+ },
+ "indiaai-eka1-dhir": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "ANI Release Report",
+  "hero_from": "https://www.dailyprabhat.com/meity-unveils-indigenous-ai-models-eka-1-dhir-2b-and-5b-under-indiaai-mission/",
+  "evidence_from": "https://www.dailyprabhat.com/meity-unveils-indigenous-ai-models-eka-1-dhir-2b-and-5b-under-indiaai-mission/"
+ },
+ "horizon-robotics-journey-7p-l4-chip-bpu-riemann-2027": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Gasgoo",
+  "hero_from": "https://autonews.gasgoo.com/articles/news/horizon-robotics-releases-journey-7p-typical-model-performance-improved-5x-planned-for-market-launch-in-2027-2133875950487855104",
+  "evidence_from": ""
  }
 }
