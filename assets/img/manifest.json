@@ -6011,5 +6011,61 @@
   "credit_name": "Senate Democratic Caucus",
   "hero_from": "https://www.democrats.senate.gov/2026/12/17/schedule-for-thursday-december-17-2026",
   "evidence_from": "https://wire.report/article/thune-files-cloture-on-protect-college-sports-act-starting-s-2026-12-17"
+ },
+ "lutnick-denies-megaspeed-delay-senate-banking-nvidia-board-testimony": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Associated Press",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "character-ai-disney-20m-license-approved-smirks-pangs-platform-sale": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Bloomberg Law",
+  "hero_from": "https://news.bgov.com/bankruptcy-law/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
+  "evidence_from": "https://news.bgov.com/bankruptcy-law/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids"
+ },
+ "perplexity-hydra-1-flash-open-weights": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+  "evidence_from": "https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16"
+ },
+ "databricks-4b-236b-valuation": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Databricks",
+  "hero_from": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+  "evidence_from": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+ },
+ "anthropic-claude-conjectures-100m-biology-grants-catalog": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/conjectures",
+  "evidence_from": ""
+ },
+ "cyera-1b-series-h-20b": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Cyera",
+  "hero_from": "https://www.cyera.com/blog/building-agentic-enterprise-security-brain",
+  "evidence_from": ""
+ },
+ "anthropic-economic-index-undercurrents": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GrowthEngineer",
+  "hero_from": "https://growthengineer.ai/news/anthropic-says-output-per-hour-is-up-20-percent-in-ai-exposed-industries",
+  "evidence_from": "https://growthengineer.ai/news/anthropic-says-output-per-hour-is-up-20-percent-in-ai-exposed-industries"
+ },
+ "mistral-5-nano-flash-open-weights-nvidia-nemotron-coalition": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Mistral AI",
+  "hero_from": "",
+  "evidence_from": "https://mistral.ai/news/mistral-5/"
  }
 }
