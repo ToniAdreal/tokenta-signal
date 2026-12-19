@@ -6013,11 +6013,11 @@
   "evidence_from": "https://wire.report/article/thune-files-cloture-on-protect-college-sports-act-starting-s-2026-12-17"
  },
  "lutnick-denies-megaspeed-delay-senate-banking-nvidia-board-testimony": {
-  "hero": false,
-  "evidence": false,
+  "hero": true,
+  "evidence": true,
   "credit_name": "Associated Press",
-  "hero_from": "",
-  "evidence_from": ""
+  "hero_from": "https://www.acadiananewsfirst.com/2026/12/18/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-combative-senate-hearing/",
+  "evidence_from": "https://www.acadiananewsfirst.com/2026/12/18/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-combative-senate-hearing/"
  },
  "character-ai-disney-20m-license-approved-smirks-pangs-platform-sale": {
   "hero": true,
@@ -6077,9 +6077,51 @@
  },
  "horizon-robotics-journey-7p-l4-chip-bpu-riemann-2027": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Gasgoo",
   "hero_from": "https://autonews.gasgoo.com/articles/news/horizon-robotics-releases-journey-7p-typical-model-performance-improved-5x-planned-for-market-launch-in-2027-2133875950487855104",
+  "evidence_from": "https://autonews.gasgoo.com/articles/news/horizon-robotics-releases-journey-7p-typical-model-performance-improved-5x-planned-for-market-launch-in-2027-2133875950487855104"
+ },
+ "google-gemini-helium-ga-replaces-hydrogen-40pct-fewer-tokens": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google",
+  "hero_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "evidence_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ },
+ "openai-gpt-live-1-2-full-duplex-video-chatgpt-api": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
   "evidence_from": ""
+ },
+ "meta-muse-glimmer-1-5-30b-apache-local-agents": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/",
+  "evidence_from": "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/"
+ },
+ "openai-public-benefit-impact-report": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Advance Intelligence",
+  "hero_from": "https://www.advanceintelligence.ai/story/2026-12-17-09",
+  "evidence_from": "https://www.advanceintelligence.ai/story/2026-12-17-09"
+ },
+ "google-research-activation-fund": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google Blog",
+  "hero_from": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+  "evidence_from": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+ },
+ "meta-muse-realtime-voice-api": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "evidence_from": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
  }
 }
