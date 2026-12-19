@@ -6207,5 +6207,26 @@
   "credit_name": "Perplexity",
   "hero_from": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
   "evidence_from": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+ },
+ "meta-muse-interests-connector-ads-march-31-2027": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Engadget",
+  "hero_from": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+  "evidence_from": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+ },
+ "openai-intelligent-ui-engineering-disclosure-december-18": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Sulat",
+  "hero_from": "https://news.sulat.com/2026/12/19/intelligent-ui/",
+  "evidence_from": ""
+ },
+ "nvidia-noca-five-controls-computer-use-agents-december-18": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NVIDIA",
+  "hero_from": "https://github.com/NVIDIA/NOCA",
+  "evidence_from": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
  }
 }
