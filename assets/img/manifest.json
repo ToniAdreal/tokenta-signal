@@ -6091,10 +6091,10 @@
  },
  "openai-gpt-live-1-2-full-duplex-video-chatgpt-api": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-  "evidence_from": ""
+  "evidence_from": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
  },
  "meta-muse-glimmer-1-5-30b-apache-local-agents": {
   "hero": true,
@@ -6123,5 +6123,26 @@
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
   "evidence_from": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+ },
+ "anthropic-next-opus-blocks-pretraining-research-training-changes": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "evidence_from": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+ },
+ "openai-etched-kimi-k3-kernel-97pct-roofline-28-hours": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "",
+  "evidence_from": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours"
+ },
+ "nvidia-supersonic-single-rgb-policy-unitree-g1-open-source": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NVIDIA GEAR",
+  "hero_from": "https://nvlabs.github.io/SuperSONIC",
+  "evidence_from": "https://nvlabs.github.io/SuperSONIC"
  }
 }
