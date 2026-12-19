@@ -6144,5 +6144,68 @@
   "credit_name": "NVIDIA GEAR",
   "hero_from": "https://nvlabs.github.io/SuperSONIC",
   "evidence_from": "https://nvlabs.github.io/SuperSONIC"
+ },
+ "openai-codex-oversight-study-researchers-51pct-important-decisions": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/openai-codex-oversight-researchers-51-percent-dec18/",
+  "evidence_from": "https://aifrontierpost.com/articles/openai-codex-oversight-researchers-51-percent-dec18/"
+ },
+ "anthropic-flashprove-update-30x-provable-inference-architecture-hiding": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "",
+  "evidence_from": "https://www.anthropic.com/research/progress-on-flashprove"
+ },
+ "openai-skydive-windows-expansion-holiday-trial-january-2": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DotsBot",
+  "hero_from": "https://dotsbot.co/news/openai-chatgpt-skydive-windows-holiday-access",
+  "evidence_from": "https://aipolix.com/en-us/news/openai-chatgpt-skydive-windows-expansion"
+ },
+ "micron-hbm-2027-sold-out": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Motley Fool",
+  "hero_from": "https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/",
+  "evidence_from": "https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/"
+ },
+ "sharon-ai-gpu-debt-1267": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "ftc-doj-reverse-acquihire-hsr": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/ftc-doj-reverse-acquihires-hsr-antitrust-filing-dec17/",
+  "evidence_from": "https://aifrontierpost.com/articles/ftc-doj-reverse-acquihires-hsr-antitrust-filing-dec17/"
+ },
+ "gemini-flash-intro-price-expiry": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "LLM Data Hub",
+  "hero_from": "https://llm.okamomedia.tokyo/en/december-2026-pricing/",
+  "evidence_from": "https://ai.google.dev/gemini-api/docs/pricing"
+ },
+ "snap-specs-first-reviews": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Verge",
+  "hero_from": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+  "evidence_from": "https://newsroom.snap.com/specs-start-shipping-today"
+ },
+ "perplexity-for-engineering-model-switch": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Perplexity",
+  "hero_from": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+  "evidence_from": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
  }
 }
