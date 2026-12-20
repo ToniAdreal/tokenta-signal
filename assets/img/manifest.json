@@ -6312,5 +6312,26 @@
   "credit_name": "Pandaily",
   "hero_from": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
   "evidence_from": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack"
+ },
+ "senate-passes-fisa-702-73-25-s1353-trump-june-17-2027": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "US Senate",
+  "hero_from": "",
+  "evidence_from": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm"
+ },
+ "openai-birch-swinnerton-dyer-rank-proof-claim-lean-sutherland-checks": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Papex",
+  "hero_from": "https://papex.org/blog/birch-swinnerton-dyer-conjecture-openai-proof-claim",
+  "evidence_from": "https://github.com/openai/math/blob/main/history.md"
+ },
+ "deepseek-3fs-vnext-open-source-100-pib-kvcache-erasure-coding": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DeepSeek",
+  "hero_from": "https://github.com/deepseek-ai/3FS/tree/vnext",
+  "evidence_from": "https://github.com/deepseek-ai/3FS/tree/vnext"
  }
 }

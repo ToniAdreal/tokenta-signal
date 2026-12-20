@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek Open-Sources 3FS vnext: a 100-PiB SSD KV Cache Serving 6.3 TiB/s of Reads — Tokenta Signal</title><meta name="description" content="DeepSeek has published the vnext branch of 3FS, its Fire-Flyer distributed file system, under the MIT licence with a 15-page system paper, adding erasure coding and a dedicated KVCache client that talks to storage directly through a chunk API. The company&#x27;s production disclosures are the story: training and inference clusters serving more than 100 trillion tokens a day over roughly one exbibyte of stored data, and a dedicated 300-node 3FS instance holding about 100 pebibytes of SSD-backed KV cache at 6.3 TiB/s average aggregate reads, 14.7 ms median read latency, and cache hit rates of about 95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro. All figures are DeepSeek&#x27;s internal production measurements, with no independent reproduction.">
+<meta property="og:site_name" content="Tokenta Signal"><meta property="og:description" content="DeepSeek has published the vnext branch of 3FS, its Fire-Flyer distributed file system, under the MIT licence with a 15-page system paper, adding erasure coding and a dedicated KVCache client that talks to storage directly through a chunk API. The company&#x27;s production disclosures are the story: training and inference clusters serving more than 100 trillion tokens a day over roughly one exbibyte of stored data, and a dedicated 300-node 3FS instance holding about 100 pebibytes of SSD-backed KV cache at 6.3 TiB/s average aggregate reads, 14.7 ms median read latency, and cache hit rates of about 95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro. All figures are DeepSeek&#x27;s internal production measurements, with no independent reproduction.">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#0A0A0A;--panel2:#111;--line:#232323;--line2:#383838;--txt:#F4F4F4;--mut:#9A9A9A;--mut2:#6E6E6E;--acc:#C9D0D9;--acc2:#E8ECF1;--grn:#C9D0D9;--red:#8A8F98}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"IBM Plex Serif",Georgia,serif}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+header.top{border-bottom:2px solid var(--acc);position:sticky;top:0;background:rgba(0,0,0,.96);z-index:50}
+.topbar{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.logo-img{height:30px;width:auto;display:block}
+nav.main{display:flex;gap:22px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em}
+nav.main a{color:var(--mut)} nav.main a:hover{color:var(--txt)}
+.term-btn{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--acc);color:var(--acc);padding:7px 14px;white-space:nowrap}
+.term-btn:hover{background:var(--acc);color:#000}
+.ticker{border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;color:var(--mut);white-space:nowrap;overflow:hidden;padding:7px 0;background:#050505}
+.ticker .t-in{display:flex;align-items:center}
+.ticker .t-group>span{margin-right:30px}.ticker .live{color:var(--acc);font-weight:700}
+.ticker .clock{color:var(--txt);font-weight:700;flex:none;background:#050505;position:relative;z-index:2;padding-right:16px;margin-right:16px;border-right:1px solid var(--line)}
+.t-scroll{overflow:hidden;flex:1;min-width:0}
+.t-track{display:inline-flex;will-change:transform;animation:tscroll 48s linear infinite}
+.ticker:hover .t-track{animation-play-state:paused}
+.t-group{display:inline-flex}
+@keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.t-track{animation:none}}
+@keyframes tspagein{from{opacity:0}to{opacity:1}}
+body{animation:tspagein .45s ease-out}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line2);padding-bottom:12px}
+.sec-title{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sec-title i{color:var(--acc);font-style:normal;margin-right:10px}
+.lead-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:36px}
+.lead-card .kick{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.12em}
+.lead-card h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:38px;line-height:1.25;font-weight:600;margin:12px 0}
+.lead-card p{color:var(--mut);font-size:16px}
+.lead-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);margin-bottom:18px;background:var(--panel)}
+.figcap{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);margin-top:6px;letter-spacing:.03em}
+.figcap a{color:var(--mut);text-decoration:underline}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);letter-spacing:.05em;margin-top:16px}
+.meta b{color:var(--acc);font-weight:700}
+.wire-list{border-top:1px solid var(--line)}
+.wire-row{display:grid;grid-template-columns:224px 1fr;gap:22px;padding:20px 6px;border-bottom:1px solid var(--line);align-items:start}
+.wire-row:hover{background:#0B0B0B}
+.wire-row .thumb{width:224px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block;background:var(--panel)}
+.wire-row .thumb-ph{display:flex;align-items:center;justify-content:center;background:#0B0B0C}
+.wire-row .thumb-ph i{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--mut2);text-align:center;padding:0 10px}
+.wr-main{display:block;min-width:0}
+.wr-meta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.wire-row .t{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut)}
+.wire-row .c{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--acc)}
+.wire-row .h{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:21px;font-weight:600;line-height:1.35}
+.wire-row .s{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2)}
+.wire-row .d{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.55;margin-top:8px}
+.wire-list.compact .wire-row{grid-template-columns:118px 1fr;gap:14px;padding:14px 2px}
+.wire-list.compact .thumb{width:118px}
+.wire-list.compact .h{font-size:16px}
+.wire-list.compact .d{display:none}
+.wire-list.compact .s{display:none}
+.rail-title{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:6px}
+.cov-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12px}
+.cov-table td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+.cov-table td:last-child{text-align:right;color:var(--txt);font-weight:700}
+.desks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.desk-card{background:var(--panel);padding:24px;display:block}
+.desk-card:hover{background:var(--panel2)}
+.desk-card .idx{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px;font-weight:700}
+.desk-card h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:20px;font-weight:600;margin:8px 0}
+.desk-card p{color:var(--mut);font-size:13px;min-height:58px}
+.desk-card .go{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;color:var(--acc)}
+.desk-card .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut2)}
+.brief{border:1px solid var(--line);background:var(--panel);padding:30px;border-top:3px solid var(--acc)}
+.brief h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;font-weight:600}
+.brief ol{list-style:none;margin-top:16px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brief li:last-child{border-bottom:none}
+.brief li b{font-family:"IBM Plex Mono",monospace;color:var(--acc);margin-right:12px;font-size:12px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why .cell{border-top:2px solid var(--acc);padding-top:14px}
+.why h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600;margin:8px 0}
+.why p{color:var(--mut);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.how .step{background:var(--panel);padding:24px}
+.how .step b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:12px}
+.how h4{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;font-weight:600;margin:8px 0}
+.how p{color:var(--mut);font-size:13px}
+.sponsor{border:1px dashed var(--acc);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:#0B0B0C}
+.sponsor .t{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;font-weight:600}
+.sponsor p{color:var(--mut);font-size:13px}
+.btn{display:inline-block;padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--txt)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#000}
+.btn.primary:hover{background:var(--acc2);color:#000}
+.btn.ghost{color:var(--txt);background:transparent}
+footer{padding:56px 0 40px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h5{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--acc);margin-bottom:14px}
+footer li{list-style:none;margin:7px 0;color:var(--mut);font-size:13px}
+.f-slogan{color:var(--mut);font-size:13px;margin-top:12px;max-width:360px}
+.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+article.read{max-width:780px;margin:0 auto;padding:52px 24px}
+article.read h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:40px;line-height:1.28;font-weight:600;margin:14px 0}
+article.read .deck{font-size:18px;color:var(--mut)}
+article.read h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:25px;font-weight:600;margin:40px 0 12px}
+article.read h2 .en{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--acc);display:block;letter-spacing:.12em;margin-bottom:5px}
+article.read p{margin:11px 0;color:#E8E8E8}
+.hero-fig{margin:26px 0 6px}
+.hero-fig img{width:100%;display:block;border:1px solid var(--line)}
+.ev-fig{margin:16px 0}
+.ev-fig img{width:100%;display:block;border:1px solid var(--line2)}
+.ev-fig:hover img{border-color:var(--acc)}
+.takeaways{border:1px solid var(--line);border-left:3px solid var(--acc);background:var(--panel);padding:22px 24px;margin:30px 0}
+.takeaways li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.takeaways li:last-child{border-bottom:none}
+.takeaways b{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:11px;margin-right:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.metric{background:var(--panel);padding:16px}
+.metric .num{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700;color:var(--txt)}
+.metric .lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.metric .desc{font-size:12px;color:var(--mut);margin-top:5px}
+.refs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refs a{color:var(--acc);word-break:break-all}
+.boundary{border-left:3px solid var(--acc);padding:4px 0 4px 16px;color:var(--mut);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line2);padding:3px 9px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--mut);margin-right:8px}
+.searchbox{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--txt);padding:15px 17px;font-size:16px;font-family:"IBM Plex Mono",monospace}
+.status-ver{color:var(--grn);font-weight:700}
+@media(max-width:900px){.lead-grid{grid-template-columns:1fr}.desks{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr 1fr}.wire-row{grid-template-columns:132px 1fr;gap:14px;padding:16px 2px}.wire-row .thumb{width:132px}.wire-row .h{font-size:17px}.wire-row .d{font-size:13px}.wire-list.compact .wire-row{grid-template-columns:132px 1fr}nav.main{display:none}section{padding:40px 0}.metrics{grid-template-columns:1fr}article.read h1{font-size:30px}.lead-card h2{font-size:28px}}
+</style></head><body><header class="top"><div class="wrap topbar">
+<a href="../../"><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"></a>
+<nav class="main"><a href="../../latest/">LATEST</a><a href="../../desks/world/">WORLD</a><a href="../../desks/markets/">MARKETS</a><a href="../../desks/ai/">AI</a><a href="../../desks/robotics/">ROBOTICS</a><a href="../../desks/web3/">WEB3</a><a href="../../briefings/">BRIEFINGS</a><a href="../../search/">SEARCH</a></nav>
+<a id="auth-btn" class="term-btn" style="cursor:pointer">SIGN IN</a>
+<a class="term-btn" href="../../terminal/">TERMINAL &gt;</a>
+</div></header><div class="ticker"><div class="wrap t-in"><span class="clock">2026.12.20 12:17 UTC</span><div class="t-scroll"><div class="t-track"><div class="t-group"><span><span class="live">●</span> ISSUE 794 · AI INFRASTRUCTURE × OPEN SOURCE · DeepSeek</span><span><span class="live">●</span> ISSUE 793 · AI MATHEMATICS × FORMAL VERIFICATION · OpenAI</span><span><span class="live">●</span> ISSUE 792 · SURVEILLANCE LAW × US CONGRESS · US Senate</span><span><span class="live">●</span> ISSUE 791 · HUMANOID ROBOTS × EMBODIED AI · X-Humanoid</span><span><span class="live">●</span> ISSUE 790 · CHIP EXPORT CONTROLS × US CONGRESS · US House of Representatives</span><span><span class="live">●</span> ISSUE 789 · AI GOVERNANCE × GLOBAL SOUTH · Gov.cn / Xinhua</span></div><div class="t-group"><span><span class="live">●</span> ISSUE 794 · AI INFRASTRUCTURE × OPEN SOURCE · DeepSeek</span><span><span class="live">●</span> ISSUE 793 · AI MATHEMATICS × FORMAL VERIFICATION · OpenAI</span><span><span class="live">●</span> ISSUE 792 · SURVEILLANCE LAW × US CONGRESS · US Senate</span><span><span class="live">●</span> ISSUE 791 · HUMANOID ROBOTS × EMBODIED AI · X-Humanoid</span><span><span class="live">●</span> ISSUE 790 · CHIP EXPORT CONTROLS × US CONGRESS · US House of Representatives</span><span><span class="live">●</span> ISSUE 789 · AI GOVERNANCE × GLOBAL SOUTH · Gov.cn / Xinhua</span></div></div></div></div></div><article class="read">
+<span class="eyebrow">AI FRONTIER · SIGNAL REPORT</span>
+<h1>DeepSeek Open-Sources 3FS vnext: a 100-PiB SSD KV Cache Serving 6.3 TiB/s of Reads</h1>
+<p class="deck">DeepSeek has published the vnext branch of 3FS, its Fire-Flyer distributed file system, under the MIT licence with a 15-page system paper, adding erasure coding and a dedicated KVCache client that talks to storage directly through a chunk API. The company&#x27;s production disclosures are the story: training and inference clusters serving more than 100 trillion tokens a day over roughly one exbibyte of stored data, and a dedicated 300-node 3FS instance holding about 100 pebibytes of SSD-backed KV cache at 6.3 TiB/s average aggregate reads, 14.7 ms median read latency, and cache hit rates of about 95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro. All figures are DeepSeek&#x27;s internal production measurements, with no independent reproduction.</p>
+<div class="meta">ISSUE 794 · 2026 · SOURCE / <b>DeepSeek</b> · STATUS / <span class="status-ver">VERIFIED</span> · TOKENTA SIGNAL RESEARCH</div>
+<div style="margin-top:12px"><span class="tag">AI INFRASTRUCTURE × OPEN SOURCE</span><span class="tag">REPORTED + ANALYSIS</span></div>
+<figure class="hero-fig"><img src="../../assets/img/deepseek-3fs-vnext-open-source-100-pib-kvcache-erasure-coding/hero.jpg" alt=""><figcaption class="figcap">IMAGE: DeepSeek — <a href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener">FROM THE ORIGINAL REPORT ↗</a></figcaption></figure>
+
+<div class="takeaways"><span class="eyebrow">KEY TAKEAWAYS</span><ul style="margin-top:8px"><li><b>01</b>DEC 19, 2026 — DeepSeek publishes the 3FS vnext branch under MIT with a 15-page system paper, per GitHub and Pandaily.</li><li><b>02</b>VNEXT ADDITIONS — Erasure coding (10+2 in production, above 95% disk utilisation) and a chunk-API KVCache client replacing file-based cache storage.</li><li><b>03</b>PRODUCTION DISCLOSURE — 300-node KVCache instance: about 100 PiB on SSDs, 6.3 TiB/s average reads, 14.7 ms median latency, 95.0%/97.6% hit rates.</li></ul></div>
+<h2><span class="en">WHAT HAPPENED</span>What Happened</h2><p>Reported: the vnext branch of deepseek-ai/3FS on GitHub states that, compared with main, it adds erasure coding support and a dedicated KVCache client; whereas KV cache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. Production cache chunks use a 10+2 erasure coding scheme, ten data fragments plus two parity, keeping disk utilisation above 95% while tolerating fragment loss, per the system paper as reported. The release is MIT-licensed code with documentation for the KVCache client SDK, chunk engine and deployment, plus a compatibility warning: binaries built with different std::shuffle implementations may be incompatible, and existing clusters must match the HF3FS_SHUFFLE_METHOD used at deployment.</p><p>Reported: DeepSeek&#x27;s repository documentation states that in its production LLM serving deployment, a dedicated 300-node 3FS instance stores about 100 PiB of KVCache. Over one day it sustains an average aggregate read bandwidth of 6.3 TiB/s, peaking at 10.8 TiB/s, and average write bandwidth of 530 GiB/s, peaking at 858 GiB/s, with 14.7 ms median read latency per request. The large dedicated capacity maintains hit rates averaging about 95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro, with cache lifetimes of at least 2.7 days for API traffic and 7.7 days for chatbot sessions across a full week. The paper puts total service at more than 100 trillion tokens a day across training and inference, with roughly one exbibyte stored across several 3FS deployments, and notes more than 10% of sampled long-context and agentic conversations run past 150,000 tokens.</p><p>Reported: the paper&#x27;s economic argument, as reported, is that under pricing where cached input costs a small fraction of fresh computation, lifting the hit rate from 95% to 99% removes most remaining recomputation and cuts user input costs by roughly 57%. The system assumes modern SSDs, RDMA networking (InfiniBand or RoCE), FoundationDB-backed metadata and strong consistency via chain replication with apportioned queries. Building from source is itself a serious undertaking: the repository budgets roughly 32 GiB of RAM and 60 GiB of free disk for a full build with tests. No independent team has yet published deployment numbers of its own.</p>
+<h2><span class="en">WHY IT MATTERS</span>Storage engineering is becoming pricing policy</h2><p>Analysis: frontier labs describe models in detail and infrastructure in adjectives; DeepSeek has published code and measurements together, and the measurements identify where inference economics now live. At 150,000-token working sets, a prompt is a codebase or document set an agent revisits repeatedly, and every cache miss repays the full recomputation. A 100-PiB SSD cache with multi-day lifetimes converts that recomputation into a storage read at 14.7 ms median latency. The 57% input-cost figure is DeepSeek&#x27;s arithmetic on its own prices and traffic, but the direction is structural: as long-context and agentic workloads grow, the hit rate is the margin, and the hit rate is a storage system.</p><p>Analysis: the two vnext additions are aimed at exactly that margin. Erasure coding at 10+2 holds cache capacity at above 95% disk utilisation without paying triple replication, and the chunk-API KVCache client removes the file abstraction from a workload that was never a file workload. Publishing both under MIT, with production bandwidth and hit-rate figures specific enough to argue with, sets a disclosure benchmark rivals have not matched: cached-token pricing has been a number on a rate card, and DeepSeek has shown the warehouse behind it.</p><h2><span class="en">WHAT THE RELEASE DOES NOT ESTABLISH</span>Vendor measurements on vendor hardware, not a benchmark</h2><p>Reported: every throughput, latency, hit-rate and cost figure in the release comes from DeepSeek&#x27;s internal production clusters; no third-party audit or independent reproduction accompanies them. The KVCache figures describe one dedicated 300-node instance on DeepSeek&#x27;s hardware and traffic mix, and the 57% cost claim depends on DeepSeek&#x27;s cached-token pricing. The system is a reference architecture for a specific environment, RDMA networking, FoundationDB metadata, chain replication and modern SSDs, with an explicit shuffle-method compatibility constraint for existing clusters. The release is a branch, vnext, not yet the main line.</p><p>Analysis: three checkpoints decide what vnext becomes. Independent deployments publishing their own numbers would convert DeepSeek&#x27;s claims into established fact. A merge of vnext into 3FS&#x27;s main line, and visible outside contribution, would show whether this is a community system or a code drop. And whether other model providers begin disclosing cache capacity and hit rates at all would test the disclosure-benchmark reading. Until the first of those lands, the correct weight for 6.3 TiB/s and 97.6% is reported production data from the operator, specific and falsifiable, but unreplicated.</p>
+<h2><span class="en">SIGNAL JUDGMENT — ANALYSIS</span>DeepSeek publishes the warehouse behind cached-token pricing</h2><p>December 19 gave the inference stack a rare artifact: production storage code under MIT, a system paper, and numbers, 100 trillion tokens a day, roughly an exbibyte stored, a 300-node cache holding 100 PiB at 6.3 TiB/s of reads and 95%-plus hit rates, that competitors can now test rather than admire. The figures are DeepSeek&#x27;s own and the system demands serious hardware, so the release is a reference architecture, not a drop-in product. Its lasting effect may be simpler: after this, a cached-token price without a disclosed cache behind it reads as an unfinished answer.</p>
+<h2><span class="en">WHAT REMAINS UNCERTAIN</span>What Remains Uncertain</h2><div class="boundary">This entry is based on DeepSeek&#x27;s 3FS vnext repository documentation and AI Frontier Post&#x27;s December 20, 2026 report, both opened in full, with TPS Report&#x27;s December 19 report as a second check. Reported: all throughput, latency, hit-rate, scale and cost figures are DeepSeek&#x27;s internal production measurements as published in its repository and paper; none has been independently reproduced, and the 57% input-cost figure is DeepSeek&#x27;s calculation on its own pricing and traffic. Analysis: judgments about inference economics and disclosure norms are inference from the published architecture and figures. This does not constitute investment advice.</div>
+<h2><span class="en">EVIDENCE</span>Evidence</h2><a class="ev-fig" href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener" style="display:block"><img src="../../assets/img/deepseek-3fs-vnext-open-source-100-pib-kvcache-erasure-coding/evidence.jpg" alt="Screenshot of the primary source page" loading="lazy"></a><div class="figcap">SCREENSHOT: SOURCE PAGE — github.com · CLICK TO OPEN THE ORIGINAL ↗</div><p>DeepSeek&#x27;s 3FS vnext branch documentation states that a dedicated 300-node 3FS instance stores about 100 PiB of KVCache, sustaining 6.3 TiB/s average aggregate reads at 14.7 ms median latency, with hit rates of about 95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro.</p><p class="meta">ORIGINAL: <a style="color:var(--acc)" href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener">deepseek-ai/3FS, vnext branch ↗</a><br> · DeepSeek</p>
+<h2><span class="en">PRIMARY SOURCES</span>Primary Sources</h2><ul class="refs"><li>DeepSeek: 3FS vnext branch and documentation, GitHub, December 19, 2026<br><a href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener">https://github.com/deepseek-ai/3FS/tree/vnext</a></li><li>AI Frontier Post: DeepSeek opens the storage behind 100 trillion tokens a day: 3FS vnext and a 100-petabyte KV cache, December 20, 2026<br><a href="https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/" target="_blank" rel="noopener">https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/</a></li><li>TPS Report: DeepSeek 3FS vnext: open-source storage, 6.3 TiB/s KVCache, December 19, 2026<br><a href="https://tpsreport.news/news/deepseek-3fs-vnext-open-source-kvcache-erasure-coding" target="_blank" rel="noopener">https://tpsreport.news/news/deepseek-3fs-vnext-open-source-kvcache-erasure-coding</a></li></ul>
+<h2><span class="en">RELATED</span>Related Intelligence</h2><ul><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../openai-birch-swinnerton-dyer-rank-proof-claim-lean-sutherland-checks/">OpenAI Claims a Proof of the Birch and Swinnerton-Dyer Rank Conjecture; MIT&#x27;s Sutherland Reports All 40 Lean Checks Pass</a> <span class="meta">ISSUE 793</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../senate-passes-fisa-702-73-25-s1353-trump-june-17-2027/">Senate Passes FISA Section 702 Renewal 73-25, Sending S. 1353 to Trump Through June 17, 2027</a> <span class="meta">ISSUE 792</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../house-lists-five-chip-export-bills-week-december-21-after-ndaa-fails/">House Lists Five Chip and AI Export Bills for Week of December 21 After Defense Bill Fails 205-216</a> <span class="meta">ISSUE 790</span></li><li style="list-style:none;padding:9px 0;border-bottom:1px solid var(--line)"><a href="../waico-shanghai-council-rules-secretary-general-sovereign-models-december-19/">WAICO Starts Work in Shanghai: Council Adopts Rules, Names First Secretary-General, Offers Sovereign-Model Help</a> <span class="meta">ISSUE 789</span></li></ul>
+<p class="meta" style="margin-top:30px">CORRECTIONS: if a fact on this page is wrong, we keep a correction record on the page. Contact team@tokenta.space</p>
+</article><footer><div class="wrap"><div class="f-grid">
+<div><img class="logo-img" src="../../assets/logo.png" alt="Tokenta Signal"><p class="f-slogan">Extracting signals from the noise. Intelligence is not prediction — it is a clear record of what has actually happened, and where it came from.</p></div>
+<div><h5>NAVIGATION</h5><ul><li><a href="../../">Home</a></li><li><a href="../../latest/">Latest Wire</a></li><li><a href="../../briefings/">Briefings</a></li><li><a href="../../terminal/">Signal Terminal</a></li><li><a href="../../methodology/">Methodology</a></li></ul></div>
+<div><h5>STANDARDS</h5><ul><li><a href="../../methodology/">Source Standards</a></li><li><a href="../../methodology/">Verification</a></li><li><a href="../../methodology/">Corrections Policy</a></li><li><a href="../../advertise/">Sponsorship</a></li></ul></div>
+<div><h5>CONTACT</h5><ul><li>team@tokenta.space</li><li>Tips: team@tokenta.space</li></ul></div>
+</div><div class="legal"><span>© 2026 Tokenta Signal. All rights reserved.</span><span>SIGNAL IS A STARTING POINT, NOT A CONCLUSION.</span></div></div></footer><script src="../../assets/auth.js?v=20261129-1" defer></script></body></html>
