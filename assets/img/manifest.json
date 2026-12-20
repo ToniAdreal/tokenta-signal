@@ -6237,11 +6237,11 @@
   "evidence_from": ""
  },
  "huawei-ascend-2027-hbm": {
-  "hero": false,
-  "evidence": false,
+  "hero": true,
+  "evidence": true,
   "credit_name": "Reuters",
-  "hero_from": "",
-  "evidence_from": ""
+  "hero_from": "https://northlandnewsradio.com/2026/12/17/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/",
+  "evidence_from": "https://northlandnewsradio.com/2026/12/17/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/"
  },
  "atlas-hyundai-factory-week": {
   "hero": true,
@@ -6252,10 +6252,10 @@
  },
  "ramp-78b-valuation-ladder": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "TechCrunch",
   "hero_from": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-  "evidence_from": ""
+  "evidence_from": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/"
  },
  "intellect-4-mit-open-weights": {
   "hero": true,
@@ -6284,5 +6284,33 @@
   "credit_name": "Anthropic Claude Changelog",
   "hero_from": "https://claude.com/changelog/auto-mode-changes-february-16",
   "evidence_from": "https://claude.com/changelog/auto-mode-changes-february-16"
+ },
+ "elad-gil-ai-10x-2027": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Elad Blog",
+  "hero_from": "https://blog.eladgil.com/p/ai-10x-in-2027",
+  "evidence_from": "https://zharf.ai/en/blog/ai-10x-acceleration-2027-fact-check"
+ },
+ "waico-shanghai-council-rules-secretary-general-sovereign-models-december-19": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "",
+  "evidence_from": "https://aifrontierpost.com/articles/waico-shanghai-first-council-chen-jie-sovereign-models-dec19/"
+ },
+ "house-lists-five-chip-export-bills-week-december-21-after-ndaa-fails": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Data Phoenix",
+  "hero_from": "https://dataphoenix.info/news/house-standalone-ai-chip-export-bills-after-ndaa-vote",
+  "evidence_from": "https://docs.house.gov/floor/Default.aspx?date=2026-12-21"
+ },
+ "x-humanoid-tianyi-3-wheeled-humanoid-symbiosis-plan-3-billion-yuan-december-19": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pandaily",
+  "hero_from": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+  "evidence_from": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack"
  }
 }
