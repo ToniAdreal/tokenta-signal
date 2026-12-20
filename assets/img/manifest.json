@@ -6217,10 +6217,10 @@
  },
  "openai-intelligent-ui-engineering-disclosure-december-18": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Sulat",
   "hero_from": "https://news.sulat.com/2026/12/19/intelligent-ui/",
-  "evidence_from": ""
+  "evidence_from": "https://news.sulat.com/2026/12/19/intelligent-ui/"
  },
  "nvidia-noca-five-controls-computer-use-agents-december-18": {
   "hero": true,
@@ -6228,5 +6228,61 @@
   "credit_name": "NVIDIA",
   "hero_from": "https://github.com/NVIDIA/NOCA",
   "evidence_from": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
+ },
+ "nvidia-neocloud-compliance-split": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "CNBC",
+  "hero_from": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+  "evidence_from": ""
+ },
+ "huawei-ascend-2027-hbm": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "atlas-hyundai-factory-week": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Boston Dynamics",
+  "hero_from": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+  "evidence_from": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/"
+ },
+ "ramp-78b-valuation-ladder": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
+  "evidence_from": ""
+ },
+ "intellect-4-mit-open-weights": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+  "evidence_from": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+ },
+ "microsoft-foundry-meta-muse-wonder-spark-ember-preview": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Microsoft Foundry",
+  "hero_from": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214",
+  "evidence_from": "https://growthengineer.ai/news/microsoft-foundry-adds-metas-muse-wonder-spark-and-ember-models-in-preview"
+ },
+ "neel-nanda-resigns-deepmind-joins-metr-ai-chernobyl": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Sulat",
+  "hero_from": "https://news.sulat.com/2026/12/19/neel-nanda-resignation/",
+  "evidence_from": "https://news.sulat.com/2026/12/19/neel-nanda-resignation/"
+ },
+ "anthropic-claude-code-auto-mode-server-checks-february-16-2027": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic Claude Changelog",
+  "hero_from": "https://claude.com/changelog/auto-mode-changes-february-16",
+  "evidence_from": "https://claude.com/changelog/auto-mode-changes-february-16"
  }
 }
