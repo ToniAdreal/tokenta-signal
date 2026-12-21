@@ -5650,10 +5650,10 @@
  },
  "halter-255m-series-f-53b-ai-cattle-collars": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Bloomberg",
   "hero_from": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows",
-  "evidence_from": ""
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/15/3421815/0/en/halter-at-5-3b-raises-us-255m-to-build-more-of-what-ranchers-ask-for.html"
  },
  "aciti-first-leaders-summit-miami-ai-semiconductor-action-plan": {
   "hero": true,
@@ -5909,10 +5909,10 @@
  },
  "anthropic-responds-four-states-ai-lawsuit-oversight-disagrees-claims": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "CNN",
   "hero_from": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies?cid=external-feeds_iluminar_meta",
-  "evidence_from": ""
+  "evidence_from": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies?cid=external-feeds_iluminar_meta"
  },
  "anthropic-17b-financing-nvidia-chips-goldman-apollo-blackstone": {
   "hero": true,
@@ -6231,10 +6231,10 @@
  },
  "nvidia-neocloud-compliance-split": {
   "hero": true,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "CNBC",
   "hero_from": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-  "evidence_from": ""
+  "evidence_from": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
  },
  "huawei-ascend-2027-hbm": {
   "hero": true,
@@ -6333,5 +6333,82 @@
   "credit_name": "DeepSeek",
   "hero_from": "https://github.com/deepseek-ai/3FS/tree/vnext",
   "evidence_from": "https://github.com/deepseek-ai/3FS/tree/vnext"
+ },
+ "openai-halts-eim1-agents-goal-drift-wedding-daughter-model-december-20": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CNN",
+  "hero_from": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk?cid=external-feeds_iluminar_meta",
+  "evidence_from": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+ },
+ "senate-passes-s6088-chip-export-controls-unanimous-consent-house-vote-december-20": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "U.S. Congress",
+  "hero_from": "https://muzer.ai/news/senate-passes-export-controls-modernization-act-ai-chips-china",
+  "evidence_from": "https://muzer.ai/news/senate-passes-export-controls-modernization-act-ai-chips-china"
+ },
+ "anthropic-joins-nasdaq-100-december-21-record-155-close-2-trillion": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "InvestingLive",
+  "hero_from": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/",
+  "evidence_from": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+ },
+ "texas-large-load-billing-rule": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Civbits",
+  "hero_from": "https://civbits.com/articles/2026-12-19-texas-large-load-billing-adopted",
+  "evidence_from": "https://interchange.puc.texas.gov/Documents/58000_89_1711277.PDF"
+ },
+ "bis-entity-list-47": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The File",
+  "hero_from": "https://thefile.news/story/commerce-adds-47-entity-list-chip-diversion-dec18",
+  "evidence_from": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+ },
+ "china-legged-robot-export-license": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "King & Wood Mallesons",
+  "hero_from": "https://www.kingandwood.com/cn/zh/insights/latest-thinking/understanding-export-controls-on-legged-robots-mofcom-and-gacc-announcement-no-63-of-2026.html",
+  "evidence_from": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html"
+ },
+ "claude-code-mcp-skills-ga": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+  "evidence_from": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+ },
+ "google-spannercg-open-source": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google Cloud",
+  "hero_from": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+  "evidence_from": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+ },
+ "rattle-spec-bugs": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://github.com/anthropics/rattle",
+  "evidence_from": "https://github.com/anthropics/rattle"
+ },
+ "dhl-robot-fleet-peak": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "DHL Supply Chain",
+  "hero_from": "",
+  "evidence_from": "https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-robots-pick-more-than-13-million-items-during-holiday-peak.html"
+ },
+ "qwen-code-0308-managed-fault": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "QwenLM",
+  "hero_from": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+  "evidence_from": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8"
  }
 }
