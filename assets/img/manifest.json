@@ -6410,5 +6410,26 @@
   "credit_name": "QwenLM",
   "hero_from": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
   "evidence_from": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8"
+ },
+ "nvidia-nemotron-cascade-3-open-30b-3b-active-agentic-coding-december-18": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NVIDIA",
+  "hero_from": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "evidence_from": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+ },
+ "japan-noetra-110b-226b-sovereign-physical-ai-models-december-18": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom (Nikkei Asia reporting)",
+  "hero_from": "https://dealroom.co/news/183590-japan-s-noetra-ships-two-physical-ai-models-three-months-early/",
+  "evidence_from": "https://www.noetra.co.jp/news/press/20261218_01/"
+ },
+ "house-lists-s6088-suspension-vote-4pm-et-december-21": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "U.S. House of Representatives",
+  "hero_from": "",
+  "evidence_from": "https://docs.house.gov/floor/"
  }
 }
