@@ -6543,5 +6543,26 @@
   "credit_name": "The Hindu BusinessLine",
   "hero_from": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece",
   "evidence_from": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece"
+ },
+ "ec-sole-review-nvidia-hugging-face-1293bn-december-21": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NMR Legal",
+  "hero_from": "https://nmr.legal/en/news/2026-12-22-eu-commission-nvidia-hugging-face-merger-review",
+  "evidence_from": "https://chipdispatch.com/articles/eu-commission-takes-sole-review-of-nvidia-s-12-93-billion-hugging-face-deal"
+ },
+ "openai-safety-case-mandatory-every-research-job-41-pauses-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "IT Daily",
+  "hero_from": "https://itdaily.com/news/security/openai-safety-case-mandatory-model-research/",
+  "evidence_from": "https://itdaily.com/news/security/openai-safety-case-mandatory-model-research/"
+ },
+ "sap-pigment-exclusive-discussions-ai-planning-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SAP News Center",
+  "hero_from": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+  "evidence_from": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
  }
 }
