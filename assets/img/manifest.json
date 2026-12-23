@@ -6487,5 +6487,40 @@
   "credit_name": "Times of AI",
   "hero_from": "https://timesof.ai/2026/12/micro1-agrees-to-acquire-openhands-for-more-than-100-million",
   "evidence_from": "https://timesof.ai/2026/12/micro1-agrees-to-acquire-openhands-for-more-than-100-million"
+ },
+ "kimi-k32-flash-1m-context": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OnTheWire",
+  "hero_from": "https://onthewire.ai/article/moonshot-launches-kimi-k3-2-flash-a-cheaper-1m-context-model-and-says-open-weigh",
+  "evidence_from": "https://onthewire.ai/article/moonshot-launches-kimi-k3-2-flash-a-cheaper-1m-context-model-and-says-open-weigh"
+ },
+ "xpeng-yoyo-guangzhou-public": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "XPENG",
+  "hero_from": "https://www.xpeng.com/news/yoyo-robotaxi-service",
+  "evidence_from": "https://www.xpeng.com/news/yoyo-robotaxi-service"
+ },
+ "trump-well-see-s6088-chip-bill-china-countermeasures-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "PolicyQuant",
+  "hero_from": "https://policyquant.com/news/trump-doubts-chip-export-bill-s-6088-china-countermeasures-wsj-2026/",
+  "evidence_from": "https://policyquant.com/news/trump-doubts-chip-export-bill-s-6088-china-countermeasures-wsj-2026/"
+ },
+ "mistral-discovery-open-science-team-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Mistral",
+  "hero_from": "https://mistral.ai/news/mistral-discovery/",
+  "evidence_from": "https://mistral.ai/news/mistral-discovery/"
+ },
+ "nvidia-spacexsi-join-frontier-model-forum-december-21": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Frontier Model Forum",
+  "hero_from": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+  "evidence_from": "https://tsnmedia.org/nvidia-spacexsi-frontier-model-forum/"
  }
 }
