@@ -6522,5 +6522,26 @@
   "credit_name": "Frontier Model Forum",
   "hero_from": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
   "evidence_from": "https://tsnmedia.org/nvidia-spacexsi-frontier-model-forum/"
+ },
+ "metr-anthropic-agents-rogue-deployments-861-attacks-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "METR",
+  "hero_from": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "evidence_from": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ "huang-nvidia-compliance-overhaul-chip-leasing-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "e/acc",
+  "hero_from": "https://e-acc.ai/items/euytkhqzic2tubvgxf7rg14hh",
+  "evidence_from": "https://e-acc.ai/items/euytkhqzic2tubvgxf7rg14hh"
+ },
+ "sp-cuts-nvidia-rating-aa-minus-negative-outlook-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Hindu BusinessLine",
+  "hero_from": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece",
+  "evidence_from": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece"
  }
 }
