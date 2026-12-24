@@ -6585,5 +6585,82 @@
   "credit_name": "Hugging Face",
   "hero_from": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
   "evidence_from": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+ },
+ "anthropic-oss-scanner-21337-patched-85077-reports-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "evidence_from": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+ },
+ "anthropic-lean-quantum-topology-golden-library-77m-lines-december-23": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Anthropic",
+  "hero_from": "https://www.anthropic.com/research/tools-for-a-golden-library",
+  "evidence_from": "https://www.anthropic.com/research/tools-for-a-golden-library"
+ },
+ "openai-sound-generation-chatgpt-codex-stereo-december-24": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "OpenAI Developer Community",
+  "hero_from": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+  "evidence_from": ""
+ },
+ "new-era-180mw-powered-land-lease": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "New Era 8-K exhibit",
+  "hero_from": "https://capitaldatawire.com/announcements/nuai/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai",
+  "evidence_from": "https://capitaldatawire.com/announcements/nuai/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai"
+ },
+ "israel-nebius-six-year-compute": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Globes",
+  "hero_from": "https://en.globes.co.il/en/article-israel-to-buy-nis-26b-of-ai-computing-power-from-nebius-1001568461",
+  "evidence_from": ""
+ },
+ "zonos3-small-open-weights": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Zyphra",
+  "hero_from": "https://huggingface.co/Zyphra/ZONOS3-Small",
+  "evidence_from": "https://huggingface.co/Zyphra/ZONOS3-Small"
+ },
+ "neutts-mini-1-on-device": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Neuphonic",
+  "hero_from": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+  "evidence_from": "https://www.neuphonic.com/blog/introducing-neutts-mini-1"
+ },
+ "vercel-ai-gateway-batch-beta": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Vercel",
+  "hero_from": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+  "evidence_from": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+ },
+ "pony-ai-berlin-l4-permit": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Pony.ai",
+  "hero_from": "https://blog.pony.ai/verne-and-pony-ai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber/",
+  "evidence_from": ""
+ },
+ "roman-coronagraph-10-million": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NASA",
+  "hero_from": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+  "evidence_from": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+ },
+ "ftc-coppa-warning-letters": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Counsel House",
+  "hero_from": "https://www.counselhouse.org/news/ftc-warns-four-app-and-website-operators-over-children-s-data-practices",
+  "evidence_from": "https://www.counselhouse.org/news/ftc-warns-four-app-and-website-operators-over-children-s-data-practices"
  }
 }
