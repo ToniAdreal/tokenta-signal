@@ -6564,5 +6564,26 @@
   "credit_name": "SAP News Center",
   "hero_from": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
   "evidence_from": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+ },
+ "zai-glm-54-open-weights-754b-loop-transformer-december-23": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/zai-glm-5-4-open-weights-754b-loop-transformer-dec23/",
+  "evidence_from": "https://aifrontierpost.com/articles/zai-glm-5-4-open-weights-754b-loop-transformer-dec23/"
+ },
+ "cohere-aleph-alpha-combination-completed-december-23": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TSN",
+  "hero_from": "",
+  "evidence_from": "https://tsnmedia.org/cohere-aleph-alpha-combination/"
+ },
+ "ant-agent-venus-125b-35b-open-agent-models-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+  "evidence_from": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
  }
 }
