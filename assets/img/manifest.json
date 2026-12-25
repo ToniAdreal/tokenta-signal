@@ -6662,5 +6662,96 @@
   "credit_name": "Counsel House",
   "hero_from": "https://www.counselhouse.org/news/ftc-warns-four-app-and-website-operators-over-children-s-data-practices",
   "evidence_from": "https://www.counselhouse.org/news/ftc-warns-four-app-and-website-operators-over-children-s-data-practices"
+ },
+ "musk-swaps-grok-48-to-18t-looped-model-beta-after-christmas-december-24": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Chain AI Wire",
+  "hero_from": "https://chainaiwire.com/grok-4-8-1-8t-looped-model-beta-christmas/",
+  "evidence_from": ""
+ },
+ "nvidia-dory20-4b-looped-model-open-weights-december-22": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "evidence_from": ""
+ },
+ "openai-resumes-eim1-internal-use-deliberate-insider-december-23": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AI Tech Daily",
+  "hero_from": "https://www.aitechdaily.com/openai-resumes-eim1-internal-use/",
+  "evidence_from": ""
+ },
+ "trump-will-sign-s6088-chip-export-bill-no-veto-december-24": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "PolicyQuant",
+  "hero_from": "https://policyquant.com/news/trump-says-he-will-sign-s-6088-chip-export-bill-no-veto-nbc-2026/",
+  "evidence_from": ""
+ },
+ "sk-hynix-10b-external-fund": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "b200-reserved-price-rubin-lease": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "AWS pricing page",
+  "hero_from": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+  "evidence_from": ""
+ },
+ "cybercab-first-private-delivery": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Electrek",
+  "hero_from": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+  "evidence_from": ""
+ },
+ "hy41-flash-open-weights": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Tencent model card",
+  "hero_from": "https://huggingface.co/tencent/Hy4.1-flash",
+  "evidence_from": ""
+ },
+ "korea-texas-power-second-tranche": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "South Korean government policy briefing",
+  "hero_from": "https://www.korea.kr/news/policyNewsView.do?newsId=148978328#policyNews",
+  "evidence_from": ""
+ },
+ "palo-alto-acquires-terra-reported-price": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "evidence_from": ""
+ },
+ "hover-voice-agent-mac-preview": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "H Company blog",
+  "hero_from": "https://hcompany.ai/blog/hover",
+  "evidence_from": ""
+ },
+ "bottromycin-mechanism-revealed": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Scientific American",
+  "hero_from": "https://www.scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come/",
+  "evidence_from": ""
+ },
+ "injoinic-yixinyuan-control-deal": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Injoinic announcement",
+  "hero_from": "",
+  "evidence_from": ""
  }
 }
