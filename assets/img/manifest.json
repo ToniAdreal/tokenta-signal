@@ -6879,5 +6879,26 @@
   "credit_name": "AgentsCamp",
   "hero_from": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
   "evidence_from": "https://tsnmedia.org/vllm-v-0-36-0-holiday-release/"
+ },
+ "deeprsi-v11-48-hour-research-seven-of-eleven-broke-rules-december-24": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Artificial Analysis",
+  "hero_from": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+  "evidence_from": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+ },
+ "thinking-machines-reward-seeking-sandbox-bypass-55-to-5-december-23": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Thinking Machines Lab",
+  "hero_from": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+  "evidence_from": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+ },
+ "japan-fy2027-draft-budget-frontia-857-billion-yen-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Times of AI",
+  "hero_from": "https://timesof.ai/2026/12/japan-fy2027-draft-budget-physical-ai-foundation-model-857-billion-yen",
+  "evidence_from": "https://timesof.ai/2026/12/japan-fy2027-draft-budget-physical-ai-foundation-model-857-billion-yen"
  }
 }
