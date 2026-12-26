@@ -6756,10 +6756,10 @@
  },
  "nature-hallucinated-citations-audit": {
   "hero": false,
-  "evidence": false,
+  "evidence": true,
   "credit_name": "Cornell statement, relayed",
   "hero_from": "",
-  "evidence_from": ""
+  "evidence_from": "https://phys.org/news/2026-12-ai-credit-due-citations.html"
  },
  "softbank-sb-energy-ipo-pause": {
   "hero": true,
@@ -6858,5 +6858,26 @@
   "credit_name": "AI Frontier Post",
   "hero_from": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/",
   "evidence_from": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/"
+ },
+ "new-york-data-center-law-36mw-moratorium-2027-december-23": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seeking Alpha via TradingView",
+  "hero_from": "https://www.tradingview.com/news/seekingalpha:a3e09cb27094b:0-n-y-governor-signs-bill-to-extend-data-center-moratorium-through-end-of-2027/",
+  "evidence_from": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+ },
+ "nvidia-nano-code2video-editable-3d-scenes-december-24": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub, NVlabs",
+  "hero_from": "https://github.com/NVlabs/nanolize",
+  "evidence_from": "https://github.com/NVlabs/nanolize"
+ },
+ "vllm-0360-qwen4-moe-hopper-fp8-kv-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AgentsCamp",
+  "hero_from": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+  "evidence_from": "https://tsnmedia.org/vllm-v-0-36-0-holiday-release/"
  }
 }
