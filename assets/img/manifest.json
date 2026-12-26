@@ -6753,5 +6753,110 @@
   "credit_name": "Injoinic announcement",
   "hero_from": "",
   "evidence_from": ""
+ },
+ "nature-hallucinated-citations-audit": {
+  "hero": false,
+  "evidence": false,
+  "credit_name": "Cornell statement, relayed",
+  "hero_from": "",
+  "evidence_from": ""
+ },
+ "softbank-sb-energy-ipo-pause": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Bloomberg report, relayed",
+  "hero_from": "https://www.europes.run/article/353108/softbank-pauses-ipo-of-its-500bn-data-centre-builder-bloomberg-reports",
+  "evidence_from": ""
+ },
+ "japan-160-trillion-growth-plan": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over",
+  "evidence_from": ""
+ },
+ "ling-33-flash-mit-weights": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "inclusionAI model card",
+  "hero_from": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+  "evidence_from": ""
+ },
+ "devin-free-chatgpt-credit": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Devin pricing page",
+  "hero_from": "https://devin.ai/pricing",
+  "evidence_from": ""
+ },
+ "phai-e1-robot-planner-open-source": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Model card",
+  "hero_from": "https://huggingface.co/PhaiModelLab/Phai-E1",
+  "evidence_from": ""
+ },
+ "claude-schema-failed-billed-200": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Anthropic",
+  "hero_from": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting",
+  "evidence_from": ""
+ },
+ "japan-pqc-migration-2031": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Digital Agency press release",
+  "hero_from": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+  "evidence_from": ""
+ },
+ "exa-open-source-sponsorship": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Exa program page",
+  "hero_from": "https://exa.ai/oss",
+  "evidence_from": ""
+ },
+ "baai-braintoken-eight-modalities-one-vocabulary-december-25": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "GitHub",
+  "hero_from": "https://github.com/BAAI-Brain-Inspired-Group/braintoken",
+  "evidence_from": ""
+ },
+ "latentverse-versal-4b-9b-16b-robot-models-december-24": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/LatentVerseTech/versal9b",
+  "evidence_from": ""
+ },
+ "ant-digital-touch-aoe-feelformer-tactile-egocentric-december-22": {
+  "hero": true,
+  "evidence": false,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/datasets/NarsAI/Touch-AoE",
+  "evidence_from": ""
+ },
+ "figure-the-loop-400-robots-five-minute-policy-cycle-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Figure",
+  "hero_from": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+  "evidence_from": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+ },
+ "renesas-atom-humanoid-chip-mou-fab-trials-december-24": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "QUE",
+  "hero_from": "https://que.com/japans-humanoid-bet-gets-its-chipmaker-renesas-and-atom-team-up-to-build-the-silicon-and-put-robots-to-work-in-chip-plants/",
+  "evidence_from": "https://que.com/japans-humanoid-bet-gets-its-chipmaker-renesas-and-atom-team-up-to-build-the-silicon-and-put-robots-to-work-in-chip-plants/"
+ },
+ "nvidia-frontier-model-company-nemotron-partners-december-22": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/",
+  "evidence_from": "https://aifrontierpost.com/articles/nvidia-jensen-huang-frontier-model-company-no-priors-dec22/"
  }
 }
