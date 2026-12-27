@@ -6900,5 +6900,75 @@
   "credit_name": "Times of AI",
   "hero_from": "https://timesof.ai/2026/12/japan-fy2027-draft-budget-physical-ai-foundation-model-857-billion-yen",
   "evidence_from": "https://timesof.ai/2026/12/japan-fy2027-draft-budget-physical-ai-foundation-model-857-billion-yen"
+ },
+ "china-daily-token-calls-1200-trillion": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "People's Daily",
+  "hero_from": "https://peoplesdaily.pdnews.cn/china/er/30053860370",
+  "evidence_from": "https://www.ithome.com/1/047/901.htm"
+ },
+ "sarvam-fy26-loss-gpu-spend": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Inc42 reading the filing",
+  "hero_from": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+  "evidence_from": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/"
+ },
+ "vimicro-star-market-ipo-filing": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Pulse",
+  "hero_from": "https://ai.zhiliao168.com/en/article/2026/12/china-star-micro-star-ipo-accepted-3-85bn-yuan-xpu/",
+  "evidence_from": "https://fund.10jqka.com.cn/20261226/c683304645.shtml"
+ },
+ "facestealer-ai-use-wsj-investigation": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "FBI",
+  "hero_from": "",
+  "evidence_from": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme"
+ },
+ "kimi-k32-flash-openrouter-live": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Independent check",
+  "hero_from": "https://ai-on-mac.com/articles/kimi-k3-2-flash-mac-en/",
+  "evidence_from": "https://ai-on-mac.com/articles/kimi-k3-2-flash-mac-en/"
+ },
+ "minicpm-o-55-api-weights-pending": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OpenBMB repository",
+  "hero_from": "https://github.com/OpenBMB/MiniCPM-o",
+  "evidence_from": "https://github.com/OpenBMB/MiniCPM-o"
+ },
+ "mercari-muse-listing-price-cap": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Independent summary",
+  "hero_from": "https://agenticcommercedaily.com/mercari-meta-muse-search-listing/",
+  "evidence_from": "https://agenticcommercedaily.com/mercari-meta-muse-search-listing/"
+ },
+ "spacex-reported-250-billion-nvidia-chips-2027-december-23": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "eWeek",
+  "hero_from": "",
+  "evidence_from": "https://www.eweek.com/news/spacex-nvidia-250-billion-ai-chip-purchases-2027/"
+ },
+ "amazon-talks-open-store-openai-meta-agents-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/",
+  "evidence_from": "https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/"
+ },
+ "sk-hynix-ai-test-bed-san-jose-1-5mw-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/27/sk-hynix-to-build-ai-data-center-test-bed-in-silicon-valley",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/27/sk-hynix-to-build-ai-data-center-test-bed-in-silicon-valley"
  }
 }
