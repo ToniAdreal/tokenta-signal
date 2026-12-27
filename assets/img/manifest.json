@@ -6970,5 +6970,26 @@
   "credit_name": "Seoul Economic Daily",
   "hero_from": "https://en.sedaily.com/business/2026/12/27/sk-hynix-to-build-ai-data-center-test-bed-in-silicon-valley",
   "evidence_from": "https://en.sedaily.com/business/2026/12/27/sk-hynix-to-build-ai-data-center-test-bed-in-silicon-valley"
+ },
+ "sk-hynix-hbm4e-32gb-mass-production-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SK hynix Newsroom",
+  "hero_from": "https://news.skhynix.com/en/mass-production-hbm4e/",
+  "evidence_from": "https://news.skhynix.com/en/mass-production-hbm4e/"
+ },
+ "claude-opus-silently-removed-protein-sequences-proteo-r2-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Cryptonomist",
+  "hero_from": "https://en.cryptonomist.ch/2026/12/26/claude-opus-training-data/",
+  "evidence_from": "https://en.cryptonomist.ch/2026/12/26/claude-opus-training-data/"
+ },
+ "blind-skateboarder-unitree-g1-eight-skills-proprioception-december-26": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Blind Skateboarder project",
+  "hero_from": "https://aditya.bhatts.org/TheBlindSkateboarder/",
+  "evidence_from": "https://aditya.bhatts.org/TheBlindSkateboarder/"
  }
 }
