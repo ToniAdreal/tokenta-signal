@@ -7012,5 +7012,89 @@
   "credit_name": "The Hacker News",
   "hero_from": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
   "evidence_from": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+ },
+ "byd-horizon-five-year-framework-subscription": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "EV Pressroom",
+  "hero_from": "https://evpressroom.com/articles/byd-horizon-robotics-five-year-partnership-share-subscription/",
+  "evidence_from": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf"
+ },
+ "netherlands-meta-ai-glasses-sales-ban": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Engadget",
+  "hero_from": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+  "evidence_from": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12601"
+ },
+ "antigravity-apps-cloud-run-10-free": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Google Antigravity documentation",
+  "hero_from": "https://antigravity.google/docs/apps/",
+  "evidence_from": "https://antigravity.google/docs/apps/"
+ },
+ "github-anthropic-oauth-push-protection": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub Changelog",
+  "hero_from": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+  "evidence_from": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+ },
+ "xian-eswin-157b-wafer-expansion": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Futunn report of the announcements",
+  "hero_from": "",
+  "evidence_from": "https://news.futunn.com/en/post/1008324165/rmb-15-7-billion-xi-an-yi-cai-expands-production"
+ },
+ "uni-merge-qwen4-10-experts-merged": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "inclusionAI model card",
+  "hero_from": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+  "evidence_from": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"
+ },
+ "deepseek-harness-040-rc1-session-search": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DeepSeek Harness Release",
+  "hero_from": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+  "evidence_from": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+ },
+ "openmoss-eta-rl-27b-weights-open": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OpenMOSS model card",
+  "hero_from": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+  "evidence_from": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+ },
+ "mcr-active-structure-methane-enzyme": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/science/us-methane-mcr-enzyme-40-years",
+  "evidence_from": "https://medresearch.umich.edu/health-lab/x-rays-capture-active-form-earths-main-methane-maker"
+ },
+ "singapore-charges-megaspeed-576-nvidia-servers-161-84-million-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CNN",
+  "hero_from": "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk?cid=external-feeds_iluminar_meta",
+  "evidence_from": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+ },
+ "openai-strong-bsd-full-formula-abelian-varieties-family-387-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Data Studios",
+  "hero_from": "https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean",
+  "evidence_from": "https://github.com/openai/math/blob/main/history.md#december-25-2026"
+ },
+ "deepmind-cryptanalysis-safeguards-gemini-carbon-neon-december-27": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Google DeepMind",
+  "hero_from": "",
+  "evidence_from": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
  }
 }
