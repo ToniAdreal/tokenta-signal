@@ -6991,5 +6991,26 @@
   "credit_name": "Blind Skateboarder project",
   "hero_from": "https://aditya.bhatts.org/TheBlindSkateboarder/",
   "evidence_from": "https://aditya.bhatts.org/TheBlindSkateboarder/"
+ },
+ "trump-will-not-sign-s6088-chip-bill-becomes-law-january-1-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Central Florida Herald",
+  "hero_from": "https://centralfloridaherald.com/article/west-palm-beach-trump-lets-chip-export-bill-become-law-without-signature/",
+  "evidence_from": "https://centralfloridaherald.com/article/west-palm-beach-trump-lets-chip-export-bill-become-law-without-signature/"
+ },
+ "china-draft-ai-law-81-articles-first-review-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+ },
+ "mistral-vibe-sandbox-intrusion-november-3-4-confirmed-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Hacker News",
+  "hero_from": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "evidence_from": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
  }
 }
