@@ -7383,5 +7383,26 @@
   "credit_name": "AI NewsCove",
   "hero_from": "https://ainewscove.com/news/21812/",
   "evidence_from": "https://ainewscove.com/news/21812/"
+ },
+ "agibot-nora-specs-174cm-49kg-103-dof-update-877-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Humanoids Daily",
+  "hero_from": "https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer",
+  "evidence_from": "https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer"
+ },
+ "ubtech-molly-tea-robot-tea-flagship-shenzhen-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "The Robotics Media",
+  "hero_from": "",
+  "evidence_from": "https://theroboticsmedia.com/article/ubtech-molly-tea-robot-flagship-store-shenzhen"
+ },
+ "unitree-g1d-novares-spain-pilot-60-minutes-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CNMD News",
+  "hero_from": "https://www.cnmdnews.com/index.php/2026/12/29/cnmd-20261229-35/?lang=en",
+  "evidence_from": "https://www.cnmdnews.com/index.php/2026/12/29/cnmd-20261229-35/?lang=en"
  }
 }
