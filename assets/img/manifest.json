@@ -7194,5 +7194,26 @@
   "credit_name": "Proofpoint",
   "hero_from": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
   "evidence_from": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+ },
+ "doosan-robotics-agentic-sanding-ces-2027-jetson-thor-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/28/doosan-robotics-unveils-nvidia-powered-agentic-sanding-at",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/28/doosan-robotics-unveils-nvidia-powered-agentic-sanding-at"
+ },
+ "moore-threads-mt-lambdax-embodied-platform-mdc-2026-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "IT Home",
+  "hero_from": "https://news.eigeninfo.com/ai-news/p/5770c3a2-6439-49d4-a954-f7e3f8d1407c",
+  "evidence_from": "https://news.eigeninfo.com/ai-news/p/5770c3a2-6439-49d4-a954-f7e3f8d1407c"
+ },
+ "openai-codex-cloud-live-iphone-ipad-previews-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SiliconANGLE",
+  "hero_from": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+  "evidence_from": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
  }
 }
