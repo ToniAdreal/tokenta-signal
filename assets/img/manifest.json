@@ -7824,5 +7824,26 @@
   "credit_name": "Industrial Gemba",
   "hero_from": "https://industrialgemba.com/koramco-consortium-to-develop-240-mw-ai-data-centre-complex-in-chuncheon/",
   "evidence_from": "https://industrialgemba.com/koramco-consortium-to-develop-240-mw-ai-data-centre-complex-in-chuncheon/"
+ },
+ "jd-com-suqian-global-control-centers-3-million-robots-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "IT Home",
+  "hero_from": "",
+  "evidence_from": "https://www.ithome.com/1/049/134.htm"
+ },
+ "xianglu-robotics-nearing-new-round-cooking-robots-13000-stores-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Commercial Times",
+  "hero_from": "",
+  "evidence_from": "https://www.ctee.com.tw/news/20261229701214-430804"
+ },
+ "ces-2027-exhibitors-4527-china-robotics-243-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "ExpoSheet",
+  "hero_from": "https://exposheet.com/blog/ces-2027-chinese-exhibitors",
+  "evidence_from": "https://exposheet.com/blog/ces-2027-chinese-exhibitors"
  }
 }
