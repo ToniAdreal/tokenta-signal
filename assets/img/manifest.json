@@ -7509,5 +7509,26 @@
   "credit_name": "GitHub / Hugging Face",
   "hero_from": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
   "evidence_from": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0"
+ },
+ "musk-spacex-nvidia-same-price-starmind-vera-rubin-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wccftech",
+  "hero_from": "https://wccftech.com/elon-musk-spacex-nvidia-standard-rates-starmind-vera-rubin/",
+  "evidence_from": "https://wccftech.com/elon-musk-spacex-nvidia-standard-rates-starmind-vera-rubin/"
+ },
+ "ragentile-intelligence-labs-10-million-scale-seed-rl-native-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pedaily",
+  "hero_from": "https://news.pedaily.cn/202612/573819.shtml",
+  "evidence_from": "https://news.pedaily.cn/202612/573819.shtml"
+ },
+ "steinegger-foldseek-anthropic-fridge-patent-claude-access-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OfficeChai",
+  "hero_from": "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
+  "evidence_from": "https://polylog.news/ai/2026-12-29/foldseek-creator-challenges-anthropic-over-enzyme-patent-fil"
  }
 }
