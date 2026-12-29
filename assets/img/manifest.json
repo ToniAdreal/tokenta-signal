@@ -7698,5 +7698,26 @@
   "credit_name": "CXOToday",
   "hero_from": "https://cxotoday.com/media-coverage/hyderabad-based-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-on-public-cloud/",
   "evidence_from": "https://cxotoday.com/media-coverage/hyderabad-based-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-on-public-cloud/"
+ },
+ "tim-drops-italy-eu-ai-gigafactory-board-review-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Tested Intelligence",
+  "hero_from": "",
+  "evidence_from": "https://testedintelligence.com/tim-drops-italy-ai-gigafactory-bid/"
+ },
+ "feidu-estun-doushen-strategic-round-spatial-intelligence-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185151-robot-maker-estun-edtech-doushen-back-china-physical-ai-firm-feidu/",
+  "evidence_from": "https://dealroom.co/news/185151-robot-maker-estun-edtech-doushen-back-china-physical-ai-firm-feidu/"
+ },
+ "us-goods-deficit-record-162-7-billion-ai-imports-november-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MoneyTimes",
+  "hero_from": "https://www.moneytimes.com/articles/60853/20261228/us-goods-trade-deficit-hits-record-1627-billion-equipment-imports-surge.htm",
+  "evidence_from": "https://www.moneytimes.com/articles/60853/20261228/us-goods-trade-deficit-hits-record-1627-billion-equipment-imports-surge.htm"
  }
 }
