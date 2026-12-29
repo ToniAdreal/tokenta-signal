@@ -8006,5 +8006,19 @@
   "credit_name": "GlobeNewswire",
   "hero_from": "https://b2b-asianews.com/globe-newswire/754633/detail/",
   "evidence_from": "https://b2b-asianews.com/globe-newswire/754633/detail/"
+ },
+ "1x-neo-five-minute-run-bonneville-salt-flats-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-running-salt-flat",
+  "evidence_from": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-running-salt-flat"
+ },
+ "israel-quantum-finance-sandbox-bank-of-israel-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Samosa",
+  "hero_from": "https://aisamosa.com/news/israel-launches-quantum-sandbox-for-financial-technology-pilots/",
+  "evidence_from": "https://innovationisrael.org.il/en/press_release/quantum-cryptography-pilot/"
  }
 }
