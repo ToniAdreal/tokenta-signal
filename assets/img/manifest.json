@@ -7096,5 +7096,82 @@
   "credit_name": "Google DeepMind",
   "hero_from": "",
   "evidence_from": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ },
+ "nio-nwm-3-ota-800k-users": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CnEVPost",
+  "hero_from": "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/",
+  "evidence_from": "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/"
+ },
+ "dm1-flash-5b-open-weights": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dexmal model card",
+  "hero_from": "https://huggingface.co/Dexmal/DM1-Flash",
+  "evidence_from": "https://huggingface.co/Dexmal/DM1-Flash"
+ },
+ "workbuddy-code-wechat-mini-program": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Jiandankuai",
+  "hero_from": "https://www.jiandankuai.com/news/2155.html",
+  "evidence_from": "https://www.ithome.com/1/048/475.htm"
+ },
+ "perplexity-free-orchestrator-models": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Sulat",
+  "hero_from": "https://news.sulat.com/2026/12/28/perplexity-free-open-models/",
+  "evidence_from": "https://x.com/perplexity_ai/status/2137306673471742213"
+ },
+ "prysmian-acquires-tkh-fiber": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Prysmian announcement",
+  "hero_from": "https://www.prysmian.cn/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+  "evidence_from": "https://www.prysmian.cn/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+ },
+ "xpeng-jirui-turing-heavy-duty": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "XPeng official site",
+  "hero_from": "",
+  "evidence_from": "https://www.xiaopeng.com/news/company_news/5635.html"
+ },
+ "mitnc-no-claude-license": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MITNC tracker",
+  "hero_from": "https://mitnc.fyi/",
+  "evidence_from": "https://mitnc.fyi/"
+ },
+ "blood-browser-independent-retest": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Sulat retest",
+  "hero_from": "https://news.sulat.com/2026/12/26/blood-browser/",
+  "evidence_from": "https://news.sulat.com/2026/12/26/blood-browser/"
+ },
+ "sand-ai-magi-2-482b-open-weights-noncommercial-license-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/sand-ai/MAGI-2",
+  "evidence_from": "https://huggingface.co/sand-ai/MAGI-2"
+ },
+ "anthropic-removes-umber-finch-fraud-test-claude-desktop-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Claude Help Center",
+  "hero_from": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "evidence_from": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+ },
+ "aws-bedrock-managed-agents-openai-codex-preview-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AWS Machine Learning Blog",
+  "hero_from": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "evidence_from": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
  }
 }
