@@ -7677,5 +7677,26 @@
   "credit_name": "The Robotics Media",
   "hero_from": "https://theroboticsmedia.com/article/idf-robotics-autonomy-depth-branch-drones-ground-robots",
   "evidence_from": "https://theroboticsmedia.com/article/idf-robotics-autonomy-depth-branch-drones-ground-robots"
+ },
+ "xpeng-xenith-senior-auto-joynext-turing-l4-heavy-duty-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3427930/0/en/xpeng-s-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpeng-s-turing-ai-chip.html"
+ },
+ "polyu-150km-quantum-chip-qkd-network-hong-kong-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "PolyU",
+  "hero_from": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/",
+  "evidence_from": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/"
+ },
+ "ojanvu-planck-2-336-qubit-public-cloud-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CXOToday",
+  "hero_from": "https://cxotoday.com/media-coverage/hyderabad-based-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-on-public-cloud/",
+  "evidence_from": "https://cxotoday.com/media-coverage/hyderabad-based-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-on-public-cloud/"
  }
 }
