@@ -7404,5 +7404,26 @@
   "credit_name": "CNMD News",
   "hero_from": "https://www.cnmdnews.com/index.php/2026/12/29/cnmd-20261229-35/?lang=en",
   "evidence_from": "https://www.cnmdnews.com/index.php/2026/12/29/cnmd-20261229-35/?lang=en"
+ },
+ "vllm-omni-magi-2-day0-nvfp4-memory-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "vLLM Blog",
+  "hero_from": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+  "evidence_from": "https://vllm.ai/blog/2026-12-29-magi2-day0"
+ },
+ "cverc-trojan-claude-code-cursor-credentials-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TSN",
+  "hero_from": "https://tsnmedia.org/china-cverc-windows-ai-dev-trojan/",
+  "evidence_from": "https://tsnmedia.org/china-cverc-windows-ai-dev-trojan/"
+ },
+ "inspire-robots-series-c3-dexterous-hands-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/inspire-robots-c3-several-hundred-million-yuan-dexterous-hands",
+  "evidence_from": "https://therobotdaily.com/inspire-robots-c3-several-hundred-million-yuan-dexterous-hands"
  }
 }
