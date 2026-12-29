@@ -8279,5 +8279,26 @@
   "credit_name": "GlobeNewswire",
   "hero_from": "",
   "evidence_from": "https://www.globenewswire.com/news-release/2026/12/28/3427628/0/en/simpple-ltd-announces-commencement-of-ai-platform-development-through-u-s-subsidiary-vectnex-inc.html"
+ },
+ "tencent-xiaoyuan-personal-agent-android-app-stores-invite-only-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GPTOnline",
+  "hero_from": "https://gptonline.ai/tencent-xiaoyuan-assistant-android-invite-only/",
+  "evidence_from": "https://gptonline.ai/tencent-xiaoyuan-assistant-android-invite-only/"
+ },
+ "oceanbase-noematrix-embodied-intelligence-data-foundation-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.prnewswire.com/apac/news-releases/oceanbase-and-noematrix-partner-to-build-multimodal-data-foundation-for-embodied-intelligence-302975262.html"
+ },
+ "rokid-color-glasses-2-ring-ces-2027-showcase-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechNode",
+  "hero_from": "https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/",
+  "evidence_from": "https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/"
  }
 }
