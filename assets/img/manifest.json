@@ -7425,5 +7425,26 @@
   "credit_name": "The Robot Daily",
   "hero_from": "https://therobotdaily.com/inspire-robots-c3-several-hundred-million-yuan-dexterous-hands",
   "evidence_from": "https://therobotdaily.com/inspire-robots-c3-several-hundred-million-yuan-dexterous-hands"
+ },
+ "hinton-open-weight-ban-2027-chernobyl-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Cryptonomist",
+  "hero_from": "https://en.cryptonomist.ch/2026/12/28/open-weight-models/",
+  "evidence_from": "https://chipdispatch.com/articles/hinton-urges-open-weight-ai-ban-citing-chernobyl-risk"
+ },
+ "reflection-beam-1-fp8-nvfp4-four-b300-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Bleen",
+  "hero_from": "https://bleen.au/articles/tool-reflection-says-smaller-beam-models-run-on-four-nvidia-a1947",
+  "evidence_from": "https://chipdispatch.com/articles/reflection-cuts-beam-1-0-serving-to-4-b300-gpus-with-fp8-nvfp4"
+ },
+ "maimai-technology-240-million-yuan-series-a-ai-farming-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AgriTech Tomorrow",
+  "hero_from": "https://agritechtomorrow.com/news/2026/12/28/maimai-359m-series-a-for-ai-farming",
+  "evidence_from": "https://agritechtomorrow.com/news/2026/12/28/maimai-359m-series-a-for-ai-farming"
  }
 }
