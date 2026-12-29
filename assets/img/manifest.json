@@ -7173,5 +7173,26 @@
   "credit_name": "AWS Machine Learning Blog",
   "hero_from": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
   "evidence_from": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+ },
+ "emotiv-donut-cinnamon-2-brain-control-ces-2027-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SiliconANGLE",
+  "hero_from": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+  "evidence_from": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html"
+ },
+ "tencent-hunyuan-hypa-hy4-hypa-robot-simulation-64-7-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TradingView",
+  "hero_from": "https://www.tradingview.com/news/binance_news:d10ed7ad2094b:0-tencent-hunyuan-releases-hypa-physical-world-agent-raising-robot-simulation-success-rate-to-64-7/",
+  "evidence_from": "https://todayforai.com/en/items/art-3f04914f-e0d"
+ },
+ "proofpoint-completes-varonis-acquisition-6-3-billion-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Proofpoint",
+  "hero_from": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+  "evidence_from": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
  }
 }
