@@ -8062,5 +8062,26 @@
   "credit_name": "Notebookcheck",
   "hero_from": "https://www.notebookcheck.net/192-GB-of-RAM-Geekom-launching-powerful-new-mini-PC-with-Ryzen-AI-Max-495.1491231.0.html",
   "evidence_from": "https://www.prnewswire.com/apac/news-releases/geekom-to-showcase-a-new-era-of-local-ai-at-ces-2027-302975784.html"
+ },
+ "ondas-15-million-ironwave-follow-on-ground-aerial-robots-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DroneLife",
+  "hero_from": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
+  "evidence_from": "https://www.morningstar.com/news/accesswire/1566078msn/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave"
+ },
+ "lg-gram-pro-2027-aerominum-rtx-5060-1570-grams-gram-claw-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Morningstar / PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.morningstar.com/news/pr-newswire/20261229ny27048/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027"
+ },
+ "maimai-technology-240-million-yuan-series-a-3-8-billion-valuation-ai-farming-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185167-maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming/",
+  "evidence_from": "https://dealroom.co/news/185167-maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming/"
  }
 }
