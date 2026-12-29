@@ -7740,5 +7740,26 @@
   "credit_name": "PR Newswire",
   "hero_from": "",
   "evidence_from": "https://www.prnewswire.com/news-releases/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into-strategic-cooperation-to-advance-global-embodied-ai-data-collection-302975236.html"
+ },
+ "asus-agentic-ai-ecosystem-zenni-agent-ces-2027-zenbook-duo-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "ASUS Pressroom",
+  "hero_from": "https://press.asus.com/news/press-releases/asus-agentic-ai-ecosystem-zenni-agent-ces-2027/",
+  "evidence_from": "https://press.asus.com/news/press-releases/asus-agentic-ai-ecosystem-zenni-agent-ces-2027/"
+ },
+ "zinian-awaken-character-robots-angel-plus-shunwei-sole-investor-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CompaniesHistory",
+  "hero_from": "https://www.companieshistory.com/character-robot-startup-awaken-secures-angel-funding-from-shunwei-capital/",
+  "evidence_from": "https://theroboticsmedia.com/article/zinian-tech-awaken-angel-round-shunwei-capital-character-robots"
+ },
+ "draftype-3-billion-won-series-b-stonebridge-spatial-ai-outdoor-ads-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wowtale",
+  "hero_from": "https://en.wowtale.net/2026/12/29/236738/",
+  "evidence_from": "https://en.wowtale.net/2026/12/29/236738/"
  }
 }
