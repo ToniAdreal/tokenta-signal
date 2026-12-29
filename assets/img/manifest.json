@@ -7845,5 +7845,26 @@
   "credit_name": "ExpoSheet",
   "hero_from": "https://exposheet.com/blog/ces-2027-chinese-exhibitors",
   "evidence_from": "https://exposheet.com/blog/ces-2027-chinese-exhibitors"
+ },
+ "ansible-galaxy-breach-github-oauth-tokens-offline-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BleepingComputer",
+  "hero_from": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+  "evidence_from": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+ },
+ "terawulf-5-25-billion-notes-anthropic-kentucky-campus-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TeraWulf / SEC filing",
+  "hero_from": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
+  "evidence_from": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm"
+ },
+ "munters-record-4-7-billion-sek-data-center-cooling-orders-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Munters",
+  "hero_from": "",
+  "evidence_from": "https://www.munters.com/en-tr/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7"
  }
 }
