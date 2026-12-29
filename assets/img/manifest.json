@@ -7943,5 +7943,26 @@
   "credit_name": "SEALSQ",
   "hero_from": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy",
   "evidence_from": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy"
+ },
+ "digi-power-x-21-4-million-deposit-171-6-million-ai-compute-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Morningstar / ACCESS Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.morningstar.com/news/accesswire/1566099msn/digi-power-x-receives-214-million-customer-deposit-for-1716-million-16-mw-ai-compute-contract"
+ },
+ "sangrix-36-36-million-private-placement-gpu-data-center-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GlobeNewswire via StockAnalysis",
+  "hero_from": "https://StockAnalysis.com/news/pr/378531-sangrix-closes-us-36-36-million-private-placement-to-fund-its-ai-infrastructure-strategy/",
+  "evidence_from": "https://StockAnalysis.com/news/pr/378531-sangrix-closes-us-36-36-million-private-placement-to-fund-its-ai-infrastructure-strategy/"
+ },
+ "capstone-tephra-ai-first-customer-valley-mason-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TradingView / Business Wire",
+  "hero_from": "https://www.tradingview.com/news/business_wire:6a05772a2b171:0-capstone-nasdaq-caps-launches-tephra-ai-software-subsidiary-signs-first-customer-and-targets-20-of-run-rate-ebitda-by-year-end-2027/",
+  "evidence_from": "https://www.businesswirenews.com/news/home/20261229994651/en/Capstone-NASDAQ-CAPS-Launches-Tephra-AI-Software-Subsidiary-Signs-First-Customer-and-Targets-20-of-Run-Rate-EBITDA-by-Year-End-2027"
  }
 }
