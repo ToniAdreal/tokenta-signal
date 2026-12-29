@@ -8300,5 +8300,26 @@
   "credit_name": "TechNode",
   "hero_from": "https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/",
   "evidence_from": "https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/"
+ },
+ "ubtech-yancheng-swarm-intelligence-244-million-yuan-tender-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Robrief",
+  "hero_from": "https://robrief.com/en/articles/ubtech-yancheng-244-million-yuan-data-terminals",
+  "evidence_from": "https://robrief.com/en/articles/ubtech-yancheng-244-million-yuan-data-terminals"
+ },
+ "alibaba-qwen-ces-2027-wearables-booth-24635-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechNode",
+  "hero_from": "https://technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027/",
+  "evidence_from": "https://technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027/"
+ },
+ "hybridapi-yepapi-rebrand-166-endpoints-301-ai-models-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428153/0/en/yepapi-rebrands-as-hybridapi-expanding-its-unified-platform-for-seo-social-media-and-ai-apis.html"
  }
 }
