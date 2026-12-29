@@ -8041,5 +8041,26 @@
   "credit_name": "The Decoder",
   "hero_from": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
   "evidence_from": "https://arxiv.org/abs/2612.35119v1"
+ },
+ "cornell-agent-meltdowns-64-85-percent-routine-errors-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "ScienceDaily / Cornell University",
+  "hero_from": "",
+  "evidence_from": "https://sciencedaily.com/releases/2026/12/261229020623.htm"
+ },
+ "sourcerer-5-8-million-seed-a16z-speedrun-autonomous-supply-chain-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185516-sourcerer-raises-5-8m-seed-to-automate-cross-border-trade/",
+  "evidence_from": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html"
+ },
+ "geekom-four-a10-mega-local-ai-cluster-192gb-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Notebookcheck",
+  "hero_from": "https://www.notebookcheck.net/192-GB-of-RAM-Geekom-launching-powerful-new-mini-PC-with-Ryzen-AI-Max-495.1491231.0.html",
+  "evidence_from": "https://www.prnewswire.com/apac/news-releases/geekom-to-showcase-a-new-era-of-local-ai-at-ces-2027-302975784.html"
  }
 }
