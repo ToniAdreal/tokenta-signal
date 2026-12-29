@@ -8181,5 +8181,26 @@
   "credit_name": "PR Newswire",
   "hero_from": "",
   "evidence_from": "https://www.prnewswire.com/news-releases/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer-electronics-at-ces-2027-302975736.html"
+ },
+ "memomind-memospace-app-store-700-apps-3500-users-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SUPERCRZY",
+  "hero_from": "https://supercrzy.com/news/memomind-one-gets-an-app-store-after-700-developer-apps",
+  "evidence_from": "https://www.prnewswire.com/news-releases/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out-new-memomind-one-update-302975615.html"
+ },
+ "bullfrog-ai-10-depression-targets-top-5-pharma-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "HealthcareQuant",
+  "hero_from": "https://healthcarequant.com/news/bullfrog-ai-top-pharma-mdd-targets-inflammatory-pilot-2026/",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428041/0/en/bullfrog-ai-releases-updated-corporate-presentation-highlighting-commercial-progress-and-2027-growth-strategy.html"
+ },
+ "optimizely-mark-agent-arr-fivefold-70-customers-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SearchLegion",
+  "hero_from": "https://searchlegion.com/news/optimizely-closes-2026-with-virtual-teammates-and-purpose-built-ai-models-for-marketing-52123",
+  "evidence_from": "https://www.prnewswire.com/news-releases/optimizely-closes-2026-with-virtual-teammates-and-purpose-built-ai-models-for-marketing-unveils-2027-predictions-302975864.html"
  }
 }
