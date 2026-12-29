@@ -8482,5 +8482,19 @@
   "credit_name": "Expert.ai",
   "hero_from": "https://www.expert.ai/en/resources/expert-ai-five-global-information-leaders-renew-multi-year-agreements-in-north-america-worth-approximately-e1-6-million",
   "evidence_from": "https://www.expert.ai/en/resources/expert-ai-five-global-information-leaders-renew-multi-year-agreements-in-north-america-worth-approximately-e1-6-million"
+ },
+ "tum-simforge-munich-digital-twin-10000-scenarios-open-release-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SimForge",
+  "hero_from": "https://dev.simforge.ai/news/tum-simforge-munich-open-release",
+  "evidence_from": "https://www.prnewswire.com/news-releases/tum-and-simforge-to-open-source-munich-digital-twin-and-10-000-autonomous-driving-scenarios-built-on-nvidia-open-models-and-libraries-302975808.html"
+ },
+ "wand-ai-acquires-quantillium-50000-companies-financial-data-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185464-wand-acquires-financial-data-firm-quantillium-to-power-ai-finance-agents/",
+  "evidence_from": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html"
  }
 }
