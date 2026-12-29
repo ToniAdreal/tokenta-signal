@@ -7593,5 +7593,26 @@
   "credit_name": "Pedaily",
   "hero_from": "https://news.pedaily.cn/202612/573762.shtml",
   "evidence_from": "https://news.pedaily.cn/202612/573762.shtml"
+ },
+ "wuhan-weijing-3d-nearly-100-million-yuan-series-a-fosun-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185050-3d-measurement-firm-weijing-raises-15m-series-a-led-by-fosun/",
+  "evidence_from": "https://theroboticsmedia.com/article/wuhan-weijing-3d-raises-14m-factory-vision-inspection"
+ },
+ "sakana-ai-nedo-22-billion-yen-physical-ai-world-model-december-25": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/sakana-ai-nedo-22-billion-yen-physical-ai-world-model",
+  "evidence_from": "https://therobotdaily.com/sakana-ai-nedo-22-billion-yen-physical-ai-world-model"
+ },
+ "drimble-1-million-euro-350-million-companies-chatgpt-claude-december-18": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Drimble",
+  "hero_from": "https://drimble.com/en/press/drimble-raises-one-million",
+  "evidence_from": "https://drimble.com/en/press/drimble-raises-one-million"
  }
 }
