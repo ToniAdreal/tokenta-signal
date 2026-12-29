@@ -7551,5 +7551,26 @@
   "credit_name": "Crunchbase News",
   "hero_from": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
   "evidence_from": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"
+ },
+ "x-square-yanjin-maas-wall-oss-1-token-pricing-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/x-square-yanjin-maas-wall-oss-robot-brain-pricing",
+  "evidence_from": "https://therobotdaily.com/x-square-yanjin-maas-wall-oss-robot-brain-pricing"
+ },
+ "unmannd-5-million-seed-accel-fury-counter-drone-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Hindu BusinessLine",
+  "hero_from": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
+  "evidence_from": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
+ },
+ "hangzhou-2-billion-yuan-embodied-intelligence-fund-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/hangzhou-2-billion-yuan-embodied-ai-fund-kuangxing-zinian",
+  "evidence_from": "https://therobotdaily.com/hangzhou-2-billion-yuan-embodied-ai-fund-kuangxing-zinian"
  }
 }
