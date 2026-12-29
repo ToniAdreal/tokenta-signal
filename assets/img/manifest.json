@@ -7614,5 +7614,26 @@
   "credit_name": "Drimble",
   "hero_from": "https://drimble.com/en/press/drimble-raises-one-million",
   "evidence_from": "https://drimble.com/en/press/drimble-raises-one-million"
+ },
+ "boundary-ai-over-100-million-yuan-series-b-plus-evtol-flight-control-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pedaily",
+  "hero_from": "https://news.pedaily.cn/202612/573812.shtml",
+  "evidence_from": "https://news.pedaily.cn/202612/573812.shtml"
+ },
+ "nova-fusion-nova-one-first-plasma-frc-smr-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wedoany",
+  "hero_from": "https://en.wedoany.com/shortnews/562798.html",
+  "evidence_from": "https://www.jiemian.com/article/15499693.html"
+ },
+ "microsoft-copilot-cowork-five-claude-models-no-mai-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Vanoirbeek",
+  "hero_from": "https://www.vanoirbeek.com/en/blog/copilot-cowork-claude-models",
+  "evidence_from": "https://www.vanoirbeek.com/en/blog/copilot-cowork-claude-models"
  }
 }
