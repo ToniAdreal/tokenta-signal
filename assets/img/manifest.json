@@ -8244,5 +8244,26 @@
   "credit_name": "DailyAIBrief",
   "hero_from": "https://dailyaibrief.com/news/fraimic-mini-voice-to-art-e-ink-canvas-NTIqL5eF",
   "evidence_from": "https://www.prnewswire.com/news-releases/fraimic-brings-voice-to-vision-to-the-desk-with-fraimic-mini-debuting-at-ces-2027-302975497.html"
+ },
+ "zilo-one-air-bodymelody-smart-rings-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "PlayDash Media",
+  "hero_from": "https://playdashmedia.com/en/article/zilo-to-unveil-smart-rings-and-inflammation-based-ai-framework-at-ces-2027",
+  "evidence_from": "https://www.prnewswire.com/news-releases/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-rings-at-ces-2027-302975647.html"
+ },
+ "dynamo-software-everest-luminary-agentic-ai-private-markets-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Business Wire",
+  "hero_from": "",
+  "evidence_from": "https://www.businesswirenews.com/news/home/20261229992652/en/Dynamo-Software-Leads-the-Field-in-Independent-Agentic-AI-Assessment-for-Alternative-Assets-Technology"
+ },
+ "netranks-1-2-million-seed-ai-search-visibility-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185104-netranks-raises-1-2m-seed-to-track-brands-in-ai-search/",
+  "evidence_from": "https://www.farklabs.com/netranks-raises-1-2-million-from-fark-labs-future-industries-fund/"
  }
 }
