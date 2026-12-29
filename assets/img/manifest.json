@@ -7908,5 +7908,26 @@
   "credit_name": "Seoul Economic Daily",
   "hero_from": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
   "evidence_from": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces"
+ },
+ "hyundai-wia-carbonsix-sigmakit-physical-ai-uiwang-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/29/hyundai-wia-builds-in-house-physical-ai-for-smart-factory",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/29/hyundai-wia-builds-in-house-physical-ai-for-smart-factory"
+ },
+ "amazon-prime-air-second-kansas-city-hub-missouri-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Daily Overland Park",
+  "hero_from": "https://dailyoverlandpark.com/news/2026-12-29/amazon-drone-leawood",
+  "evidence_from": "https://theroboticsmedia.com/article/amazon-prime-air-kansas-city-missouri-drone-hub"
+ },
+ "devdroid-simba-droid-40-grenade-launcher-codification-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/military/ukraine-simba-droid-grenade-launcher-robot",
+  "evidence_from": "https://interestingengineering.com/military/ukraine-simba-droid-grenade-launcher-robot"
  }
 }
