@@ -7782,5 +7782,26 @@
   "credit_name": "Wowtale",
   "hero_from": "https://en.wowtale.net/2026/12/29/236748/",
   "evidence_from": "https://en.wowtale.net/2026/12/29/236748/"
+ },
+ "compal-ntu-quantum-control-chips-joint-center-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "QubitWire",
+  "hero_from": "https://qubitwire.com/articles/compal-national-taiwan-university-quantum-control-center",
+  "evidence_from": "https://qubitwire.com/articles/compal-national-taiwan-university-quantum-control-center"
+ },
+ "ionq-sp-midcap-400-january-4-2027-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "S&P Dow Jones Indices via Morningstar",
+  "hero_from": "",
+  "evidence_from": "https://www.morningstar.com/news/pr-newswire/20261228ny27208/c-o-r-r-e-c-t-i-o-n-sp-dow-jones-indices"
+ },
+ "amorphous-2-3-million-pre-seed-patient-records-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The AI Insider",
+  "hero_from": "https://theaiinsider.tech/2026/12/29/amorphous-closes-2-3m-funding-round-to-turn-patient-records-into-searchable-data-with-ai/",
+  "evidence_from": "https://theaiinsider.tech/2026/12/29/amorphous-closes-2-3m-funding-round-to-turn-patient-records-into-searchable-data-with-ai/"
  }
 }
