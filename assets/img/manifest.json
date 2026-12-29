@@ -8118,5 +8118,26 @@
   "credit_name": "GitHub",
   "hero_from": "https://github.com/hindsightai/flywheel",
   "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html"
+ },
+ "agmo-4-billion-won-series-a-seamos-tractor-kits-800-japan-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185150-korean-agtech-agmo-raises-2-99m-series-a-for-farm-machine-os/",
+  "evidence_from": "https://www.kspost.biz/en-us/articles/3518"
+ },
+ "ischool-hub71-bright-408000-package-ai-education-abu-dhabi-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wamda",
+  "hero_from": "https://www.wamda.com/2026/12/egyptian-edtech-ischool-secures-fresh-backing-scale-ai-education",
+  "evidence_from": "https://www.wamda.com/2026/12/egyptian-edtech-ischool-secures-fresh-backing-scale-ai-education"
+ },
+ "microip-aqls-fully-integrated-ai-uav-system-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TradingView",
+  "hero_from": "https://www.tradingview.com/news/prnewswire:51977df5106f0:0-microip-and-aqls-inc-to-launch-fully-integrated-ai-uav-system-globally-at-ces-2027/",
+  "evidence_from": "https://www.prnewswire.com/apac/news-releases/microip-and-aqls-inc-to-launch-fully-integrated-ai-uav-system-globally-at-ces-2027-302975954.html"
  }
 }
