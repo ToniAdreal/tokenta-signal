@@ -7278,5 +7278,26 @@
   "credit_name": "Tested Intelligence",
   "hero_from": "https://testedintelligence.com/ai-researchers-sworn-declarations-safety-standards/",
   "evidence_from": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+ },
+ "inclusionai-duo-v12-weights-three-hour-session-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub / inclusionAI",
+  "hero_from": "https://github.com/inclusionAI/Duo",
+  "evidence_from": "https://github.com/inclusionAI/Duo"
+ },
+ "vllm-semantic-router-mobius-1-flash-decision-model-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "vLLM Semantic Router",
+  "hero_from": "https://vllm-sr.ai/blog/mobius-1-flash",
+  "evidence_from": "https://vllm-sr.ai/blog/mobius-1-flash"
+ },
+ "ant-digital-dt-ocr-10-08b-omnidocbench-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub / ant-research",
+  "hero_from": "https://github.com/ant-research/DT-OCR",
+  "evidence_from": "https://github.com/ant-research/DT-OCR"
  }
 }
