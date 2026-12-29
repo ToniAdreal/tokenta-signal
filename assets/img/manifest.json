@@ -7635,5 +7635,26 @@
   "credit_name": "Vanoirbeek",
   "hero_from": "https://www.vanoirbeek.com/en/blog/copilot-cowork-claude-models",
   "evidence_from": "https://www.vanoirbeek.com/en/blog/copilot-cowork-claude-models"
+ },
+ "startview-pre-series-a-new-paradigm-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wowtale",
+  "hero_from": "https://en.wowtale.net/2026/12/29/236736/",
+  "evidence_from": "https://en.wowtale.net/2026/12/29/236736/"
+ },
+ "memkee-mind-family-agent-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wedbush",
+  "hero_from": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-12-28-your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/28/3427820/0/en/your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027.html"
+ },
+ "ff-eai-robotics-ces-2027-quadruped-san-bernardino-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "robotics.world",
+  "hero_from": "https://robotics.world/news/ffr-san-bernardino-robot-factory-pilot-production",
+  "evidence_from": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-ces-2027-product-debuts-landmark-education/"
  }
 }
