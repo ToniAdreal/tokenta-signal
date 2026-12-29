@@ -7572,5 +7572,26 @@
   "credit_name": "The Robot Daily",
   "hero_from": "https://therobotdaily.com/hangzhou-2-billion-yuan-embodied-ai-fund-kuangxing-zinian",
   "evidence_from": "https://therobotdaily.com/hangzhou-2-billion-yuan-embodied-ai-fund-kuangxing-zinian"
+ },
+ "japan-gennai-foundation-model-tender-weights-offline-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AIciety",
+  "hero_from": "https://aiciety.net/japan-digital-agency-gennai-sovereign-foundation-model-tender-weights-offline/",
+  "evidence_from": "https://aiciety.net/japan-digital-agency-gennai-sovereign-foundation-model-tender-weights-offline/"
+ },
+ "apollo-us-ai-compute-quintuple-2028-74-million-h100e-years-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Apollo",
+  "hero_from": "https://www.apollo.com/institutional/insights-news/insights/daily-spark",
+  "evidence_from": "https://www.apollo.com/institutional/insights-news/insights/daily-spark"
+ },
+ "yiru-jingzhi-tens-of-millions-yuan-pre-a-urology-puncture-robot-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pedaily",
+  "hero_from": "https://news.pedaily.cn/202612/573762.shtml",
+  "evidence_from": "https://news.pedaily.cn/202612/573762.shtml"
  }
 }
