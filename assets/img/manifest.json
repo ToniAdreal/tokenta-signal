@@ -7299,5 +7299,26 @@
   "credit_name": "GitHub / ant-research",
   "hero_from": "https://github.com/ant-research/DT-OCR",
   "evidence_from": "https://github.com/ant-research/DT-OCR"
+ },
+ "sie-information-huawei-ascend-dimak-manufacturing-computing-center-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Tech in Asia",
+  "hero_from": "",
+  "evidence_from": "https://www.techinasia.com/news/huawei-expands-industrial-ai-pact-software-firm-sie"
+ },
+ "nvidia-c-radiov5-b-86m-vision-backbone-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/nvidia/C-RADIOv5-B",
+  "evidence_from": "https://huggingface.co/nvidia/C-RADIOv5-B"
+ },
+ "nvidia-nemotron-flagship-2-trillion-100b-active-later-2027-grigorev": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OfficeChai",
+  "hero_from": "https://officechai.com/ai/nvidia-to-release-a-2-trillion-parameter-flagship-nemotron-model-next-year-reveals-researcher/",
+  "evidence_from": "https://officechai.com/ai/nvidia-to-release-a-2-trillion-parameter-flagship-nemotron-model-next-year-reveals-researcher/"
  }
 }
