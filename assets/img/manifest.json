@@ -8321,5 +8321,26 @@
   "credit_name": "GlobeNewswire",
   "hero_from": "",
   "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428153/0/en/yepapi-rebrands-as-hybridapi-expanding-its-unified-platform-for-seo-social-media-and-ai-apis.html"
+ },
+ "vzmore-ax9-max-gen-2-lpcamm2-8533-mini-pc-ces-2027-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Notebookcheck",
+  "hero_from": "https://www.notebookcheck.net/Vzmore-AX9-Max-Gen-2-brings-replaceable-8-533-MT-s-memory-to-0-8-litre-mini-PC.1490479.0.html",
+  "evidence_from": "https://www.notebookcheck.net/Vzmore-AX9-Max-Gen-2-brings-replaceable-8-533-MT-s-memory-to-0-8-litre-mini-PC.1490479.0.html"
+ },
+ "testmu-embody-runners-github-actions-linux-macos-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TestMu AI",
+  "hero_from": "https://www.testmuai.com/blog/introducing-testmu-embody-runners/",
+  "evidence_from": "https://www.morningstar.com/news/pr-newswire/20261229io27414/testmu-ai-introduces-testmu-embody-runners-to-run-github-actions-workflows-on-linux-and-macos"
+ },
+ "tencent-cloud-sanmu-xingan-post-quantum-cryptography-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Jin10",
+  "hero_from": "",
+  "evidence_from": "https://flash.jin10.com/detail/20261229165219291800"
  }
 }
