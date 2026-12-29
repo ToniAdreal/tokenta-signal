@@ -8020,5 +8020,26 @@
   "credit_name": "AI Samosa",
   "hero_from": "https://aisamosa.com/news/israel-launches-quantum-sandbox-for-financial-technology-pilots/",
   "evidence_from": "https://innovationisrael.org.il/en/press_release/quantum-cryptography-pilot/"
+ },
+ "rein-security-amazon-health-ai-58-tools-plain-english-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "America Tech Daily",
+  "hero_from": "https://americatechdaily.com/2026/12/amazon-health-ai-researchers-plain-english-prompts",
+  "evidence_from": "https://chipdispatch.com/articles/amazon-health-ai-assistant-exposed-58-internal-tools-to-plain-english-prompts"
+ },
+ "roboscience-dodopod-free-robot-skill-platform-so-arm-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "e/acc",
+  "hero_from": "https://e-acc.ai/story/0b9ca519-9ab8-451f-b972-ee02dc56403f",
+  "evidence_from": "https://chinaonchina.com/article/roboscience-unveils-dodopod-everyone-can-create-new-ways-to-play-with-robots"
+ },
+ "senior-swe-bench-vague-prompts-34-6-percent-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Decoder",
+  "hero_from": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+  "evidence_from": "https://arxiv.org/abs/2612.35119v1"
  }
 }
