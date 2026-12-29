@@ -7530,5 +7530,26 @@
   "credit_name": "OfficeChai",
   "hero_from": "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
   "evidence_from": "https://polylog.news/ai/2026-12-29/foldseek-creator-challenges-anthropic-over-enzyme-patent-fil"
+ },
+ "lg-innotek-40-physical-ai-products-ces-2027-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "LG Innotek",
+  "hero_from": "",
+  "evidence_from": "https://m.lg.co.kr/media/release/30944"
+ },
+ "aniai-15-million-series-a-di-dongil-alpha-grill-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html"
+ },
+ "crunchbase-2026-startup-funding-800-billion-ai-600-billion-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Crunchbase News",
+  "hero_from": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+  "evidence_from": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"
  }
 }
