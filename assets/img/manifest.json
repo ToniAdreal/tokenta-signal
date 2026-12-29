@@ -8405,5 +8405,26 @@
   "credit_name": "House Energy and Commerce Committee Democrats",
   "hero_from": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
   "evidence_from": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+ },
+ "velocity-ai-velocity-sensor-ve-coach-249-99-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Footwear Magazine",
+  "hero_from": "https://footwearmagazine.com/velocity-ai-strength-training-sensor-ve-coach-ces-2027/",
+  "evidence_from": "https://www.prnewswire.com/news-releases/navy-seal-veteran-launches-velocity-ai-at-ces-the-first-dedicated-strength-training-wearable-and-ai-coaching-platform-302975449.html"
+ },
+ "thedex-cresivus-growth-investment-sayam-bagade-board-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Daily AI Brief",
+  "hero_from": "https://dailyaibrief.com/news/cresivus-invests-thedex-ai-agent-security-MaYGPh94",
+  "evidence_from": "https://www.prnewswire.com/news-releases/cresivus-investment-llc-invests-in-thedex-inc-a-silicon-valley-based-ai-native-security-platform-302975620.html"
+ },
+ "acrobiosystems-bioseedin-design-to-deal-ai-protein-challenge-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Daily AI Brief",
+  "hero_from": "https://dailyaibrief.com/news/acrobiosystems-global-ai-protein-drug-design-challenge-7ecVunCW",
+  "evidence_from": "https://www.morningstar.com/news/pr-newswire/20261228cn26846/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge"
  }
 }
