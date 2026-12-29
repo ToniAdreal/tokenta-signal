@@ -7362,5 +7362,26 @@
   "credit_name": "The Robot Daily",
   "hero_from": "https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3",
   "evidence_from": "https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3"
+ },
+ "ai2-robotics-alphabrain-2-open-source-hour-memory-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Pulse",
+  "hero_from": "https://ai.zhiliao168.com/en/article/2026/12/ai2-robotics-alphabrain-2-open-source-hour-scale-memory/",
+  "evidence_from": "https://news.ikanchai.com/2026/1229/675812.shtml"
+ },
+ "kyle-edelberg-figure-chief-engineer-amazon-chief-robotics-officer-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Humanoids Daily",
+  "hero_from": "https://www.humanoidsdaily.com/news/kyle-edelberg-figure-amazon-chief-robotics-officer",
+  "evidence_from": "https://www.humanoidsdaily.com/news/kyle-edelberg-figure-amazon-chief-robotics-officer"
+ },
+ "nanotrix-several-hundred-million-yuan-pre-a-inference-chips-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI NewsCove",
+  "hero_from": "https://ainewscove.com/news/21812/",
+  "evidence_from": "https://ainewscove.com/news/21812/"
  }
 }
