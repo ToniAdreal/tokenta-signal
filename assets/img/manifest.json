@@ -7488,5 +7488,26 @@
   "credit_name": "IT Home",
   "hero_from": "",
   "evidence_from": "https://www.ithome.com/1/049/009.htm"
+ },
+ "figurobot-lingtong-nearly-100-million-yuan-pre-a-miniature-humanoids-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Dealroom",
+  "hero_from": "https://dealroom.co/news/185051-lingtong-raises-15m-pre-a-for-desktop-humanoid-robots/",
+  "evidence_from": "https://theroboticsmedia.com/article/figurobot-lingtong-robot-raises-14m-pre-a-factory"
+ },
+ "meta-stem-fission-mit-open-source-music-separation-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub / Meta Research",
+  "hero_from": "https://github.com/facebookresearch/stem-fission",
+  "evidence_from": "https://github.com/facebookresearch/stem-fission"
+ },
+ "hugging-face-diffusers-0440-ideogram-serve-quantization-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub / Hugging Face",
+  "hero_from": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+  "evidence_from": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0"
  }
 }
