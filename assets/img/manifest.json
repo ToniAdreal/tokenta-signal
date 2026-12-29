@@ -7866,5 +7866,26 @@
   "credit_name": "Munters",
   "hero_from": "",
   "evidence_from": "https://www.munters.com/en-tr/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7"
+ },
+ "korea-nis-autonomous-hacking-ai-9-3-trillion-won-north-korea-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Reuters via The Straits Times",
+  "hero_from": "https://newsportal24.info/news/593899/seoul-says-north-korean-hackers-stole-6-9b-from-digital-asset-companies-in-2026",
+  "evidence_from": "https://en.sedaily.com/politics/2026/12/29/north-korea-stole-record-93-trillion-won-in-crypto-this"
+ },
+ "china-mps-ai-hackers-bank-enterprise-direct-link-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Cnyes",
+  "hero_from": "https://news.cnyes.com/news/id/6708218",
+  "evidence_from": "https://finance.sina.cn/2026-12-29/detail-inkfuvvn1892463.d.html"
+ },
+ "deepin-27-agent-os-chatgpt-claude-mcp-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Pulse",
+  "hero_from": "https://ai.zhiliao168.com/en/article/2026/12/deepin-27-agent-os-open-context-to-chatgpt-claude-workbuddy/",
+  "evidence_from": "https://ai.zhiliao168.com/en/article/2026/12/deepin-27-agent-os-open-context-to-chatgpt-claude-workbuddy/"
  }
 }
