@@ -7341,5 +7341,26 @@
   "credit_name": "EEPW",
   "hero_from": "https://www.eepw.com.cn/article/202612/485603.htm",
   "evidence_from": "https://www.ithome.com/1/048/967.htm"
+ },
+ "agibot-nora-embodied-idol-debut-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "IT Home",
+  "hero_from": "",
+  "evidence_from": "https://www.ithome.com/1/048/237.htm"
+ },
+ "openai-agents-python-sdk-native-skills-plugins-pr-7007": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub",
+  "hero_from": "https://github.com/openai/openai-agents-python/pull/7007",
+  "evidence_from": "https://github.com/openai/openai-agents-python/pull/7007"
+ },
+ "ubtech-5000th-industrial-humanoid-walker-s3-december-26": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3",
+  "evidence_from": "https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3"
  }
 }
