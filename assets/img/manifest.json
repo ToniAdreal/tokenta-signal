@@ -8223,5 +8223,26 @@
   "credit_name": "Maker News",
   "hero_from": "https://vertical-news.pdszxh.workers.dev/article/neuralis-self-hosted-agent-os-public-beta",
   "evidence_from": "https://vertical-news.pdszxh.workers.dev/article/neuralis-self-hosted-agent-os-public-beta"
+ },
+ "mayflower-specialty-ai-liability-funding-clocktower-antler-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Business Wire",
+  "hero_from": "",
+  "evidence_from": "https://www.businesswirenews.com/news/home/20261229081928/en/Mayflower-Specialty-Raises-Funding-From-Clocktower-Ventures-and-Antler-to-Insure-Companies-Using-AI"
+ },
+ "everli-autonomous-grocery-ai-agents-mcp-ucp-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428068/0/en/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents.html"
+ },
+ "fraimic-mini-voice-e-ink-canvas-199-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DailyAIBrief",
+  "hero_from": "https://dailyaibrief.com/news/fraimic-mini-voice-to-art-e-ink-canvas-NTIqL5eF",
+  "evidence_from": "https://www.prnewswire.com/news-releases/fraimic-brings-voice-to-vision-to-the-desk-with-fraimic-mini-debuting-at-ces-2027-302975497.html"
  }
 }
