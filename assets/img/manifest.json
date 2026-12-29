@@ -8440,5 +8440,19 @@
   "credit_name": "robotics.world",
   "hero_from": "https://robotics.world/news/ffr-san-bernardino-robot-factory-pilot-production",
   "evidence_from": "https://www.businesswire.com/news/home/20261228650361/en/Faraday-Future-Announces-FFR-is-Accelerating-Its-Embodied-AI-Ecosystem-with-CES-2027-Product-Debuts-Landmark-Education-Partnership-and-U.S.-Factory-Pilot-Production-FFAI-Advances-Strategic-Discussions-with-Major-Companies"
+ },
+ "bytedance-seedworld-programmable-world-model-preview-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BlockBeats",
+  "hero_from": "https://en.theblockbeats.news/flash/385283",
+  "evidence_from": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+ },
+ "ihuman-q3-2026-revenue-192-3-million-net-loss-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "EarningsQuant",
+  "hero_from": "https://earningsquant.com/news/ihuman-swings-to-a-q3-loss-as-revenue-falls-12-and-users-drop-18/",
+  "evidence_from": "https://www.prnewswire.com/news-releases/ihuman-inc-announces-third-quarter-2026-unaudited-financial-results-302975771.html"
  }
 }
