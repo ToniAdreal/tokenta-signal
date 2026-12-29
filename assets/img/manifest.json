@@ -7446,5 +7446,26 @@
   "credit_name": "AgriTech Tomorrow",
   "hero_from": "https://agritechtomorrow.com/news/2026/12/28/maimai-359m-series-a-for-ai-farming",
   "evidence_from": "https://agritechtomorrow.com/news/2026/12/28/maimai-359m-series-a-for-ai-farming"
+ },
+ "shanghai-mosu-shencheng-850-billion-yuan-2028-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Yicai",
+  "hero_from": "",
+  "evidence_from": "https://www.yicai.com/news/103511479.html"
+ },
+ "cxmt-removed-pentagon-1260h-list-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BusinessWorld / Reuters",
+  "hero_from": "https://bworldonline.com/technology/2026/12/29/803735/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows/",
+  "evidence_from": "https://bworldonline.com/technology/2026/12/29/803735/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows/"
+ },
+ "yaoxin-micro-hong-kong-ipo-debut-open-100-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Pulse",
+  "hero_from": "https://ai.zhiliao168.com/en/article/2026/12/yaoxinwei-09875-hk-ipo-debut-3371x-retail/",
+  "evidence_from": "https://ai.zhiliao168.com/en/article/2026/12/yaoxinwei-09875-hk-ipo-debut-3371x-retail/"
  }
 }
