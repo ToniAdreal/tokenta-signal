@@ -7320,5 +7320,26 @@
   "credit_name": "OfficeChai",
   "hero_from": "https://officechai.com/ai/nvidia-to-release-a-2-trillion-parameter-flagship-nemotron-model-next-year-reveals-researcher/",
   "evidence_from": "https://officechai.com/ai/nvidia-to-release-a-2-trillion-parameter-flagship-nemotron-model-next-year-reveals-researcher/"
+ },
+ "xiaomi-hust-uspace-4b-streaming-3d-33ms-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "FramesField",
+  "hero_from": "https://framesfield.com/wire/2026-12-28-uspace-streaming-3d-depth-pose-mllm-license-catch",
+  "evidence_from": "https://chipdispatch.com/articles/xiaomi-hust-unveil-uspace-4b-streaming-3d-vision-at-33-ms-per-frame"
+ },
+ "deepseek-56-25pct-openrouter-weekly-tokens-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TokenPost",
+  "hero_from": "https://www.tokenpost.com/news/technology/82805",
+  "evidence_from": "https://www.tokenpost.com/news/technology/82805"
+ },
+ "moore-threads-musa-6-windows-wsl-mdc-2026-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "EEPW",
+  "hero_from": "https://www.eepw.com.cn/article/202612/485603.htm",
+  "evidence_from": "https://www.ithome.com/1/048/967.htm"
  }
 }
