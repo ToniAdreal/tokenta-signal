@@ -7761,5 +7761,26 @@
   "credit_name": "Wowtale",
   "hero_from": "https://en.wowtale.net/2026/12/29/236738/",
   "evidence_from": "https://en.wowtale.net/2026/12/29/236738/"
+ },
+ "uk-fca-never-share-banking-passwords-ai-agents-1-in-8-invest-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "FCA",
+  "hero_from": "",
+  "evidence_from": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+ },
+ "coforge-agentic-state-product-rollout-nexa-nuuron-insurers-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Express Computer",
+  "hero_from": "https://www.expresscomputer.in/news/coforge-launches-agentic-ai-solution-to-accelerate-insurance-market-rollouts/142917/",
+  "evidence_from": "https://cxotoday.com/media-coverage/coforge-launches-agentic-state-and-product-rollout-to-help-insurers-turn-new-markets-into-revenue-faster/"
+ },
+ "aidall-1-billion-won-mysc-pnv-visual-reflex-bedivere-guide-robot-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wowtale",
+  "hero_from": "https://en.wowtale.net/2026/12/29/236748/",
+  "evidence_from": "https://en.wowtale.net/2026/12/29/236748/"
  }
 }
