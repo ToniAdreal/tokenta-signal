@@ -8384,5 +8384,26 @@
   "credit_name": "Notebookcheck",
   "hero_from": "https://www.notebookcheck.net/New-pocket-sized-5G-AI-device-with-4-inch-display-and-99-g-weight-set-to-launch.1489689.0.html",
   "evidence_from": "https://www.notebookcheck.net/New-pocket-sized-5G-AI-device-with-4-inch-display-and-99-g-weight-set-to-launch.1489689.0.html"
+ },
+ "google-gemini-4-hydrogen-carbon-code-stolen-christmas-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "9to5Google",
+  "hero_from": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+  "evidence_from": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+ },
+ "tipsy-chat-30-million-round-1-billion-valuation-apple-removal-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Citing Company",
+  "hero_from": "https://thecitingcompany.com/news/tipsy-chat-30-million-1-billion-valuation-apple-removal",
+  "evidence_from": "https://thecitingcompany.com/news/tipsy-chat-30-million-1-billion-valuation-apple-removal"
+ },
+ "house-energy-commerce-february-9-hearing-five-ai-ceos-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "House Energy and Commerce Committee Democrats",
+  "hero_from": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+  "evidence_from": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
  }
 }
