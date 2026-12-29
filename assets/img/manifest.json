@@ -7887,5 +7887,26 @@
   "credit_name": "AI Pulse",
   "hero_from": "https://ai.zhiliao168.com/en/article/2026/12/deepin-27-agent-os-open-context-to-chatgpt-claude-workbuddy/",
   "evidence_from": "https://ai.zhiliao168.com/en/article/2026/12/deepin-27-agent-os-open-context-to-chatgpt-claude-workbuddy/"
+ },
+ "dexmal-dm1-flash-5b-apache-robot-model-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub / Dexmal",
+  "hero_from": "https://github.com/dexmal/opendm",
+  "evidence_from": "https://github.com/dexmal/opendm"
+ },
+ "epoch-ai-december-cve-19637-vulnerabilities-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Epoch AI",
+  "hero_from": "https://epoch.ai/data/cve",
+  "evidence_from": "https://epoch.ai/data/cve"
+ },
+ "samsung-sds-robot-orchestration-platform-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/29/samsung-sds-to-unveil-robot-orchestration-platform-at-ces"
  }
 }
