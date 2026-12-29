@@ -7929,5 +7929,19 @@
   "credit_name": "Interesting Engineering",
   "hero_from": "https://interestingengineering.com/military/ukraine-simba-droid-grenade-launcher-robot",
   "evidence_from": "https://interestingengineering.com/military/ukraine-simba-droid-grenade-launcher-robot"
+ },
+ "rigetti-108-qubit-cepheus-c-dac-bengaluru-acceptance-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Quantum Zeitgeist",
+  "hero_from": "https://quantumzeitgeist.com/rigetti-computing-installs-108-qubit-quantum/",
+  "evidence_from": "https://www.morningstar.com/news/globe-newswire/9902685/rigetti-deploys-indias-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac"
+ },
+ "sealsq-150-million-2027-made-in-usa-sealquantum-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SEALSQ",
+  "hero_from": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy",
+  "evidence_from": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy"
  }
 }
