@@ -8496,5 +8496,19 @@
   "credit_name": "Dealroom",
   "hero_from": "https://dealroom.co/news/185464-wand-acquires-financial-data-firm-quantillium-to-power-ai-finance-agents/",
   "evidence_from": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html"
+ },
+ "wolters-kluwer-completes-agilemd-acquisition-100-million-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428170/0/en/wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd.html"
+ },
+ "chipmos-jtron-227-8-million-private-placement-7-74-percent-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.prnewswire.com/news-releases/chipmos-announces-participation-in-jtron-technologys-private-placement-as-semiconductor-test-demand-outpaces-capacity-302975694.html"
  }
 }
