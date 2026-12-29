@@ -8454,5 +8454,19 @@
   "credit_name": "EarningsQuant",
   "hero_from": "https://earningsquant.com/news/ihuman-swings-to-a-q3-loss-as-revenue-falls-12-and-users-drop-18/",
   "evidence_from": "https://www.prnewswire.com/news-releases/ihuman-inc-announces-third-quarter-2026-unaudited-financial-results-302975771.html"
+ },
+ "spacex-lunarlink-605-satellite-moon-network-fcc-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Virginia Business",
+  "hero_from": "https://virginiabusiness.com/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-moon-network/",
+  "evidence_from": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
+ },
+ "anthropic-cipher-barber-lake-5-2-billion-second-decade-lease-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BigGo Finance",
+  "hero_from": "https://finance.biggo.com/news/5053c525-bd79-4a44-ac4c-e03882fb556b",
+  "evidence_from": "https://www.sumtok.com/en/news/anthropic-reported-direct-tenant-cipher-barber-lake-second-decade-lease"
  }
 }
