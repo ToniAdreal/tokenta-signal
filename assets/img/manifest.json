@@ -8083,5 +8083,26 @@
   "credit_name": "Dealroom",
   "hero_from": "https://dealroom.co/news/185167-maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming/",
   "evidence_from": "https://dealroom.co/news/185167-maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming/"
+ },
+ "aws-bedrock-managed-agents-openai-codex-harness-preview-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Spectrum Web",
+  "hero_from": "https://www.spectrumweb.co/news/aws-bedrock-managed-agents-openai-codex-harness",
+  "evidence_from": "https://www.spectrumweb.co/news/aws-bedrock-managed-agents-openai-codex-harness"
+ },
+ "china-draft-ai-law-first-reading-81-articles-npc-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "SCIO / Xinhua",
+  "hero_from": "http://english.scio.gov.cn/chinavoices/2026-12/29/content_118832102.html",
+  "evidence_from": "http://english.scio.gov.cn/chinavoices/2026-12/29/content_118832102.html"
+ },
+ "south-korea-3-millionth-patent-rebellions-neural-processing-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Korea JoongAng Daily",
+  "hero_from": "https://www.koreajoongangdaily.com/business/prime-minister-marks-koreas-3-millionth-patent-with-vow-to-properly-compensate-intellectual-property-rights/13039879",
+  "evidence_from": "https://www.koreajoongangdaily.com/business/prime-minister-marks-koreas-3-millionth-patent-with-vow-to-properly-compensate-intellectual-property-rights/13039879"
  }
 }
