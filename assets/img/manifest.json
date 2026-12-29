@@ -8510,5 +8510,26 @@
   "credit_name": "PR Newswire",
   "hero_from": "",
   "evidence_from": "https://www.prnewswire.com/news-releases/chipmos-announces-participation-in-jtron-technologys-private-placement-as-semiconductor-test-demand-outpaces-capacity-302975694.html"
+ },
+ "hypervisualai-siliconarts-neowine-gpnpu-flint-64-tops-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wccftech",
+  "hero_from": "https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-gpnpu-hybrid-ai-chip-cuts-memory-traffic-by-99-6-using-opencl/",
+  "evidence_from": "https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-gpnpu-hybrid-ai-chip-cuts-memory-traffic-by-99-6-using-opencl/"
+ },
+ "sand-ai-magi-2-482b-open-weights-965gb-noncommercial-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Model Atlas",
+  "hero_from": "https://themodelatlas.com/blog/magi-2-open-weights-explained/",
+  "evidence_from": "https://themodelatlas.com/blog/magi-2-open-weights-explained/"
+ },
+ "nvidia-kinahan-cartel-100000-bribe-allegation-investigation-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TMCnet",
+  "hero_from": "https://insight.tmcnet.com/insight/100000-bribe-claim-puts-nvidia-ai-chip-supply-under-scrutiny-3c8508",
+  "evidence_from": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b"
  }
 }
