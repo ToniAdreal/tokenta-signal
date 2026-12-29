@@ -8475,5 +8475,12 @@
   "credit_name": "Robotics World",
   "hero_from": "https://robotics.world/news/1x-neo-deliveries-friends-family-developers-2027",
   "evidence_from": "https://www.1x.tech/discover/1x-delivery-update"
+ },
+ "expert-ai-five-information-leaders-renew-1-6-million-euro-north-america-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Expert.ai",
+  "hero_from": "https://www.expert.ai/en/resources/expert-ai-five-global-information-leaders-renew-multi-year-agreements-in-north-america-worth-approximately-e1-6-million",
+  "evidence_from": "https://www.expert.ai/en/resources/expert-ai-five-global-information-leaders-renew-multi-year-agreements-in-north-america-worth-approximately-e1-6-million"
  }
 }
