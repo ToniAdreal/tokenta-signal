@@ -7803,5 +7803,26 @@
   "credit_name": "The AI Insider",
   "hero_from": "https://theaiinsider.tech/2026/12/29/amorphous-closes-2-3m-funding-round-to-turn-patient-records-into-searchable-data-with-ai/",
   "evidence_from": "https://theaiinsider.tech/2026/12/29/amorphous-closes-2-3m-funding-round-to-turn-patient-records-into-searchable-data-with-ai/"
+ },
+ "rysen-robotics-new-dexterous-hand-ces-2027-apex-mass-production-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/28/3427801/0/en/rysen-robotics-to-showcase-a-new-dexterous-robotic-hand-at-ces-2027.html"
+ },
+ "korea-growth-fund-20-billion-won-mangoboost-first-overseas-founder-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "KED Global",
+  "hero_from": "https://www.kedglobal.com/venture-capital/newsView/ked202612290018",
+  "evidence_from": "https://www.kedglobal.com/venture-capital/newsView/ked202612290018"
+ },
+ "koramco-240mw-4-trillion-won-chuncheon-ai-data-center-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Industrial Gemba",
+  "hero_from": "https://industrialgemba.com/koramco-consortium-to-develop-240-mw-ai-data-centre-complex-in-chuncheon/",
+  "evidence_from": "https://industrialgemba.com/koramco-consortium-to-develop-240-mw-ai-data-centre-complex-in-chuncheon/"
  }
 }
