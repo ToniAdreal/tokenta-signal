@@ -7257,5 +7257,26 @@
   "credit_name": "Momenta Media",
   "hero_from": "https://www.momenta.media/article/headline-turingq-says-its-software-cut-the-cost-of-running-an-ai-model-by-20-in-tests",
   "evidence_from": "https://www.ithome.com/1/048/766.htm"
+ },
+ "robbyant-ant-lingbo-6-billion-yuan-series-a-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Yicai",
+  "hero_from": "",
+  "evidence_from": "https://www.yicai.com/brief/103511216.html"
+ },
+ "openjiuwen-jiuwenrouter-two-routing-leaderboards-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AccessPath",
+  "hero_from": "https://accesspath.com/ai-models/jiuwenrouter-66-5-my71tdl7se87",
+  "evidence_from": "https://aiforefront.cn/article/cn-qbitai-519915"
+ },
+ "reuters-seven-sworn-declarations-safety-standards-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Tested Intelligence",
+  "hero_from": "https://testedintelligence.com/ai-researchers-sworn-declarations-safety-standards/",
+  "evidence_from": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
  }
 }
