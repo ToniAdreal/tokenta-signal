@@ -8342,5 +8342,26 @@
   "credit_name": "Jin10",
   "hero_from": "",
   "evidence_from": "https://flash.jin10.com/detail/20261229165219291800"
+ },
+ "zeroth-m1-5000-unit-mass-production-delivery-suzhou-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "IT Home",
+  "hero_from": "",
+  "evidence_from": "https://www.ithome.com/1/049/430.htm"
+ },
+ "atomathic-aidar-aisir-radar-validated-nvidia-drive-agx-thor-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Newswire",
+  "hero_from": "https://www.newswire.com/newsroom/en/clean-technology/atomathic-aidar-and-aisir-for-radar-validated-on-nvidia-drive-agx-thor-1566345",
+  "evidence_from": "https://www.morningstar.com/news/accesswire/1566345msn/atomathic-aidar-and-aisir-for-radar-validated-on-nvidia-drive-agx-thor"
+ },
+ "radxa-mcduck-open-source-biped-kit-2499-yuan-preorders-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Logic Foundry",
+  "hero_from": "https://logicfoundry.app/2026/12/29/radxa-opens-%c2%a52499-preorders-for-mcduck-an-open-source-biped-with-a-printable-body/",
+  "evidence_from": "https://logicfoundry.app/2026/12/29/radxa-opens-%c2%a52499-preorders-for-mcduck-an-open-source-biped-with-a-printable-body/"
  }
 }
