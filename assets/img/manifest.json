@@ -7656,5 +7656,26 @@
   "credit_name": "robotics.world",
   "hero_from": "https://robotics.world/news/ffr-san-bernardino-robot-factory-pilot-production",
   "evidence_from": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-ces-2027-product-debuts-landmark-education/"
+ },
+ "kakao-hearts-closed-beta-kakaotalk-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Growth Engineer",
+  "hero_from": "https://growthengineer.ai/news/kakao-opens-hearts-ai-agent-beta-inside-kakaotalk",
+  "evidence_from": "https://aiincontext.com/articles/kakao-opens-closed-beta-for-hearts-ai-agent-inside-kakaotalk"
+ },
+ "lt-ltn-compute-nvidia-gigawatt-ai-factory-india-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Inc42",
+  "hero_from": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+  "evidence_from": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/"
+ },
+ "idf-robotics-autonomy-depth-branch-million-drones-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robotics Media",
+  "hero_from": "https://theroboticsmedia.com/article/idf-robotics-autonomy-depth-branch-drones-ground-robots",
+  "evidence_from": "https://theroboticsmedia.com/article/idf-robotics-autonomy-depth-branch-drones-ground-robots"
  }
 }
