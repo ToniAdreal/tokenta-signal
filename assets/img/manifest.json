@@ -8160,5 +8160,26 @@
   "credit_name": "ServiceTitan",
   "hero_from": "",
   "evidence_from": "https://www.servicetitan.com/press/davis-air-conditioning-and-heating-servicetitan-max"
+ },
+ "ant-lingguang-10-million-delegated-tasks-60-days-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GPTOnline",
+  "hero_from": "https://gptonline.ai/lingguang-delegated-tasks-10-million-ant-group/",
+  "evidence_from": "https://www.businesswire.com/news/home/20261229134301/en/Ant-Groups-Personal-AI-Assistant-Lingguang-Surpasses-10-Million-Delegated-Tasks-in-60-Days"
+ },
+ "quanome-64-gpu-servers-two-data-centers-300-million-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wall Street Navigator",
+  "hero_from": "https://wallstreetnavigator.com/news/quanome-plans-two-data-center-sites-for-300-million-ai-pipeline-what-it-means-for-qnme",
+  "evidence_from": "https://www.financialcontent.com/article/gnwcq-2026-12-29-quanome-advances-plans-for-scalable-multi-site-data-center-access-in-florida-and-massachusetts-to-support-over-300-million-in-contracted-and-proposed-ai-computing-demand"
+ },
+ "uascent-ces-2027-debut-marsgate-20-million-devices-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.prnewswire.com/news-releases/uascent-to-showcase-end-to-end-ai-and-iot-solutions-for-consumer-electronics-at-ces-2027-302975736.html"
  }
 }
