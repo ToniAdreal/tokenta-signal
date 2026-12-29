@@ -8426,5 +8426,19 @@
   "credit_name": "Daily AI Brief",
   "hero_from": "https://dailyaibrief.com/news/acrobiosystems-global-ai-protein-drug-design-challenge-7ecVunCW",
   "evidence_from": "https://www.morningstar.com/news/pr-newswire/20261228cn26846/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge"
+ },
+ "google-tpu-output-match-nvidia-meta-crux-lease-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechInBrief",
+  "hero_from": "https://techinbrief.com/news/nvidia-customers-google-tpu-meta-crux-2027-lease/",
+  "evidence_from": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+ },
+ "faraday-future-san-bernardino-robot-pilot-production-10000-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "robotics.world",
+  "hero_from": "https://robotics.world/news/ffr-san-bernardino-robot-factory-pilot-production",
+  "evidence_from": "https://www.businesswire.com/news/home/20261228650361/en/Faraday-Future-Announces-FFR-is-Accelerating-Its-Embodied-AI-Ecosystem-with-CES-2027-Product-Debuts-Landmark-Education-Partnership-and-U.S.-Factory-Pilot-Production-FFAI-Advances-Strategic-Discussions-with-Major-Companies"
  }
 }
