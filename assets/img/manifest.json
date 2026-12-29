@@ -8104,5 +8104,19 @@
   "credit_name": "Korea JoongAng Daily",
   "hero_from": "https://www.koreajoongangdaily.com/business/prime-minister-marks-koreas-3-millionth-patent-with-vow-to-properly-compensate-intellectual-property-rights/13039879",
   "evidence_from": "https://www.koreajoongangdaily.com/business/prime-minister-marks-koreas-3-millionth-patent-with-vow-to-properly-compensate-intellectual-property-rights/13039879"
+ },
+ "firefly-solux-lunar-outpost-pegasus-artemis-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Firefly Aerospace",
+  "hero_from": "https://fireflyspace.com/news/fireflys-solux-vision-system-selected-by-lunar-outpost-for-the-pegasus-lunar-terrain-vehicle/",
+  "evidence_from": "https://fireflyspace.com/news/fireflys-solux-vision-system-selected-by-lunar-outpost-for-the-pegasus-lunar-terrain-vehicle/"
+ },
+ "hindsight-ai-flywheel-open-source-agent-teams-kpis-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GitHub",
+  "hero_from": "https://github.com/hindsightai/flywheel",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html"
  }
 }
