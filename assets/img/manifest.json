@@ -8202,5 +8202,26 @@
   "credit_name": "SearchLegion",
   "hero_from": "https://searchlegion.com/news/optimizely-closes-2026-with-virtual-teammates-and-purpose-built-ai-models-for-marketing-52123",
   "evidence_from": "https://www.prnewswire.com/news-releases/optimizely-closes-2026-with-virtual-teammates-and-purpose-built-ai-models-for-marketing-unveils-2027-predictions-302975864.html"
+ },
+ "waymo-pennsylvania-first-driverless-approval-75-vehicles-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TSN Media",
+  "hero_from": "https://tsnmedia.org/waymo-pennsylvania-driverless-approval/",
+  "evidence_from": "https://pennwatch.org/penndot-approves-waymo-application-for-driverless-vehicles-in-parts-of-4-pennsylvania-counties/"
+ },
+ "roboquiz-1-0-18-universities-robot-benchmark-600-cases-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Coder Liang",
+  "hero_from": "https://www.coderliang.com/posts/8eae87f1-b81e-4d04-ae4c-743f6e69b5a9",
+  "evidence_from": "https://www.coderliang.com/posts/8eae87f1-b81e-4d04-ae4c-743f6e69b5a9"
+ },
+ "neuralis-public-beta-self-hosted-agent-workspace-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Maker News",
+  "hero_from": "https://vertical-news.pdszxh.workers.dev/article/neuralis-self-hosted-agent-os-public-beta",
+  "evidence_from": "https://vertical-news.pdszxh.workers.dev/article/neuralis-self-hosted-agent-os-public-beta"
  }
 }
