@@ -8265,5 +8265,19 @@
   "credit_name": "Dealroom",
   "hero_from": "https://dealroom.co/news/185104-netranks-raises-1-2m-seed-to-track-brands-in-ai-search/",
   "evidence_from": "https://www.farklabs.com/netranks-raises-1-2-million-from-fark-labs-future-industries-fund/"
+ },
+ "openai-peter-welinder-agentic-robotics-llm-writes-robot-code-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "e/acc",
+  "hero_from": "https://e-acc.ai/story/145369b2-f0cd-4bce-81ed-9abfeb3b0b12",
+  "evidence_from": "https://tpsreport.news/news/openai-welinder-agentic-robotics-llm-writes-robot-code"
+ },
+ "simpple-vectnex-ai-model-as-a-service-platform-q2-2027-pivot-december-28": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.globenewswire.com/news-release/2026/12/28/3427628/0/en/simpple-ltd-announces-commencement-of-ai-platform-development-through-u-s-subsidiary-vectnex-inc.html"
  }
 }
