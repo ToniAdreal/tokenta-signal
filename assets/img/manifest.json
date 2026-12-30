@@ -8720,5 +8720,26 @@
   "credit_name": "TestingCatalog",
   "hero_from": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/",
   "evidence_from": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/"
+ },
+ "sfa-semicon-83-4-billion-won-sevenfold-server-pc-capacity-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Elec",
+  "hero_from": "https://www.thelec.net/news/articleView.html?idxno=16839",
+  "evidence_from": "https://www.thelec.net/news/articleView.html?idxno=16839"
+ },
+ "south-korea-youth-ai-first-job-1000-hires-2-25-million-won-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Source Now",
+  "hero_from": "https://aisourcenow.com/feed/en/s/20261229-kr-moel-youth-ai-first-job-company-applications",
+  "evidence_from": "https://www.ajupress.com/view/20261229091309601"
+ },
+ "neuromeka-eir-humanoid-psf-ces-2027-jumbled-parts-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Kurdia AI",
+  "hero_from": "https://www.kurdiaai.com/en/news-single.php?slug=tqtnrswu",
+  "evidence_from": "https://www.kurdiaai.com/en/news-single.php?slug=tqtnrswu"
  }
 }
