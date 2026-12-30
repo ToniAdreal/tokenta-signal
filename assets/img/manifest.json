@@ -8531,5 +8531,19 @@
   "credit_name": "TMCnet",
   "hero_from": "https://insight.tmcnet.com/insight/100000-bribe-claim-puts-nvidia-ai-chip-supply-under-scrutiny-3c8508",
   "evidence_from": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b"
+ },
+ "seoul-police-30-referred-act-ap-ai-cheating-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Money Today",
+  "hero_from": "https://www.mt.co.kr/society/2026/12/29/2026122818004840904",
+  "evidence_from": "https://www.mt.co.kr/society/2026/12/29/2026122818004840904"
+ },
+ "chongqing-humanoid-robot-pipac-chemotherapy-watch-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/ai-robotics/china-humanoid-robot-chemotherapy-watch",
+  "evidence_from": "https://chongqing.eol.cn/cqgd/202612/t20261229_2812114.shtml"
  }
 }
