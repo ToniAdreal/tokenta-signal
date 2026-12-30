@@ -8825,5 +8825,26 @@
   "credit_name": "BloomingBit",
   "hero_from": "http://en.bloomingbit.io/feed/news/127648",
   "evidence_from": "http://en.bloomingbit.io/feed/news/127648"
+ },
+ "sony-playstation-privacy-policy-ai-training-no-opt-out-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Polygon",
+  "hero_from": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+  "evidence_from": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/"
+ },
+ "galaxy-corporation-aurora-soul-robot-girl-group-ces-january-8-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Korea Wave News",
+  "hero_from": "https://www.koreawavenews.com/en/news/KW20261230009.html",
+  "evidence_from": "https://www.koreawavenews.com/en/news/KW20261230009.html"
+ },
+ "openanolis-agentic-os-one-billion-agent-runs-alliance-2-0-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CNMD News",
+  "hero_from": "https://www.cnmdnews.com/index.php/2026/12/30/cnmd-20261230-35/?lang=en",
+  "evidence_from": "https://www.cnmdnews.com/index.php/2026/12/30/cnmd-20261230-35/?lang=en"
  }
 }
