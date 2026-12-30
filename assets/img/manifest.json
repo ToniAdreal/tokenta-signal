@@ -8993,5 +8993,26 @@
   "credit_name": "Lablup",
   "hero_from": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model",
   "evidence_from": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model"
+ },
+ "schaeffler-solid-state-battery-noble-machines-moby-humanoid-ces-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Robotics & Automation News",
+  "hero_from": "https://roboticsandautomationnews.com/2026/12/29/schaeffler-to-demonstrate-solid-state-batteries-powering-noble-machines-moby-humanoid/109432/",
+  "evidence_from": "https://roboticsandautomationnews.com/2026/12/29/schaeffler-to-demonstrate-solid-state-batteries-powering-noble-machines-moby-humanoid/109432/"
+ },
+ "44-state-ai-laws-take-effect-january-1-2027-california-24-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Laws by State",
+  "hero_from": "https://www.ailawsbystate.com/new-ai-laws/2027",
+  "evidence_from": "https://www.ailawsbystate.com/new-ai-laws/2027"
+ },
+ "china-taiwan-affairs-office-us-ai-chip-bill-betraying-interests-december-30": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
  }
 }
