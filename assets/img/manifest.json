@@ -8867,5 +8867,26 @@
   "credit_name": "Seoul Economic Daily",
   "hero_from": "https://en.sedaily.com/business/2026/09/01/korean-software-firms-turn-to-robots-for-growth",
   "evidence_from": "https://www.ajupress.com/view/20261230091270920"
+ },
+ "shanghai-model-shaping-20000-embodied-robots-850-billion-yuan-2028-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Robotics News Global",
+  "hero_from": "https://roboticsnewsglobal.com/news/2026/12/shanghai-targets-use-20000-embodied-ai-robots/",
+  "evidence_from": "https://roboticsnewsglobal.com/news/2026/12/shanghai-targets-use-20000-embodied-ai-robots/"
+ },
+ "south-korea-humanoid-robot-safety-guide-fence-free-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/society/2026/12/29/korea-clears-humanoid-robots-to-work-beside-humans-if",
+  "evidence_from": "https://en.sedaily.com/society/2026/12/29/korea-clears-humanoid-robots-to-work-beside-humans-if"
+ },
+ "kimi-life-science-plugin-20-skills-10-biomedical-databases-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Kimi",
+  "hero_from": "https://www.kimi.ai/news/open-model-for-science",
+  "evidence_from": "https://www.kimi.ai/news/open-model-for-science"
  }
 }
