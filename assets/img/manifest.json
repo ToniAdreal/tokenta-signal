@@ -9028,5 +9028,19 @@
   "credit_name": "Saetab / ETNews",
   "hero_from": "https://saetab.com/en/s/robotis-humanoid-at-ces-2027",
   "evidence_from": "https://saetab.com/en/s/robotis-humanoid-at-ces-2027"
+ },
+ "south-korea-28-firms-restructuring-169-3-billion-won-ai-robotics-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MTIMES",
+  "hero_from": "https://mtimes.net/article/2086",
+  "evidence_from": "https://mtimes.net/article/2086"
+ },
+ "south-korea-gimpo-airport-parking-robots-remote-operation-29-exemptions-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MEKAWIRE",
+  "hero_from": "https://mekawire.com/news/gimpo-airport-parking-robots-driverless-valet-regulatory-waiver-molit-29-exemptions-manager-on-site-20261230",
+  "evidence_from": "https://www.ajupress.com/view/20261230110470600"
  }
 }
