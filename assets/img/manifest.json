@@ -8685,5 +8685,26 @@
   "credit_name": "Wccftech citing ETNews",
   "hero_from": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/",
   "evidence_from": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/"
+ },
+ "openbmb-minicpm-o-5-5-weights-apache-2-0-35b-a3b-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GPUJournal citing OpenBMB repositories",
+  "hero_from": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
+  "evidence_from": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29"
+ },
+ "kanti-tiny-254kb-neural-tts-c99-apache-2-0-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Developers Digest citing kantiai/kanti-tts",
+  "hero_from": "",
+  "evidence_from": "https://www.developersdigest.tech/blog/kanti-tts-254kb-cpu-only-open-source-neural-tts-2026"
+ },
+ "kakao-hearts-closed-beta-kakaotalk-confirmation-transfers-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Growth Engineer",
+  "hero_from": "https://growthengineer.ai/news/kakao-opens-hearts-ai-agent-beta-inside-kakaotalk",
+  "evidence_from": "https://aiincontext.com/articles/kakao-opens-closed-beta-for-hearts-ai-agent-inside-kakaotalk"
  }
 }
