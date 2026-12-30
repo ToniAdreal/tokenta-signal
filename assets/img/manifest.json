@@ -8804,5 +8804,26 @@
   "credit_name": "Morningstar / GlobeNewswire",
   "hero_from": "",
   "evidence_from": "https://www.morningstar.com/news/globe-newswire/9901248/duos-technologies-signs-five-year-127-million-agreement-with-axe-compute-for-10-mw-columbus-expansion-with-on-site-fuel-cell-power"
+ },
+ "alkaidsemi-hong-kong-debut-94-3-percent-hk51-30-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Capital.com",
+  "hero_from": "https://capital.com/en-au/news/chinese-chip-designer-alkaidsemi-ends-up-94-in-hong-kong",
+  "evidence_from": "https://chipdispatch.com/articles/alkaidsemi-rises-94-3-on-hong-kong-debut-despite-rmb48-2m-h1-loss"
+ },
+ "kaist-axe-alpasim-innovation-prize-2128-points-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Aju Press",
+  "hero_from": "https://www.ajupress.com/view/20261229105327071",
+  "evidence_from": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=72310&GotoPage=1&skey=category&sval=research"
+ },
+ "south-korea-fsc-financial-ai-agent-sandbox-q1-2027-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BloomingBit",
+  "hero_from": "http://en.bloomingbit.io/feed/news/127648",
+  "evidence_from": "http://en.bloomingbit.io/feed/news/127648"
  }
 }
