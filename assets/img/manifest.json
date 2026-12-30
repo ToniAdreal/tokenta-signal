@@ -8846,5 +8846,26 @@
   "credit_name": "CNMD News",
   "hero_from": "https://www.cnmdnews.com/index.php/2026/12/30/cnmd-20261230-35/?lang=en",
   "evidence_from": "https://www.cnmdnews.com/index.php/2026/12/30/cnmd-20261230-35/?lang=en"
+ },
+ "speridlabs-mundus-dev-open-3d-world-model-single-24gb-gpu-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Inven Global",
+  "hero_from": "https://www.invenglobal.com/articles/30615/ready-to-drop-into-unity-unreal-or-blender-speridlabs-mundus-builds-3d-worlds-on-one-consumer-gpu",
+  "evidence_from": "https://www.invenglobal.com/articles/30615/ready-to-drop-into-unity-unreal-or-blender-speridlabs-mundus-builds-3d-worlds-on-one-consumer-gpu"
+ },
+ "databricks-genie-migrate-assessment-planning-ga-seven-sources-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Databricks",
+  "hero_from": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+  "evidence_from": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally"
+ },
+ "ahnlab-eps-for-ros-robot-endpoint-security-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/09/01/korean-software-firms-turn-to-robots-for-growth",
+  "evidence_from": "https://www.ajupress.com/view/20261230091270920"
  }
 }
