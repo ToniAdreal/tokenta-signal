@@ -9126,5 +9126,26 @@
   "credit_name": "TechNode",
   "hero_from": "https://technode.com/2026/12/29/bytedances-microdrama-app-pinedrama-reaches-50-million-monthly-users-in-under-a-year/",
   "evidence_from": "https://technode.com/2026/12/29/bytedances-microdrama-app-pinedrama-reaches-50-million-monthly-users-in-under-a-year/"
+ },
+ "south-korea-frontier-ai-4645-trillion-won-33000-gpus-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DongA Science",
+  "hero_from": "https://www.dongascience.com/en/news/81660",
+  "evidence_from": "https://www.dongascience.com/en/news/81660"
+ },
+ "huawei-openpangu-five-ascend-engineering-reports-505b-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "TPS Report",
+  "hero_from": "",
+  "evidence_from": "https://tpsreport.news/news/huawei-openpangu-five-ascend-engineering-reports"
+ },
+ "china-mobile-beijing-jingxin-1500p-moore-threads-full-load-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pandaily",
+  "hero_from": "https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load",
+  "evidence_from": "https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load"
  }
 }
