@@ -8783,5 +8783,26 @@
   "credit_name": "Seoul Economic Daily",
   "hero_from": "https://en.sedaily.com/business/2026/12/27/after-robot-hands-comes-touch-hyundai-samsung-chase-tactile",
   "evidence_from": "https://en.sedaily.com/business/2026/12/27/after-robot-hands-comes-touch-hyundai-samsung-chase-tactile"
+ },
+ "entrust-acquires-plainid-35-million-identities-agentic-trust-december-29": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Business Wire",
+  "hero_from": "",
+  "evidence_from": "https://www.businesswire.com/news/home/20261221652828/en/Entrust-Acquires-PlainID-to-Build-the-Enterprise-Trust-Layer-for-Agentic-AI"
+ },
+ "lolr-taxlexis-beta-v08-56-7-billion-local-tax-model-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wedbush / MarketersMedia",
+  "hero_from": "https://investor.wedbush.com/wedbush/article/marketersmedia-2026-12-29-lolrai-launches-open-source-ai-model-for-international-taxation",
+  "evidence_from": "https://investor.wedbush.com/wedbush/article/marketersmedia-2026-12-29-lolrai-launches-open-source-ai-model-for-international-taxation"
+ },
+ "duos-axe-compute-127-million-10mw-fuel-cell-columbus-december-23": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Morningstar / GlobeNewswire",
+  "hero_from": "",
+  "evidence_from": "https://www.morningstar.com/news/globe-newswire/9901248/duos-technologies-signs-five-year-127-million-agreement-with-axe-compute-for-10-mw-columbus-expansion-with-on-site-fuel-cell-power"
  }
 }
