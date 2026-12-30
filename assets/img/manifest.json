@@ -8762,5 +8762,26 @@
   "credit_name": "MonoScoops",
   "hero_from": "https://review.monoscoops.com/story/apple-openai-trade-secret-document-order-5297d91b/",
   "evidence_from": "https://review.monoscoops.com/story/apple-openai-trade-secret-document-order-5297d91b/"
+ },
+ "south-korea-sme-smart-services-10-billion-won-100-companies-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Saetab / ETNews",
+  "hero_from": "https://saetab.com/en/s/korea-funds-sme-ai-commercialization",
+  "evidence_from": "https://saetab.com/en/s/korea-funds-sme-ai-commercialization"
+ },
+ "naver-bird-900628-weekly-users-163-6-percent-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MoneyToday",
+  "hero_from": "https://www.mt.co.kr/en/tech/2026/12/28/2026122810282170275",
+  "evidence_from": "https://www.mt.co.kr/en/tech/2026/12/28/2026122810282170275"
+ },
+ "hyundai-samsung-naver-tactile-data-910-6-million-glove-market-december-27": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/27/after-robot-hands-comes-touch-hyundai-samsung-chase-tactile",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/27/after-robot-hands-comes-touch-hyundai-samsung-chase-tactile"
  }
 }
