@@ -8741,5 +8741,26 @@
   "credit_name": "Kurdia AI",
   "hero_from": "https://www.kurdiaai.com/en/news-single.php?slug=tqtnrswu",
   "evidence_from": "https://www.kurdiaai.com/en/news-single.php?slug=tqtnrswu"
+ },
+ "google-gemini-chat-offline-gemma-4-2-6gb-apk-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Android Authority",
+  "hero_from": "https://mobile.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/",
+  "evidence_from": "https://mobile.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/"
+ },
+ "deepseek-two-degradations-34-28-minutes-tenth-december-incident-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "ChinaTechNews",
+  "hero_from": "https://www.chinatechnews.com/2026/12/29/136241-deepseek-suffers-back-to-back-outages-marking-10th-service-disruption-in-december",
+  "evidence_from": "https://www.chinatechnews.com/2026/12/29/136241-deepseek-suffers-back-to-back-outages-marking-10th-service-disruption-in-december"
+ },
+ "apple-openai-judge-davila-document-order-15-terms-january-4-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MonoScoops",
+  "hero_from": "https://review.monoscoops.com/story/apple-openai-trade-secret-document-order-5297d91b/",
+  "evidence_from": "https://review.monoscoops.com/story/apple-openai-trade-secret-document-order-5297d91b/"
  }
 }
