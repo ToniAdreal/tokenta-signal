@@ -8664,5 +8664,26 @@
   "credit_name": "Seoul Economic Daily",
   "hero_from": "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical",
   "evidence_from": "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical"
+ },
+ "openai-jalapeno-chip-sales-ads-free-tier-2027-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MarketSpeaker citing Financial Times",
+  "hero_from": "https://marketspeaker.com/openai-ai-chip-sales-chatgpt-ads-2027-revenue-ipo/",
+  "evidence_from": "https://marketspeaker.com/openai-ai-chip-sales-chatgpt-ads-2027-revenue-ipo/"
+ },
+ "vllm-omni-cloud-tpu-backend-flux-wan-ltx2-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "PicX citing vLLM Blog",
+  "hero_from": "https://picx.dev/news/xe7Xs4",
+  "evidence_from": "https://picx.dev/news/xe7Xs4"
+ },
+ "rtx-5090-korea-16-million-won-shenzhen-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wccftech citing ETNews",
+  "hero_from": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/",
+  "evidence_from": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/"
  }
 }
