@@ -8930,5 +8930,26 @@
   "credit_name": "TSN",
   "hero_from": "https://tsnmedia.org/south-korea-school-generative-ai/",
   "evidence_from": "https://www.ajupress.com/view/20261229140870768"
+ },
+ "oracle-borrow-15-7-billion-broadcom-openai-jalapeno-chips-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hindu BusinessLine",
+  "hero_from": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece",
+  "evidence_from": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+ },
+ "cva-xtx-hong-kong-debuts-973-million-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "FinOuse",
+  "hero_from": "https://finouse.com/articles/cva-innovation-xtx-technology-hong-kong-ipo-debuts-december-30-2026",
+  "evidence_from": "https://www.reuters.com/world/asia-pacific/chinese-chip-designers-cva-innovation-xtx-technology-surge-hong-kong-debuts-2026-12-30/"
+ },
+ "apple-california-age-checks-new-accounts-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "9to5Mac",
+  "hero_from": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+  "evidence_from": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
  }
 }
