@@ -9084,5 +9084,12 @@
   "credit_name": "AI Hotspot",
   "hero_from": "https://www.haiai123.com/en/hot/17073",
   "evidence_from": "https://jishuzhan.net/article/2138150475605168130"
+ },
+ "south-korea-public-call-centers-ai-agent-guidelines-1-17-million-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Unite.AI",
+  "hero_from": "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies",
+  "evidence_from": "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies"
  }
 }
