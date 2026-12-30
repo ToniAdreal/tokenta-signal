@@ -9252,5 +9252,26 @@
   "credit_name": "Capital.com",
   "hero_from": "https://capital.com/en-au/news/alchera-wins-1-6-billion-won-data-collection-contract-with-global",
   "evidence_from": "https://www.tipranks.com/news/company-announcements/alchera-concludes-1599000000-data-collection-contract-through-june-2027"
+ },
+ "sk-hynix-asml-duv-scanners-6-53-billion-euros-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechBonafide",
+  "hero_from": "https://techbonafide.com/sk-hynix-asml-6-94-billion-duv-equipment-deal/",
+  "evidence_from": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
+ },
+ "robosense-space-camera-sc1-5mm-depth-30hz-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Oossa",
+  "hero_from": "https://oossa.com/en/robosense-camera-is-built-for-robot-training-and-deployment",
+  "evidence_from": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html"
+ },
+ "gigabyte-ai-top-atom-64gb-available-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Oossa",
+  "hero_from": "https://oossa.com/en/gigabyte-s-desktop-ai-computer-comes-in-64gb-and-128gb-versions",
+  "evidence_from": "https://www.prnewswire.com/apac/news-releases/gigabyte-ai-top-atom-64gb-now-available-expanding-options-for-desktop-ai-development-302976308.html"
  }
 }
