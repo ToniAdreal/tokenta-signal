@@ -8972,5 +8972,26 @@
   "credit_name": "AICoder",
   "hero_from": "https://aicoder.com/news/news-20261230-openclaw-v2026-12-24-swarm-project-tool-search-rollback",
   "evidence_from": "https://aicoder.com/news/news-20261230-openclaw-v2026-12-24-swarm-project-tool-search-rollback"
+ },
+ "galaxy-aurora-soul-humanoid-robot-girl-group-ces-january-8-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/30/after-k-pop-robot-pop-robot-girl-group-to-debut-at-ces",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/30/after-k-pop-robot-pop-robot-girl-group-to-debut-at-ces"
+ },
+ "meshy-t3-official-25k-quads-n1-texture-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Meshy",
+  "hero_from": "https://meshy.cn/en/tutorials/meshy-t3-n1-a-powerful-combo-for-stylized-game-assets",
+  "evidence_from": "https://meshy.cn/en/tutorials/meshy-t3-n1-a-powerful-combo-for-stylized-game-assets"
+ },
+ "lablup-mir-diffusion-language-model-11-9b-288b-tokens-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Lablup",
+  "hero_from": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model",
+  "evidence_from": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model"
  }
 }
