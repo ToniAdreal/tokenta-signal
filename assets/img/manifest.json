@@ -8951,5 +8951,26 @@
   "credit_name": "9to5Mac",
   "hero_from": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
   "evidence_from": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
+ },
+ "dvar-ai-5-million-pre-seed-general-catalyst-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Entrackr",
+  "hero_from": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
+  "evidence_from": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614"
+ },
+ "qwen-code-v0-35-0-daemon-swarm-skill-rollback-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AICoder",
+  "hero_from": "https://aicoder.com/news/news-20261230-qwen-code-v0-35-0-swarm-panel-mid-turn-send-skill-rollback",
+  "evidence_from": "https://aicoder.com/news/news-20261230-qwen-code-v0-35-0-swarm-panel-mid-turn-send-skill-rollback"
+ },
+ "openclaw-v2026-12-24-692-prs-rollback-project-dispatch-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AICoder",
+  "hero_from": "https://aicoder.com/news/news-20261230-openclaw-v2026-12-24-swarm-project-tool-search-rollback",
+  "evidence_from": "https://aicoder.com/news/news-20261230-openclaw-v2026-12-24-swarm-project-tool-search-rollback"
  }
 }
