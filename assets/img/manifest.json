@@ -9231,5 +9231,26 @@
   "credit_name": "Aju Press",
   "hero_from": "",
   "evidence_from": "https://www.ajupress.com/view/20261230135670100"
+ },
+ "gncenergy-gumi-ai-data-center-generators-130-7-billion-won-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CBC Globe",
+  "hero_from": "https://cbcglobe.com/en/articles/2026/12/30/breaking-gnc-energy-signs-130-6-billion-won-contract-to-supp-a1b43a47",
+  "evidence_from": "https://cbcglobe.com/en/articles/2026/12/30/breaking-gnc-energy-signs-130-6-billion-won-contract-to-supp-a1b43a47"
+ },
+ "tata-power-3-8-gw-data-centre-pipeline-20-operators-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hindu BusinessLine",
+  "hero_from": "https://www.thehindubusinessline.com/companies/tata-power-eyes-38-gw-data-centre-opportunity-pipeline-for-2027/article71871806.ece",
+  "evidence_from": "https://www.thehindubusinessline.com/companies/tata-power-eyes-38-gw-data-centre-opportunity-pipeline-for-2027/article71871806.ece"
+ },
+ "alchera-1-6-billion-won-data-factory-collection-global-it-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Capital.com",
+  "hero_from": "https://capital.com/en-au/news/alchera-wins-1-6-billion-won-data-collection-contract-with-global",
+  "evidence_from": "https://www.tipranks.com/news/company-announcements/alchera-concludes-1599000000-data-collection-contract-through-june-2027"
  }
 }
