@@ -9189,5 +9189,26 @@
   "credit_name": "TechNode",
   "hero_from": "https://technode.com/2026/12/30/agibot-unveils-humanoid-robot-nora-that-can-play-piano-and-perform-over-30-facial-expressions/",
   "evidence_from": "https://technode.com/2026/12/30/agibot-unveils-humanoid-robot-nora-that-can-play-piano-and-perform-over-30-facial-expressions/"
+ },
+ "xpeng-iron-humanoid-profit-exceed-cars-mass-production-january-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechCrunch",
+  "hero_from": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "evidence_from": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+ },
+ "anthropic-claude-desktop-umber-finch-device-fingerprint-test-removed-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MacRumors",
+  "hero_from": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+  "evidence_from": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+ },
+ "solvan-space-flexible-solar-wing-repeat-deploy-retract-orbit-test-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Block News Asia",
+  "hero_from": "https://blocknewsasia.com/article/88819a3211d44c944be7deb4-solvan-space-completes-in-orbit-test-of-repeatably-deployable-flexible",
+  "evidence_from": "https://www.tmtpost.com/8257848.html"
  }
 }
