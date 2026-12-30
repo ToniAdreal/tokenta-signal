@@ -8909,5 +8909,26 @@
   "credit_name": "Reuters",
   "hero_from": "",
   "evidence_from": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/"
+ },
+ "ethereum-pause-attester-slashings-eip-8560-january-7-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Ethereum Foundation",
+  "hero_from": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+  "evidence_from": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727"
+ },
+ "initia-sunset-layer-1-6-8-million-exploits-migrate-ethereum-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Block",
+  "hero_from": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+  "evidence_from": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+ },
+ "south-korea-school-generative-ai-guides-three-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TSN",
+  "hero_from": "https://tsnmedia.org/south-korea-school-generative-ai/",
+  "evidence_from": "https://www.ajupress.com/view/20261229140870768"
  }
 }
