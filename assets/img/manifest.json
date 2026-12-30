@@ -9063,5 +9063,26 @@
   "credit_name": "MEKAWIRE",
   "hero_from": "https://mekawire.com/news/hd-hyundai-heavy-union-agreement-consult-before-robots-ai-change-jobs-ulsan-shipyard-quarterly-committee-reported-20261230",
   "evidence_from": "https://vessels.news/articles/hd-hyundai-heavy-signs-korea-s-first-ai-robot-labor-pact"
+ },
+ "tencent-cloud-ai-gateway-model-mcp-agent-registry-december-30": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.prnewswire.com/news-releases/tencent-cloud-ai-gateway-unveils-new-version-to-govern-ai-calls-through-a-single-entry-point-302975787.html"
+ },
+ "elice-group-busan-edge-ai-data-center-32-h200-144-npus-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "BigGo Finance",
+  "hero_from": "https://finance.biggo.com/news/e58b293c-478c-42b0-93f8-5d7134eaca36",
+  "evidence_from": "https://finance.biggo.com/news/e58b293c-478c-42b0-93f8-5d7134eaca36"
+ },
+ "alibaba-cloud-agentic-sdlc-platform-asp-specialist-agents-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Hotspot",
+  "hero_from": "https://www.haiai123.com/en/hot/17073",
+  "evidence_from": "https://jishuzhan.net/article/2138150475605168130"
  }
 }
