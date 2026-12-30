@@ -9210,5 +9210,26 @@
   "credit_name": "Block News Asia",
   "hero_from": "https://blocknewsasia.com/article/88819a3211d44c944be7deb4-solvan-space-completes-in-orbit-test-of-repeatably-deployable-flexible",
   "evidence_from": "https://www.tmtpost.com/8257848.html"
+ },
+ "coforge-cxnova-20-hyperspecialized-ai-agents-design-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Coforge",
+  "hero_from": "https://news.coforge.com/newsroom/press-release/coforge-expands-cxnova-with-hyperspecialized-ai-agents-to-accelerate-digital-experience-design",
+  "evidence_from": "https://news.coforge.com/newsroom/press-release/coforge-expands-cxnova-with-hyperspecialized-ai-agents-to-accelerate-digital-experience-design"
+ },
+ "unist-3d-artificial-synapse-memtransistor-34-fold-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/30/unist-develops-artificial-synapse-with-34-fold-wider",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/30/unist-develops-artificial-synapse-with-34-fold-wider"
+ },
+ "daewoo-ec-bukcheon-ai-data-center-650-billion-won-80mw-december-30": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Aju Press",
+  "hero_from": "",
+  "evidence_from": "https://www.ajupress.com/view/20261230135670100"
  }
 }
