@@ -9091,5 +9091,12 @@
   "credit_name": "Unite.AI",
   "hero_from": "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies",
   "evidence_from": "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies"
+ },
+ "delhi-high-court-judge-in-the-loop-ai-judgment-akasa-air-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Live Law",
+  "hero_from": "https://www.livelawbiz.com/commercial-court-act/delhi-high-court-sets-aside-one-crore-decree-against-akasa-air-operator-suspected-unverified-ai-use-judgment-564388",
+  "evidence_from": "https://www.livelawbiz.com/commercial-court-act/delhi-high-court-sets-aside-one-crore-decree-against-akasa-air-operator-suspected-unverified-ai-use-judgment-564388"
  }
 }
