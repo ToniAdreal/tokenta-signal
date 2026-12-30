@@ -8587,5 +8587,26 @@
   "credit_name": "Korea JoongAng Daily",
   "hero_from": "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095",
   "evidence_from": "https://www.koreajoongangdaily.com/business/korean-banks-put-ai-agents-to-work-from-loan-reviews-to-wealth-management/13045095"
+ },
+ "agibot-nora-hyper-humanoid-103-degrees-freedom-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechNode",
+  "hero_from": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+  "evidence_from": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+ },
+ "south-korea-humanoid-safety-guide-fence-free-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/society/2026/12/29/korea-clears-humanoid-robots-to-work-beside-humans-if",
+  "evidence_from": "https://en.sedaily.com/society/2026/12/29/korea-clears-humanoid-robots-to-work-beside-humans-if"
+ },
+ "china-aimm-gbt-48963-enterprise-intelligence-standard-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Standards Week report",
+  "hero_from": "https://ai.zhiliao168.com/en/article/2026/12/2026-ai-standard-week-aimm-gb-t-48963/",
+  "evidence_from": "https://www.fxbus.com/en/news/20261229192159888216.html"
  }
 }
