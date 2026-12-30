@@ -9014,5 +9014,19 @@
   "credit_name": "Reuters",
   "hero_from": "",
   "evidence_from": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
+ },
+ "gamma-zero-6-5b-humanoid-world-action-model-75-percent-unitree-g1-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Weekly",
+  "hero_from": "https://aiweekly.co/alerts/gamma-robotics-65b-hits-75-on-real-unitree-g1-chores",
+  "evidence_from": "https://robotics.world/news/gamma-zero-humanoid-locomulation-manipulation"
+ },
+ "robotis-ai-sapiens-ces-2027-ais-k1-february-sales-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Saetab / ETNews",
+  "hero_from": "https://saetab.com/en/s/robotis-humanoid-at-ces-2027",
+  "evidence_from": "https://saetab.com/en/s/robotis-humanoid-at-ces-2027"
  }
 }
