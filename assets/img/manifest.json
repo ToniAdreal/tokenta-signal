@@ -9168,5 +9168,26 @@
   "credit_name": "Qazinform",
   "hero_from": "https://qazinform.com/news/the-rise-of-kazakhstan-made-robots-two-plants-planned-for-next-year-76d2b7",
   "evidence_from": "https://qazinform.com/news/the-rise-of-kazakhstan-made-robots-two-plants-planned-for-next-year-76d2b7"
+ },
+ "wakefield-glibc-cve-2026-136270-ai-agents-root-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CodeWorlds",
+  "hero_from": "https://www.codeworlds.com/en/collections/news/glibc-vulnerability-root-without-password-cve-2026-136270-2026-12-29",
+  "evidence_from": "https://www.codeworlds.com/en/collections/news/glibc-vulnerability-root-without-password-cve-2026-136270-2026-12-29"
+ },
+ "nota-samsung-ai-software-supply-contract-2027-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Capital.com",
+  "hero_from": "https://capital.com/en-au/news/nota-signs-ai-software-development-and-supply-contract-with-samsung",
+  "evidence_from": "https://capital.com/en-au/news/nota-signs-ai-software-development-and-supply-contract-with-samsung"
+ },
+ "agibot-nora-specs-174cm-103-dof-commercial-2027-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechNode",
+  "hero_from": "https://technode.com/2026/12/30/agibot-unveils-humanoid-robot-nora-that-can-play-piano-and-perform-over-30-facial-expressions/",
+  "evidence_from": "https://technode.com/2026/12/30/agibot-unveils-humanoid-robot-nora-that-can-play-piano-and-perform-over-30-facial-expressions/"
  }
 }
