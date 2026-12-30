@@ -8706,5 +8706,19 @@
   "credit_name": "Growth Engineer",
   "hero_from": "https://growthengineer.ai/news/kakao-opens-hearts-ai-agent-beta-inside-kakaotalk",
   "evidence_from": "https://aiincontext.com/articles/kakao-opens-closed-beta-for-hearts-ai-agent-inside-kakaotalk"
+ },
+ "moss-tts-2-0-pro-preview-mandarin-1394-elo-2-99-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "OrcaRouter",
+  "hero_from": "https://www.orcarouter.ai/blog/moss-tts-2-0-pro-preview-tops-mandarin-us-api",
+  "evidence_from": "https://www.orcarouter.ai/blog/moss-tts-2-0-pro-preview-tops-mandarin-us-api"
+ },
+ "google-antigravity-four-updates-remote-forking-mcp-apps-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TestingCatalog",
+  "hero_from": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/",
+  "evidence_from": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity/"
  }
 }
