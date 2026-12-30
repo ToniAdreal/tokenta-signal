@@ -8545,5 +8545,19 @@
   "credit_name": "Interesting Engineering",
   "hero_from": "https://interestingengineering.com/ai-robotics/china-humanoid-robot-chemotherapy-watch",
   "evidence_from": "https://chongqing.eol.cn/cqgd/202612/t20261229_2812114.shtml"
+ },
+ "now-robotics-dual-arm-humanoid-korean-npu-2-4-billion-won-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Industrial Gemba",
+  "hero_from": "https://industrialgemba.com/now-robotics-develops-humanoid-robot-powered-by-domestic-ai-chip/",
+  "evidence_from": "https://industrialgemba.com/now-robotics-develops-humanoid-robot-powered-by-domestic-ai-chip/"
+ },
+ "adaspace-nine-star-compute-group-04-ai-satellites-rollout-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "NewTimeSpace",
+  "hero_from": "https://www.newtimespace.com/en/finance/1473315.html",
+  "evidence_from": "https://www.newtimespace.com/en/finance/1473315.html"
  }
 }
