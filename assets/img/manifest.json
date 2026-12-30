@@ -8643,5 +8643,26 @@
   "credit_name": "DEV Community",
   "hero_from": "https://dev.to/kartalioai/marlin-4b-fits-in-26-gb-but-its-660-score-came-from-bf16-at-k8-20mj",
   "evidence_from": "https://dev.to/kartalioai/marlin-4b-fits-in-26-gb-but-its-660-score-came-from-bf16-at-k8-20mj"
+ },
+ "telegram-tinyasr-apache-2-0-38-packs-75-languages-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "JD Bungart",
+  "hero_from": "https://jdneer.com/blog/telegrams-tinyasr-on-device-speech-to-text-in-75-languages-and-how-to-use-it",
+  "evidence_from": "https://jdneer.com/blog/telegrams-tinyasr-on-device-speech-to-text-in-75-languages-and-how-to-use-it"
+ },
+ "microsoft-smat-leaderless-agent-teams-73-percent-1731-dollars-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Kivorent",
+  "hero_from": "https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams",
+  "evidence_from": "https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams"
+ },
+ "pebblous-3-2-billion-won-bridge-physical-ai-data-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Seoul Economic Daily",
+  "hero_from": "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical",
+  "evidence_from": "https://en.sedaily.com/business/2026/12/30/pebblous-raises-32-billion-won-in-bridge-round-for-physical"
  }
 }
