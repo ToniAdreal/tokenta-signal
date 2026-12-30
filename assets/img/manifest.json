@@ -9042,5 +9042,26 @@
   "credit_name": "MEKAWIRE",
   "hero_from": "https://mekawire.com/news/gimpo-airport-parking-robots-driverless-valet-regulatory-waiver-molit-29-exemptions-manager-on-site-20261230",
   "evidence_from": "https://www.ajupress.com/view/20261230110470600"
+ },
+ "xiaomi-robotics-2-foundation-model-200-tasks-20-hours-3294-bins-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "FindAIGo",
+  "hero_from": "https://findaigo.com/en/news/xiaomi-launches-xiaomi-robotics-2-robot-foundation-model",
+  "evidence_from": "https://www.ithome.com/1/049/685.htm"
+ },
+ "hoban-group-ronik-cube-cooking-robot-apartment-pilot-400-bowls-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Yonhap Infomax",
+  "hero_from": "https://en.infomaxai.com/news/articleView.html?idxno=155158",
+  "evidence_from": "https://www.ajupress.com/view/20261230102070321"
+ },
+ "hd-hyundai-heavy-union-ai-robot-labor-agreement-ulsan-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "MEKAWIRE",
+  "hero_from": "https://mekawire.com/news/hd-hyundai-heavy-union-agreement-consult-before-robots-ai-change-jobs-ulsan-shipyard-quarterly-committee-reported-20261230",
+  "evidence_from": "https://vessels.news/articles/hd-hyundai-heavy-signs-korea-s-first-ai-robot-labor-pact"
  }
 }
