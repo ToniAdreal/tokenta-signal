@@ -9112,5 +9112,19 @@
   "credit_name": "AI Gem Scout",
   "hero_from": "https://aigemscout.com/news/tencent-arc-releases-worldbind-video-world-model",
   "evidence_from": "https://aigemscout.com/news/tencent-arc-releases-worldbind-video-world-model"
+ },
+ "samsung-techwing-memory-test-handler-semes-exclusive-supply-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Elec",
+  "hero_from": "https://www.thelec.net/news/articleView.html?idxno=16821",
+  "evidence_from": "https://www.thelec.net/news/articleView.html?idxno=16821"
+ },
+ "bytedance-pinedrama-144-million-downloads-50-million-monthly-users-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechNode",
+  "hero_from": "https://technode.com/2026/12/29/bytedances-microdrama-app-pinedrama-reaches-50-million-monthly-users-in-under-a-year/",
+  "evidence_from": "https://technode.com/2026/12/29/bytedances-microdrama-app-pinedrama-reaches-50-million-monthly-users-in-under-a-year/"
  }
 }
