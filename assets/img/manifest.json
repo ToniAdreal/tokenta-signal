@@ -8622,5 +8622,26 @@
   "credit_name": "Yicai",
   "hero_from": "",
   "evidence_from": "https://www.yicai.com/news/103511479.html"
+ },
+ "autoflight-v2000cg-400kg-hong-kong-mui-wo-sandbox-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DroneLife",
+  "hero_from": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/",
+  "evidence_from": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
+ },
+ "openai-gpt-6-3-astra-codex-soundscapes-three-virtual-worlds-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "GreenScreenNotes",
+  "hero_from": "https://greenscreennotes.com/news/chatgpt-codex-sound-generation-3d-worlds/",
+  "evidence_from": "https://cryptobriefing.com/openai-gpt-6-3-astra-codex-soundscapes/"
+ },
+ "simeron-marlin-4b-2-6gb-114-9-tokens-66-percent-bf16-december-29": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DEV Community",
+  "hero_from": "https://dev.to/kartalioai/marlin-4b-fits-in-26-gb-but-its-660-score-came-from-bf16-at-k8-20mj",
+  "evidence_from": "https://dev.to/kartalioai/marlin-4b-fits-in-26-gb-but-its-660-score-came-from-bf16-at-k8-20mj"
  }
 }
