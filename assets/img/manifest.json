@@ -9098,5 +9098,19 @@
   "credit_name": "Live Law",
   "hero_from": "https://www.livelawbiz.com/commercial-court-act/delhi-high-court-sets-aside-one-crore-decree-against-akasa-air-operator-suspected-unverified-ai-use-judgment-564388",
   "evidence_from": "https://www.livelawbiz.com/commercial-court-act/delhi-high-court-sets-aside-one-crore-decree-against-akasa-air-operator-suspected-unverified-ai-use-judgment-564388"
+ },
+ "alibaba-qwen-audio-4-live-tts-asr-zhenwu-chip-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TechNode",
+  "hero_from": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+  "evidence_from": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+ },
+ "tencent-arc-worldbind-open-source-surfel-memory-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Gem Scout",
+  "hero_from": "https://aigemscout.com/news/tencent-arc-releases-worldbind-video-world-model",
+  "evidence_from": "https://aigemscout.com/news/tencent-arc-releases-worldbind-video-world-model"
  }
 }
