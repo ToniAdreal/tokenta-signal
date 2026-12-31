@@ -9294,5 +9294,26 @@
   "credit_name": "Business Wire via Morningstar",
   "hero_from": "",
   "evidence_from": "https://www.morningstar.com/news/business-wire/20261229666816/nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas"
+ },
+ "xai-grok-5-beta-select-users-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "My AI Feeds",
+  "hero_from": "https://myaifeeds.com/stories/grok-5-beta-select-users/",
+  "evidence_from": "https://bsc.news/news/musk-grok-5-beta-select-users"
+ },
+ "spacex-lunarlink-605-satellites-fcc-filing-december-28": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "StoryFromSpace",
+  "hero_from": "https://storyfromspace.com/news/spacex-lunarlink-605-satellite-lunar-network/",
+  "evidence_from": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/"
+ },
+ "pudu-robotics-150-million-funding-2-billion-valuation-december-30": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "PR Newswire",
+  "hero_from": "",
+  "evidence_from": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html"
  }
 }
