@@ -9273,5 +9273,26 @@
   "credit_name": "Oossa",
   "hero_from": "https://oossa.com/en/gigabyte-s-desktop-ai-computer-comes-in-64gb-and-128gb-versions",
   "evidence_from": "https://www.prnewswire.com/apac/news-releases/gigabyte-ai-top-atom-64gb-now-available-expanding-options-for-desktop-ai-development-302976308.html"
+ },
+ "spacex-claude-distillation-grok-access-cut-december-30": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Reuters",
+  "hero_from": "",
+  "evidence_from": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+ },
+ "alibaba-qwen-image-3-5-100-edits-10-references-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/alibaba-qwen-image-3-5-100-edits-dec30/",
+  "evidence_from": "https://qwen.ai/blog?id=qwen-image-3.5"
+ },
+ "nrg-1-2gw-texas-gas-plant-15-year-hyperscaler-ppa-december-30": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Business Wire via Morningstar",
+  "hero_from": "",
+  "evidence_from": "https://www.morningstar.com/news/business-wire/20261229666816/nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas"
  }
 }
