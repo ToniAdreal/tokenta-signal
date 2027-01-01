@@ -9315,5 +9315,75 @@
   "credit_name": "PR Newswire",
   "hero_from": "",
   "evidence_from": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html"
+ },
+ "1x-neo-first-delivery-no-teleop": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "1X",
+  "hero_from": "https://www.1x.tech/discover/1x-2026-update",
+  "evidence_from": "https://www.1x.tech/discover/1x-2026-update"
+ },
+ "xcel-4400mw-hyperscaler-power-deal": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Every Megawatt",
+  "hero_from": "https://everymegawatt.com/xcel-4400-mw-8b-hyperscaler-deal-nrg-twin-price",
+  "evidence_from": "https://everymegawatt.com/xcel-4400-mw-8b-hyperscaler-deal-nrg-twin-price"
+ },
+ "li-auto-mach-heart-168-valuation": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "All Weather Finance",
+  "hero_from": "https://allweatherfinance.com/jing-wei-ba-dui-li-xiang-ma-he-xin-pian-de-chou-ma-fan-bei-liao/",
+  "evidence_from": "https://www.cnu.com.cn/net/202612/306320.html"
+ },
+ "manifold-ai-a1-unicorn-valuation": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+  "evidence_from": "https://news.pedaily.cn/202612/573912.shtml"
+ },
+ "amap-abot-sim-0-robot-data": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/datasets/acvlab/ABot-Sim-0-Assets",
+  "evidence_from": "https://arxiv.org/abs/2612.45318"
+ },
+ "pixelcut-v4-api-price-cut": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Pixelcut",
+  "hero_from": "https://www.pixelcut.ai/api/background-remover",
+  "evidence_from": "https://www.prnewswire.com/news-releases/pixelcut-launches-background-remover-v4-and-cuts-api-pricing-by-60-302976635.html"
+ },
+ "llada3-air-preview-mit-weights": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Hugging Face",
+  "hero_from": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+  "evidence_from": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+ },
+ "tiger-robot-joint-module-funding": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "PE Daily",
+  "hero_from": "https://news.pedaily.cn/202612/573913.shtml",
+  "evidence_from": "https://news.pedaily.cn/202612/573913.shtml"
+ },
+ "tesla-optimus-gen-3-soccer-sofa-no-teleop-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "http://aifrontierpost.com/articles/tesla-optimus-gen-3-soccer-autonomous-video-dec31/",
+  "evidence_from": "http://aifrontierpost.com/articles/tesla-optimus-gen-3-soccer-autonomous-video-dec31/"
+ },
+ "fcc-starcloud-88000-orbital-data-centers-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Engadget",
+  "hero_from": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+  "evidence_from": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
  }
 }
