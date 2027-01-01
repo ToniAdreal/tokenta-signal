@@ -9406,5 +9406,26 @@
   "credit_name": "Server News Hub",
   "hero_from": "https://servernewshub.com/tencent-cube-sandbox-1-0-december-2026/",
   "evidence_from": "https://businessintelligence.mo/2026/12/31/tencent-cloud-previews-cube-sandbox-1-0-an-open-source-sandbox-platform-for-ai-agents-at-scale/"
+ },
+ "vesoma-unitree-g1-ball-in-cup-100-of-100-22-hours-december-30": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Interesting Engineering",
+  "hero_from": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
+  "evidence_from": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick"
+ },
+ "openai-codex-analytics-bug-local-code-june-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "TSN",
+  "hero_from": "https://tsnmedia.org/openai-codex-analytics-bug/",
+  "evidence_from": "https://tsnmedia.org/openai-codex-analytics-bug/"
+ },
+ "faa-air-space-intelligence-warrant-10-percent-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "FAA",
+  "hero_from": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+  "evidence_from": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
  }
 }
