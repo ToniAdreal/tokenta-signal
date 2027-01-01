@@ -9385,5 +9385,26 @@
   "credit_name": "Engadget",
   "hero_from": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
   "evidence_from": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+ },
+ "river-ai-river-1-base-266t-open-weights-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "DeAI",
+  "hero_from": "https://www.deai.org/news/river-1-base-open-weights",
+  "evidence_from": "https://www.deai.org/news/river-1-base-open-weights"
+ },
+ "anthropic-sift-chat-titles-june-2024-december-2026-january-1": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Digit",
+  "hero_from": "https://www.digit.in/news/general/anthropic-reports-second-claude-privacy-incident-in-a-week-admits-sharing-users-mobile-location-data-with-third-party-firm.html",
+  "evidence_from": "https://www.digit.in/news/general/anthropic-reports-second-claude-privacy-incident-in-a-week-admits-sharing-users-mobile-location-data-with-third-party-firm.html"
+ },
+ "tencent-cloud-cube-sandbox-1-0-60ms-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Server News Hub",
+  "hero_from": "https://servernewshub.com/tencent-cube-sandbox-1-0-december-2026/",
+  "evidence_from": "https://businessintelligence.mo/2026/12/31/tencent-cloud-previews-cube-sandbox-1-0-an-open-source-sandbox-platform-for-ai-agents-at-scale/"
  }
 }
