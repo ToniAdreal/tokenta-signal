@@ -9490,5 +9490,26 @@
   "credit_name": "Arcee AI",
   "hero_from": "https://www.arcee.ai/blog/taskling",
   "evidence_from": "https://www.arcee.ai/blog/taskling"
+ },
+ "new-york-raise-act-in-effect-six-registered-72-hours-january-1": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "EIB News",
+  "hero_from": "https://www.eibnews.com/2027/01/raise-act-openai-and-google-must-report.html",
+  "evidence_from": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
+ },
+ "dyalith-deepseek-v41-flash-volta-284-tokens-no-cuda-january-1": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Wccftech",
+  "hero_from": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/amp/",
+  "evidence_from": "https://chipdispatch.com/articles/dyalith-runs-deepseek-v4-1-flash-volta-gpus-without-cuda"
+ },
+ "innovatech-luce-robotics-dog-bob-ces-2027-january-1": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "The Robot Daily",
+  "hero_from": "https://therobotdaily.com/innovatech-luce-robotics-dog-bob-ces-2027",
+  "evidence_from": "https://www.einpresswire.com/article-print/966011551/italy-s-innovatech-to-debut-luce-robotics-line-with-robot-dog-and-ai-concierge-at-ces-2027"
  }
 }
