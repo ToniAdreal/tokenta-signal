@@ -9427,5 +9427,68 @@
   "credit_name": "FAA",
   "hero_from": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
   "evidence_from": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+ },
+ "microsoft-mai-cyber-2-flash-mdash-8514-percent-11-percent-cost-december-31": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Sulat",
+  "hero_from": "https://news.sulat.com/2027/01/01/mai-cyber-2-flash/",
+  "evidence_from": "https://news.sulat.com/2027/01/01/mai-cyber-2-flash/"
+ },
+ "22-robotics-d1-humanoid-5-million-yen-100-units-march-2027-january-1": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Robotics.world",
+  "hero_from": "https://robotics.world/news/22nd-century-robotics-d1-maihama-factory",
+  "evidence_from": "https://robotics.world/news/22nd-century-robotics-d1-maihama-factory"
+ },
+ "arcee-neo-flash-426b-looped-neo-lite-206b-65t-tokens-january-1": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Frontier Post",
+  "hero_from": "https://aifrontierpost.com/articles/arcee-neo-flash-neo-lite-open-weights-jan1/",
+  "evidence_from": "https://aifrontierpost.com/articles/arcee-neo-flash-neo-lite-open-weights-jan1/"
+ },
+ "grok-5-beta-pricing-256k-cliff": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "AI Agents Watch",
+  "hero_from": "https://aiagentswatch.com/posts/grok-5-pricing/",
+  "evidence_from": "https://aiagentswatch.com/posts/grok-5-pricing/"
+ },
+ "china-mobile-1375-thead-servers": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Caixin",
+  "hero_from": "https://www.caixin.com/2026-12-31/102521139.html",
+  "evidence_from": "https://www.caixin.com/2026-12-31/102521139.html"
+ },
+ "california-workplace-ai-rules-2027": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "CPPA",
+  "hero_from": "https://cppa.ca.gov/faq.html",
+  "evidence_from": "https://cppa.ca.gov/faq.html"
+ },
+ "shenzhen-500-yuan-device-subsidy": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "IT Home",
+  "hero_from": "",
+  "evidence_from": "https://www.ithome.com/1/050/227.htm"
+ },
+ "snspd-array-117-photon-counts": {
+  "hero": false,
+  "evidence": true,
+  "credit_name": "Chinese Academy of Sciences",
+  "hero_from": "",
+  "evidence_from": "https://www.cas.cn/cm/202612/t20261231_5127730.shtml"
+ },
+ "taskling-parallel-coding-agents-beta": {
+  "hero": true,
+  "evidence": true,
+  "credit_name": "Arcee AI",
+  "hero_from": "https://www.arcee.ai/blog/taskling",
+  "evidence_from": "https://www.arcee.ai/blog/taskling"
  }
 }
